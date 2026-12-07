@@ -301,7 +301,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 1106303,W6TUI,Karl,Selma,California,United States
 1106304,KK4TW,James,Clarksvile,Tennessee,United States
 1106306,KC6ORG,Alfredo,Perris,California,United States
-1106308,KD6QFO,Kevin,Apison,Tennessee,United States
+1106308,KD6QFO,Kevin,Apison,Tennessee,USA
 1106309,KK6MTG,Michael,Aliso Viejo,California,United States
 1106311,KM6FRL,Richard,La Puente,California,USA
 1106313,W6NEV,Marty,Sunnyvale,California,United States
@@ -958,7 +958,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 1107284,NH2FT,Joselito,San Diego,California,United States
 1107285,N6YTA,Rolando,Lakewood,California,United States
 1107286,W2YNN,Alex,Panorama,California,United States
-1107288,WB6NSO,Wayne,San Luis Obispo,California,United States
+1107288,WB6NSO,Wayne,San Luis Obispo,California,USA
 1107289,KI6LKD,Ray,Simi Valley,California,United States
 1107290,N6TCE,Robert,Tracy,California,United States
 1107294,K6VE,Richard,Palm Springs,California,United States
@@ -1424,7 +1424,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 1107966,N4DXB,Lewis,Tampa,Florida,United States
 1107967,KM6PXQ,William,Redwood City,California,United States
 1107968,KD7AAT,John,Nipomo,California,United States
-1107969,AA6SC,Stanley,Tehachapi,California,United States
+1107969,AA6SC,Stanley,Tehachapi,California,USA
 1107970,KI6YZL,Thomas,Santee,California,United States
 1107971,KK6YLU,Mary,Santee,California,United States
 1107972,KK6GFJ,Orlando,Barstow,California,United States
@@ -2131,7 +2131,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 1112358,N9AMI,John,Silver Springs,Nevada,United States
 1112359,KK4EXX,Richard,N. Port,Florida,United States
 1112360,WB4YUC,Bruce,N. Lauderdale,Florida,United States
-1112361,K2BWA,Paul,W. Palm Beach,Florida,United States
+1112361,K2BWA,Paul,W. Palm Beach,Florida,USA
 1112362,KK4KOQ,Charles,Orlando,Florida,United States
 1112363,K4KXX,John,Punta Gorda,Florida,United States
 1112365,KM4RYM,Richard,Lake Worth,Florida,United States
@@ -2264,7 +2264,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 1112548,KK4ZMZ,David,N. Fort Myers,Florida,United States
 1112550,W7HU,Elixander,Cutler Bay,Florida,United States
 1112552,W4LWZ,Lawrence,Cape Coral,Florida,United States
-1112553,W4FFW,Dan,Lantana,Florida,United States
+1112553,W4FFW,Dan,Lantana,Florida,USA
 1112554,KK4WDQ,Craig,Crestview,Florida,United States
 1112555,KD1EH,Tom,Boynton Beach,Florida,United States
 1112556,K4RZR,Scotty,Parkland,Florida,United States
@@ -3591,7 +3591,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 1126600,AC8FW,Philip,Gladwin,Michigan,United States
 1126605,N8JCC,John,Manton,Michigan,United States
 1126606,K8RDS,Richard,Portage,Michigan,United States
-1126607,KB8M,Doug,White Pigeon,Michigan,United States
+1126607,KB8M,Doug,White Pigeon,Michigan,USA
 1126608,KD8CXS,Lori,White Pigeon,Michigan,United States
 1126612,KE8ITV,Thomas,Westland,Michigan,United States
 1126613,K8HIT,David,Saint Joseph,Michigan,United States
@@ -4096,7 +4096,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 1136555,KD2NQT,Taylor,Spring Brook,New York,United States
 1136556,WX2PJR,Paul,Beaver Falls,New York,United States
 1136557,KD2CFE,Michael,Hermon,New York,United States
-1136561,WB2BOB,Robert,Richville,New York,United States
+1136561,WB2BOB,Robert,Richville,New York,USA
 1136564,N2NWS,David,Nesconset,New York,United States
 1136565,W2UXO,Dennis,Setauket,New York,United States
 1136568,KB2CHY,Bradley,Rochester,New York,United States
@@ -4933,7 +4933,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 1137727,KN4AUP,Noah,Vilas,N.Carolina,United States
 1137728,KM4ZPW,Heather,Waynesville,N.Carolina,United States
 1137729,WD4PVE,Calvin,Marion,N.Carolina,United States
-1137730,KB4QQJ,Rowlan,Burlington,N.Carolina,United States
+1137730,KB4QQJ,Rowlan,Burlington,N.Carolina,USA
 1137732,KF4LNQ,Joseph,Raleigh,N.Carolina,United States
 1137733,KB3TZF,Troy,Supply,N.Carolina,United States
 1137734,WC4RB,Bob,Hickory,N.Carolina,USA
@@ -17507,6 +17507,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 2082422,F4MWK,Yannick,Leguevin,Occitanie,France
 2082423,F4NGB,Filipe,Chatellerault,Nouvelle-Aquitaine,France
 2082424,F4NMP,Adam,Perros Guirec,,France
+2082425,F4NJW,Guillaume,,Grand Est,France
 2083001,F1IZL,Jean-Yves,La Tour Du Crieu,,France
 2083002,F4GEM,Arnaud,CORNEBARRIEU,,France
 2083003,F1BBG,Gerard,Tarascon sur ariege,,France
@@ -29417,6 +29418,8 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 2150730,EA5HDL,Ximo,Gandia,Valencia,Spain
 2150731,EA4JFS,Javier,Madrid,Madrid,Spain
 2150732,EB2DST,Bertol,Irun,Gipuzkoa,Spain
+2150733,EB2DST,Bertol,Irun,Gipuzkoa,Spain
+2150734,EA5JAI,Eduardo,,Valencia,Spain
 2157000,EA7IYR,Juan-Carlos,Granada,Granada,Spain
 2160001,HA8DJ,Sandor,Bordany,,Hungary
 2160002,HA4XA,Istvan,Budapest,,Hungary
@@ -30928,6 +30931,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 2180609,E73DPL,ISKRA,Bijeljina,All Regions,Bosnia and Hercegovina
 2180610,E74AU,Muamer,Sarajevo,All Regions,Bosnia and Hercegovina
 2180611,E78BZ,Zeljko,Travnik,,Bosnia and Hercegovina
+2180612,E77FIH,Fikret,Travnik,All Regions,Bosnia and Hercegovina
 2190001,9A5PH,Richard,Murter,,Croatia
 2190002,9A5DW,Johann,Zadar,,Croatia
 2190003,9A0W,Ivan,Oroslevje,,Croatia
@@ -30984,7 +30988,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 2190055,9A3BRV,Super6,Rijeka,,Croatia
 2190056,9A3GTB,Miro,Ogulin,,Croatia
 2190057,9A4DD,Zoran,Sesvete-Kraljevec,,Croatia
-2190058,9A4AM,Mariokt,Kutina,,Croatia
+2190058,9A4AM,Mario,Kutina,Sisak-Moslavina,Croatia
 2190059,9A3UJ,Zdenko,Kutina,,Croatia
 2190060,9A3APY,Adrijan,Zagreb,,Croatia
 2190061,9A3FSP,Spiro,Kastel Gomilica,,Croatia
@@ -32109,7 +32113,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 2200440,YT2TDL,Ljubisa,Trstenik,All Regions,Serbia
 2200441,YU8RD,Dragan,Kursumlija,All Regions,Serbia
 2200442,YT3NB,Boban,Arilje,All Regions,Serbia
-2200443,YU4CAG,Dušan,Belgrade,All Regions,Serbia
+2200443,YU4CAG,Dusan,Belgrade,All Regions,Serbia
 2200444,YU3FCM,Miloš,Bela Palanka,All Regions,Serbia
 2200445,YT2GMT,Miroslav,Trstenik,,Serbia
 2200447,YT2VPB,Perica,Vrnjacka Banja,All Regions,Serbia
@@ -32542,6 +32546,8 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 2200879,YT2ZE,Egeric,Stopanja,All Regions,Serbia
 2200880,YU7KP,Nemanja,Sombor,,Serbia
 2200881,YT2GTL,Miodrag,Belgrade,All Regions,Serbia
+2200882,YU1SE,Sasa,Stopanja,,Serbia
+2200883,YT1TIS,Darko,Zajecar,,Serbia
 2200999,YT3VD,Dejan,Belgrade,All Regions,Serbia
 2201000,YU4RIS,Ivan,Beograd,All Regions,Serbia
 2202222,YT5HOK,Marko,Beograd,All Regions,Serbia
@@ -35768,7 +35774,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 2223280,IK3GHR,BicFor,San Vito di Leguzzano,,Italy
 2223281,IW3MYV,Iw3myv,Conco,,Italy
 2223282,IN3FPJ,IN3FPJ,Pozza di Fassa,,Italy
-2223283,IN3FZO,Franco,Bolzano,,Italy
+2223283,IN3FZO,Franco,Bolzano,Veneto Trentino-AA Friuli-VG,Italy
 2223284,IK3DJB,IK3DJB,,,Italy
 2223285,IZ3XSM,IZ3XSM,,,Italy
 2223286,IZ3SWJ,IZ3SWJ,,,Italy
@@ -35866,7 +35872,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 2223378,IW3GNC,Daniele,Treviso,,Italy
 2223379,IV3DDN,Stefano,Monfalcone,,Italy
 2223380,IU3HTV,Stefano,Belluno,Veneto Trentino-AA Friuli-VG,Italy
-2223381,IN3FZO,Franco,Bolzano,,Italy
+2223381,IN3FZO,Franco,Bolzano,Veneto Trentino-AA Friuli-VG,Italy
 2223382,IU3BRC,IU3BRC,,,Italy
 2223383,IW3IMM,Iw3imm,Cencenighe Agordino,,Italy
 2223384,IW3EJH,Pierluigi,Rovigo,Veneto Trentino-AA Friuli-VG,Italy
@@ -38745,7 +38751,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 2226293,IU6HLF,Guerino,ROSETO DEGLI ABRUZZI,,Italy
 2226294,IK6XUL,Ik6xul,Pesaro,,Italy
 2226295,IU6UHH,Francesco,Carsoli,Marche Abruzzo,Italy
-2226296,IK6SMW,Blu3,Cingoli,,Italy
+2226296,IK6SMW,Francesco,Cingoli,Marche Abruzzo,Italy
 2226297,IW6MIF,Tbruno,LAquila,,Italy
 2226298,IK6JRJ,IK6JRJ,Pesaro,,Italy
 2226299,IU6IEG,Iu6IEG,PESARO,,Italy
@@ -39558,7 +39564,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 2227115,IU7EKF,Gianfilippo,Acquaviva Delle Fonti,Apulia Basilicata,Italy
 2227116,I8WWH,Giuseppe,Melfi,Apulia Basilicata,Italy
 2227117,IK7TAI,Marcello,Bari,Apulia Basilicata,Italy
-2227118,IK7DIJ,IK7DIJ,BARI,,Italy
+2227118,IK7DIJ,Ettore,Bari,Apulia Basilicata,Italy
 2227119,IZ7ZHZ,IZ7ZHZ,Molfetta,,Italy
 2227120,IZ7UVF,Stefano,Mola Di Bari,Apulia Basilicata,Italy
 2227121,IW7EHF,Michele,Ruvo di puglia,,Italy
@@ -43206,7 +43212,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 2230801,IW5CBL,Stefano,,,Italy
 2230802,IK1MOU,Sandro,,Piedmont Liguria Aosta,Italy
 2230803,IU0PCI,Luca,Velletri,Lazio Umbria Sardinia,Italy
-2230804,IZ7ECV,sava,Sava Taranto,Apulia Basilicata,Italy
+2230804,IZ7ECV,Arianna,Sava Taranto,Apulia Basilicata,Italy
 2230805,IV3BCP,Daniele,Aviano,Veneto Trentino-AA Friuli-VG,Italy
 2230806,IW2LSW,Luigi,Desio,Lombardia,Italy
 2230807,IZ5NTA,Andrea,Pontedera - Pisa,Toscana,Italy
@@ -45833,6 +45839,11 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 2233450,IN3LWD,Christian,,,Italy
 2233451,IV3LXD,Aleksandar,,,Italy
 2233452,IU1WYK,Davide,Torino,Piedmont Liguria Aosta,Italy
+2233453,IU1XMJ,Dario,Genoa,Piedmont Liguria Aosta,Italy
+2233454,IU2RVP,Stefano,Livigno,Lombardia,Italy
+2233455,IU3XNL,Marino,Marcon,Veneto Trentino-AA Friuli-VG,Italy
+2233456,IU3XKS,Barbara,,Veneto Trentino-AA Friuli-VG,Italy
+2233457,IU2XSN,Marco,Cremona,Lombardia,Italy
 2242222,IT9JFW,Lorenzo,Palermo,Sicily,Italy
 2260001,YO3DSG,Daniel,Bucharest,Bucuresti Ilfov,Romania
 2260002,YO6YLJ,Nicoleta,Tirgu-Mures,Brasov Covasna Harghita Mures Sibiu,Romania
@@ -49855,6 +49866,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 2300556,OK4PK,Pavel,,Pilsen Region,Czech Republic
 2300557,OK1LTE,Rudolf,Praha,Prague,Czech Republic
 2300558,OK2OL,Ondrej,Lutin,,Czech Republic
+2300559,OK2MIT,Michal,Praha,Prague,Czech Republic
 2301001,OK9DTZ,David,Prague,,Czech Republic
 2301002,OK3ZB,Zdenek,Praha,,Czech Republic
 2301003,OK1MX,Milan,Praha,Prague,Czech Republic
@@ -52002,6 +52014,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 2321342,OE3XKL,Oevsv,Kollmitzberg,Oberoesterreich,Austria
 2321343,OE3ANC,Andreas,Traisen,Niederoesterreich,Austria
 2321344,OE3DFU,Dieter,,Niederoesterreich,Austria
+2321345,OE1NPS,Peter,Wien,Wien,Austria
 2322001,OE2AIP,Philipp,Slazburg,,Austria
 2322002,OE2WAO,Michael,Obertrum Am See,Salzburg,Austria
 2322003,OE2KLM,Herwig,Saalfelden,,Austria
@@ -64281,7 +64294,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 2351084,M6DZA,Darren,Elstree,,United Kingdom
 2351085,G8POK,Graham,Dewsbury,,United Kingdom
 2351086,G8NZR,Kay,Mirfield,,United Kingdom
-2351087,G7TEM,Matthew,Portsmouth,,United Kingdom
+2351087,G7TEM,Matthew,Gosport,England,United Kingdom
 2351088,M0OPG,Owain,Worcester,England,United Kingdom
 2351089,M0OPG,Owain,Worcester,England,United Kingdom
 2351090,G7TGF,Alan,Barnsley,,United Kingdom
@@ -65194,7 +65207,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 2352006,M0CVN,Adam,Maidstone,,United Kingdom
 2352007,M0LJT,Albert,Bristol,,United Kingdom
 2352008,G0WCI,Mark,Bilston,,United Kingdom
-2352009,G7TEM,Matthew,Portsmouth,,United Kingdom
+2352009,G7TEM,Matthew,Gosport,England,United Kingdom
 2352010,G7EOB,Dean,London,,United Kingdom
 2352011,2E0JXP,Jani,Plymouth,,United Kingdom
 2352012,2E0ZAP,Robert,Tamworth,,United Kingdom
@@ -68528,7 +68541,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 2355392,M0MMS,Mark,Heidelberg GERMANY,England,United Kingdom
 2355393,G1SCV,Alan,Gloucester,England,United Kingdom
 2355394,MI0TLG,William,Lisburn,,United Kingdom
-2355395,2I0MAR,2I0MAR,BELFAST,,United Kingdom
+2355395,2I0MAR,Mark,Belfast,Northern Ireland,United Kingdom
 2355396,MI0JZZ,Chris,Coleraine,,United Kingdom
 2355397,2I0KXY,Robbie,Newry,,United Kingdom
 2355398,2I0WMN,William,Newry,,United Kingdom
@@ -72717,6 +72730,11 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 2359656,M7ZAK,Syed,E. Grinstead,England,United Kingdom
 2359657,MB6ST,Stevie,Aberdeenshire,Scotland,United Kingdom
 2359658,2E0FVF,John,Alsagers Bank,,United Kingdom
+2359659,M7PNQ,Mark,Manchester,,United Kingdom
+2359660,M7YZA,Andrew,Belfast,Northern Ireland,United Kingdom
+2359661,G0IZL,Nigel,,,United Kingdom
+2359662,M7JCT,Michael,London,,United Kingdom
+2359663,M7IMN,Dennis,London,England,United Kingdom
 2360000,M0NOA,Anthony,Leeds,England,United Kingdom
 2360001,M1HAC,Alex,Southampton,England,United Kingdom
 2360002,M1HAC,Alex,Southampton,England,United Kingdom
@@ -75714,7 +75732,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 2401208,SH6MAV,Fredrik,Kungsbacka,Halland,Sweden
 2401209,SA6LIB,Alex,Gothenburg,Vastra Gotaland,Sweden
 2401210,SA6KTY,Luna,Gothenburg,Vastra Gotaland,Sweden
-2401211,SH6FCC,Fredrik,Lindome,Vastra Gotaland,Sweden
+2401211,SA6FCC,Fredrik,Lindome,Vastra Gotaland,Sweden
 2401212,SA4KKR,Kennet,Saagmyra,Dalarna,Sweden
 2401213,SH6HEX,Noor,Gothenburg,Vastra Gotaland,Sweden
 2401214,SH5KMZ,Kristian,Motala,Ostergotland,Sweden
@@ -75780,6 +75798,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 2401274,SM7WBA,Stefan,Helsingborg,Skane,Sweden
 2401275,SH7NCR,Kalle,,,Sweden
 2401276,SH7MED,Marcus,Jonkoping,Jonkoping,Sweden
+2401277,SH6KPM,Peter,Bengtsfors,Vastra Gotaland,Sweden
 2402001,SA2CMY,Tomas,Lulea,Norrbotten,Sweden
 2402002,SA2BNO,Peter,Kiruna,,Sweden
 2402003,SA2CJG,Mikael,Kiruna,,Sweden
@@ -80598,6 +80617,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 2470128,YL3ASJ,Jevgenijs,Riga,All Regions,Latvia
 2470129,YL1SA,SNDC,Sigulda,All Regions,Latvia
 2470130,YL3AWY,Kaspars,Valmiera,All Regions,Latvia
+2470131,YL3ASC,Martins,Jaunpeternieki,All Regions,Latvia
 2480001,ES2AST,Marek,Kose,All Regions,Estonia
 2480002,ES2FJR,Ivan,Viimsi Lubja Kula,,Estonia
 2480003,ES1BRD,Dmitri,Tallinn,All Regions,Estonia
@@ -85205,7 +85225,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 2550768,UT2UBJ,Andrii,Kiev,All Regions,Ukraine
 2550769,UW5EQV,Serhii,Dnipro,All Regions,Ukraine
 2550770,UW5EQA,Roman,Kamianske,All Regions,Ukraine
-2550771,UW5EPE,Serhii,None,All Regions,Ukraine
+2550771,UW5EPE,Yasen,None,All Regions,Ukraine
 2550772,UT2UBP,Stanislav,Kyiv,All Regions,Ukraine
 2550773,UT2UBQ,Heorhii,Kyiv,All Regions,Ukraine
 2550774,US1IAA,Vasyl,Null,All Regions,Ukraine
@@ -87128,7 +87148,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 2601495,SQ1DEX,Kamil,Swinoujscie,W.Pomerania,Poland
 2601496,SQ8EP,Zdzislaw,Swidnik,Lublin,Poland
 2601497,SP3SOT,Marek,Pila,PLWP,Poland
-2601499,SP9XE,Krzysztof,Swietochłowice,śląskie,Poland
+2601499,SP9XE,Krzysztof,Swietochlowice,śląskie,Poland
 2601500,SP3MS,Maciej,Miedzychod,,Poland
 2601501,SP9HKA,Kamil,Rybnik,śląskie,Poland
 2601502,SP3DML,Michal,Biskupice Zabaryczne,PLWP,Poland
@@ -90175,10 +90195,15 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 2604662,SP7SZJ,Krzysztof,Lodz,łódzkie,Poland
 2604663,SQ6NTG,Wojciech,Legnica,dolnośląskie,Poland
 2604664,SQ7KWA,Krzysztof,,łódzkie,Poland
+2604665,SP3LSN,Patryk,,PolandWP,Poland
+2604666,SQ9AVI,Lukasz,Pluzniczka,śląskie,Poland
+2604667,SQ5FJM,Przemyslaw,Warszawa,Mazovia,Poland
+2604668,SP9XE,Krzysztof,Swietochlowice,śląskie,Poland
 2605001,SP5GDM,Jan,Wierzbica,,Poland
 2605002,SP5GDM,Jan,Wierzbica,,Poland
 2605003,SP5GDM,Jan,Wierzbica,,Poland
 2605004,SP5TAV,Artur,Warszawa,,Poland
+2605005,SP5GG,Grzegorz,Kurpie,Mazovia,Poland
 2605006,SQ5AGQ,Tomasz,Warszawa,,Poland
 2605007,SP5QWK,Artur,Lowicz,łódzkie,Poland
 2605008,SQ5STX,Pawel,Warszawa,,Poland
@@ -107123,7 +107148,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 2636316,DL2ZBK,Joerg-Peter,Vellmar,Hessen,Germany
 2636317,DH3KAR,Gabriel,Roesrath,N.Rhine-Westphalia,Germany
 2636318,DB9BI,Justus,Isen,Bayern,Germany
-2636319,DO6AM,Andy,Kiel,Hamburg Schleswig-Holstein,Germany
+2636319,DB4AM,Andy,Kiel,Hamburg Schleswig-Holstein,Germany
 2636320,DN9EMI,Muhammed,Salzgitter,Niedersachsen Bremen,Germany
 2636321,DF9AE,Kurt,Alfeld,Niedersachsen Bremen,Germany
 2636322,DO1JG,Jens,Olching,Bayern,Germany
@@ -110983,6 +111008,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 2680931,CT3FI,Luis,Funchal,Madeira,Portugal
 2680932,CT2IVZ,Jose,Coimbra,Regiao Centro,Portugal
 2680933,CR7CJA,Paulo,,Regiao Norte,Portugal
+2680934,CR7BNE,Joao,Almada,Regiao de Lisboa,Portugal
 2681001,CT2HMR,Manuel,Amarante,Regiao Norte,Portugal
 2681002,CT1DQV,Eduardo,Chaves,Regiao Norte,Portugal
 2681003,CT2GSW,Rui,Maia,Regiao Norte,Portugal
@@ -111941,6 +111967,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 2700091,LX1BR,Bernard,Redange Attert,All Regions,Luxemburg
 2700092,LX2CL,Christian,Belvaux,All Regions,Luxemburg
 2700093,LX7CRC,Cedric,Esch-Sur-Alzette,All Regions,Luxemburg
+2700094,LX1YCV,Mate,Mamer,All Regions,Luxemburg
 2701001,LX1CK,Christian,Hautcharage,All Regions,Luxemburg
 2701002,LX2KA,Arsne,Kayl,,Luxemburg
 2701003,LX1SC,Claude,Oberkorn,,Luxemburg
@@ -116520,7 +116547,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 2862829,TA3APP,Mehmet,Osmangazi,,Turkiye
 2862830,TA1BBD,Erdem,Istanbul,Marmara Region,Turkiye
 2862831,TA7KY,Kadir,Sivas,Central Anatolia Region,Turkiye
-2862832,TA5ALY,Özgün,ANTAKYA,,Turkiye
+2862832,TA5KU,Ozgun,Antakya,,Turkiye
 2862833,TA1BAP,Harun,Istanbul,Marmara Region,Turkiye
 2862834,TA3CTC,Volkan,Karsiyaka,,Turkiye
 2862835,TA1BBC,Tuncay,Istanbul Bakirkoy,,Turkiye
@@ -119639,7 +119666,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 2866062,TA2KRB,İsmail,Karabük,Black Sea Region,Turkiye
 2866063,TA2ROX,Ömer,Ankara,Central Anatolia Region,Turkiye
 2866064,TB3BBL,Levent,MANİSA,Aegean Region,Turkiye
-2866065,TB9GCC,Orhan,bitlis,Aegean Region,Turkiye
+2866065,TB9GCC,Orhan,Bitlis,Southeastern Anatolia Region,Turkiye
 2866066,TA6AHE,Hamdi,corum,Black Sea Region,Turkiye
 2866067,TA4HEN,Hiimmet,Denizli,Aegean Region,Turkiye
 2866068,TB2UUR,Uguralp,Istanbul,Marmara Region,Turkiye
@@ -122508,6 +122535,12 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 2868957,TB3CKB,Kubra,Bandirma,Marmara Region,Turkiye
 2868958,TA7MDE,Murat,Gumushane,,Turkiye
 2868959,TA6ERT,Ertugrul,,,Turkiye
+2868960,TA3NAY,Nursel,Bursa,Marmara Region,Turkiye
+2868961,TB5ATK,Tarik,Adana,Mediterranean Region,Turkiye
+2868962,TA4ZAG,Hayati,Aydin,Aegean Region,Turkiye
+2868963,TA1GED,Emircan,,Marmara Region,Turkiye
+2868964,TB2CKO,Orhan,Istanbul,Marmara Region,Turkiye
+2868965,TA7ZAM,Yusuf,Kayseri,Central Anatolia Region,Turkiye
 2869000,TA2EOU,Emre,Ankara,Central Anatolia Region,Turkiye
 2880001,OY8W,Steffen,Kollafjordur,All Regions,Faroe Islands
 2880002,OY1DZ,Oy1dz,Hoyvik,,Faroe Islands
@@ -127819,7 +127852,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 3024914,VA3GY,Ewan,Belwood,Ontario,Canada
 3024915,VE6JFD,Jamieson,Morinville,Alberta,Canada
 3024916,VE4JAH,John,Winnipeg,Manitoba,Canada
-3024917,VE2NDZ,Norman,Ile-Perrot,Quebec,Canada
+3024917,VE2NDZ,Normand,Ile-Perrot,Quebec,Canada
 3024918,VE7HUJ,Al,White Rock,British Columbia,Canada
 3024919,VE6AKN,Vinh,Calgary,Alberta,Canada
 3024920,VE3OOZ,Denis,Espanola,Ontario,Canada
@@ -130318,6 +130351,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 3027627,VA7JTN,Jatin,Surrey,British Columbia,Canada
 3027628,VA7KMZ,Gregor,,British Columbia,Canada
 3027629,VE4WX,John,,Manitoba,Canada
+3027630,VE4EMT,Douglas,Winnipeg,Manitoba,Canada
 3028002,VE3YUL,John,Ottawa,Yukon,Canada
 3028005,VE3GCT,Gary,N. York,Yukon,Canada
 3028006,VE3YCX,Sean,Anonymous,Ontario,Canada
@@ -131850,7 +131884,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 3101558,KC3KQD,Joseph,Fairfield,Pennsylvania,United States
 3101559,K7CT,Richard,Las Vegas,Nevada,United States
 3101560,KC1CSJ,Scott,Bethlehem,New Hampshire,United States
-3101561,K5GAM,Geroge,Sherwood,Arkansas,United States
+3101561,K5GAM,Aaron,N. Little Rock,Arkansas,United States
 3101562,KD1H,Roy,Manchester,Connecticut,United States
 3101563,KM6TTV,Erin,Claremont,California,United States
 3101564,N2CGA,Robert,Marco Island,Florida,United States
@@ -136051,7 +136085,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 3105954,KD0AEY,Timothy,York,Pennsylvania,United States
 3105955,W9JGH,James,Brookfield,Illinois,United States
 3105956,WA0VLC,Robert,Marion,Iowa,United States
-3105957,KG1X,Scot,Olin,Iowa,USA
+3105957,KG1X,Scot,Olin,Iowa,United States
 3105958,K4CGT,Donald,White,Georgia,United States
 3105959,KB2GDZ,Larry,Nedrow,New York,United States
 3105960,W4NMS,Patrick,Cary,N.Carolina,United States
@@ -140325,7 +140359,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 3110387,KN4LHC,John,Godwin,N.Carolina,United States
 3110388,KB1IJD,Kendall,Lewiston,Maine,United States
 3110389,KC5AJP,AJ,Lake Charles,Louisiana,United States
-3110390,AA4YB,Larry,Florence,Alabama,United States
+3110390,AA4YB,Larry,Florence,Alabama,USA
 3110392,N7KHZ,Robert,Tucson,Arizona,United States
 3110393,W4KEK,Grant,Boynton Beach,Florida,United States
 3110394,W4KEK,Grant,Boynton Beach,Florida,United States
@@ -143829,7 +143863,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 3114009,KC1IBC,Michael,Methuen,Massachusetts,United States
 3114012,N4LAX,Edward,Woodstock,Georgia,United States
 3114013,N4LAX,Edward,Woodstock,Georgia,United States
-3114014,W4WHC,Bill,Irvington,Alabama,United States
+3114014,W4WHC,Bill,Irvington,Alabama,USA
 3114015,K7HLN,Robert,Helena,Montana,United States
 3114016,KN4OZF,Allan,Winchester,Virginia,United States
 3114017,KC1KIW,Joseph,Branford,Connecticut,United States
@@ -144487,7 +144521,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 3114690,AL6F,Harry,N. Pole,Alaska,United States
 3114691,KO6KOZ,Jolie,Encino,California,United States
 3114692,W2MCF,Marie-Claude,New York,New York,United States
-3114693,K6FTL,Alexandru,Mission Viejo,California,United States
+3114693,K6FTL,Alex,San Diego,California,United States
 3114694,K5HUA,Robert,Palestine,Texas,United States
 3114696,KF4VWJ,Zachary,Hixson,Tennessee,United States
 3114697,KF4VWJ,Zachary,Hixson,Tennessee,United States
@@ -152230,7 +152264,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 3122732,W4PCN,Outer,Nags Head,N.Carolina,United States
 3122733,W4PCN,Outer,Nags Head,N.Carolina,United States
 3122734,W4PCN,Outer,Nags Head,N.Carolina,United States
-3122735,K4MIN,William,Abingdon,Virginia,United States
+3122735,K4MIN,William,Bristol,Virginia,United States
 3122736,W6YMJ,Yair,Long Beach,California,United States
 3122737,KC4JFA,Alexander,Columbia,S.Carolina,United States
 3122738,N4ZQE,Edward,Chuluota,Florida,United States
@@ -152587,7 +152621,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 3123098,W1MAE,Mike,Oakland,Maine,United States
 3123099,KB1ITI,Goodwin,Augusta,Maine,United States
 3123100,KB1TCE,Stephen,Owls Head,Maine,United States
-3123101,K1GUP,Gerald,Carmel,Maine,United States
+3123101,K1GUP,Gerald,Carmel,Maine,USA
 3123102,AA1LO,David,Wells,Maine,United States
 3123103,KV1B,Doug,Belfast,Maine,United States
 3123104,KD1O,Stephen,Knox,Maine,United States
@@ -153893,7 +153927,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 3124447,KC3HXJ,Richard,Bel Air,Maryland,United States
 3124448,N3TJO,Thomas,Scaggsville,Maryland,United States
 3124449,K3MVP,Shaun,Rising Sun,Maryland,United States
-3124450,WB3BLL,Randall,E. Petersburg,Pennsylvania,United States
+3124450,WB3BLL,Randall,E. Petersburg,Pennsylvania,USA
 3124451,K3HP,Timothy,Myersville,Maryland,United States
 3124452,W3YR,Theodore,Forest Hill,Maryland,United States
 3124453,KJ3MEE,James,Frederick,Maryland,United States
@@ -154447,7 +154481,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 3125015,KX1M,Jim,Northborough,Massachusetts,United States
 3125016,NM1B,Matthew,Worcester,Massachusetts,United States
 3125017,KT1U,Vivian,Mendon,Massachusetts,United States
-3125018,N1GAS,Glenn,Braintree,Massachusetts,United States
+3125018,N1GAS,Glenn,Noank,Connecticut,United States
 3125019,K1XJM,Jay,Boston,Massachusetts,United States
 3125020,NO1A,Mark,Acton,Massachusetts,United States
 3125021,K1JWB,John,Whitinsville,Massachusetts,United States
@@ -156335,7 +156369,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 3126978,K8JBD,James,Superior Township,Michigan,United States
 3126979,K8JAD,Jeremy,Tecumseh,Michigan,United States
 3126980,K8ILS,Kara,Ada,Michigan,United States
-3126981,KB8M,Doug,White Pigeon,Michigan,United States
+3126981,KB8M,Doug,White Pigeon,Michigan,USA
 3126982,WC8H,Hermon,Temperance,Michigan,United States
 3126983,AB8JR,James,W. Bloomfield,Michigan,United States
 3126984,KE8FKZ,Cade,Middleville,Michigan,USA
@@ -157420,6 +157454,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 3128096,KC5FPL,James,Senatobia,Mississippi,United States
 3128097,K5OLV,Dennis,Olive Branch,Mississippi,United States
 3128098,KG5ROD,James,Laurel,Mississippi,United States
+3128099,KG5NUB,Phillip,Waynesboro,Mississippi,United States
 3128100,W5NRU,Jeffery,Ellisville,Mississippi,United States
 3128101,N5JSG,Jeffery,Ellisville,Mississippi,USA
 3128103,N5HOA,Mary,Ellisville,Mississippi,United States
@@ -160218,17 +160253,17 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 3131007,KC0HYI,George,Murray,Nebraska,United States
 3131008,WB0EMU,Neil,Papillion,Nebraska,United States
 3131009,WA0RJR,George,Murray,Nebraska,United States
-3131010,N0GOZ,Dave,Ralston,Nebraska,United States
+3131010,N0GOZ,Dave,Ralston,Nebraska,USA
 3131011,KA0KCV,Jim,Bellevue,Nebraska,United States
 3131012,KC0HLB,Barb,Bellevue,Nebraska,United States
 3131014,KC0HYI,George,Murray,Nebraska,United States
 3131015,WA0RJR,George,Murray,Nebraska,United States
 3131016,WB0QQK,Frank,Omaha,Nebraska,United States
-3131017,N0GOZ,Dave,Ralston,Nebraska,United States
+3131017,N0GOZ,Dave,Ralston,Nebraska,USA
 3131018,KD0OIC,Kelly,Bellevue,Nebraska,United States
 3131019,WB0QQK,Frank,Omaha,Nebraska,United States
 3131021,KB0ZZT,George,Bellevue,Nebraska,United States
-3131022,N0GOZ,Dave,Ralston,Nebraska,United States
+3131022,N0GOZ,Dave,Ralston,Nebraska,USA
 3131023,WB0QQK,Frank,Omaha,Nebraska,United States
 3131024,N9WHM,Nathan,Onawa,Iowa,United States
 3131025,KE0XQ,Bill,Omaha,Nebraska,United States
@@ -160809,7 +160844,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 3131617,KE0JUN,Thomas,Licking,Missouri,United States
 3131618,N8LOL,Michael,Canton,Michigan,United States
 3131619,K9KTU,Frank,Chicago,Illinois,United States
-3131620,KA7GEN,Walter,Bend,Oregon,United States
+3131620,KA7GEN,Walter,Bend,Oregon,USA
 3131621,N8LOL,Michael,Canton,Michigan,United States
 3131622,KE0QYZ,Thomas,Denver,Colorada,United States
 3131623,N3RCI,Richard,Oxford,Pennsylvania,United States
@@ -163551,7 +163586,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 3134462,N2EVD,John,Bergenfield,New Jersey,United States
 3134463,NO2EL,Noel,Whippany,New Jersey,United States
 3134464,KG2CM,Anthony,Oakhurst,New Jersey,United States
-3134465,N2GXT,Keith,Maywood,New Jersey,United States
+3134465,N2GXT,Keith,Maywood,New Jersey,USA
 3134466,NX3I,Thomas,Brigantine,New Jersey,United States
 3134467,KC2RST,William,Randolph,New Jersey,United States
 3134468,KC2VRJ,Paul,Goldsboro,N.Carolina,United States
@@ -170341,7 +170376,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 3141511,WB5PFL,Sibley,Copperas Cove,Texas,United States
 3141512,N6EAJ,Matthew,Escondido,California,United States
 3141513,WX4ZAC,Zachary,Ashville,Alabama,United States
-3141514,KD9RCL,Clarence,Elmhurst,Illinois,United States
+3141514,KD9RCL,Clarence,Elmhurst,Illinois,USA
 3141515,KD6EZZ,Glen,New York,New York,United States
 3141516,KN4DCO,Bryant,Winston Salem,N.Carolina,United States
 3141517,KC9FSW,Steven,Racine,Wisconsin,United States
@@ -172893,7 +172928,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 3144135,W9NWR,Charles,Appleton,Wisconsin,United States
 3144136,WB5OSM,Merlin,Owasso,Oklahoma,United States
 3144137,WD8RVK,John,Newark,Ohio,United States
-3144138,KA3I,Kenneth,Pleasant Grove,Utah,United States
+3144138,KA3I,Kenneth,Pleasant Grove,Utah,USA
 3144139,KG5WLI,Jose,San Angelo,Texas,United States
 3144140,KP4GRC,German,San Juan,,United States
 3144141,N9BLE,Clifford,Maple Park,Illinois,United States
@@ -173048,7 +173083,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 3144293,K9OBX,Jeffery,Johnston City,Illinois,United States
 3144294,K9OBX,Jeffery,Johnston City,Illinois,United States
 3144295,KD2DUK,Anna,Fords,New Jersey,United States
-3144296,KD9HWK,Matthew,Sycamore,Illinois,United States
+3144296,KD9HWK,Matthew,Sycamore,Illinois,USA
 3144297,W5DTB,Daren,Midland,Texas,United States
 3144298,W5DTB,Daren,Midland,Texas,United States
 3144299,KC7RD,Robert,Gilbert,Arizona,United States
@@ -177999,7 +178034,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 3149439,W4FMD,Steve,Fairfax,Virginia,United States
 3149440,AK6KA,Robert,Occidental,California,United States
 3149441,KF4DVW,Joshua,Heflin,Alabama,United States
-3149442,KA4YCE,Richard,Fort Pierce,Florida,United States
+3149442,KA4YCE,Richard,Fort Pierce,Florida,USA
 3149443,KN6DRD,Khanh,Garden Grove,California,United States
 3149444,KD4NH,Gerald,Hampton,Tennessee,United States
 3149445,K1MEL,Mark,Salt Lake City,Utah,United States
@@ -180388,7 +180423,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 3151913,KK4NDE,Matthew,Fredericksburg,Virginia,United States
 3151914,K4HWK,Paul,Fredericksburg,Virginia,United States
 3151916,KC2DA,Bill,Annandale,Virginia,United States
-3151917,K4LYL,Larry,Forest,Virginia,United States
+3151917,K4LYL,Larry,Forest,Virginia,USA
 3151918,K4LBG,John,Lynchburg,Virginia,United States
 3151919,W2JWP,John,Arlington,Virginia,United States
 3151920,KI4IHC,Daniel,Fairfax,Virginia,United States
@@ -181323,7 +181358,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 3152870,N9LVP,Janet,Oak Forest,Illinois,United States
 3152871,KN4URY,Joseph,Green Bay,Virginia,United States
 3152872,N3RSE,Anthony,Lewes,Delaware,United States
-3152873,K4BTA,Luis,Marietta,Georgia,United States
+3152873,K4BTA,Luis,Marietta,Georgia,USA
 3152874,N7SGT,Richard,Alamogordo,New Mexico,USA
 3152875,KC4ECR,Britt,Fort Mill,S.Carolina,United States
 3152876,K0CV,Carl,Maple Grove,Minnesota,United States
@@ -181445,7 +181480,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 3152995,KC5ILO,Thomas,Clarksville,Texas,United States
 3152996,KC5ILO,Thomas,Clarksville,Texas,United States
 3152997,KD9NYQ,Steven,Valparaiso,Indiana,United States
-3152998,KC9KRB,Patrick,Edinburg,Illinois,United States
+3152998,KC9KRB,Rick,Edinburg,Illinois,United States
 3152999,K7MR,Rob,Troutdale,Oregon,United States
 3153000,KE8MYN,James,Cincinnati,Ohio,United States
 3153001,KD7AKB,Chris,Bremerton,Washington,United States
@@ -181746,7 +181781,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 3153308,KI7DMJ,Leeray,Ferndale,Washington,United States
 3153309,AG7S,Raymond,Pasco,Washington,United States
 3153310,AA4ZM,Abigail,Orlando,Florida,United States
-3153311,W7NDN,Daniel,Port Orchard,Washington,United States
+3153311,W7NDN,Daniel,Port Orchard,Washington,USA
 3153312,WA7ZUS,Michael,Mount Vernon,Washington,United States
 3153313,K7ZVV,Seth,Longview,Washington,United States
 3153314,W6DLM,Donald,Everett,Washington,United States
@@ -183312,7 +183347,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 3154926,KG7EMS,Mike,Leavenworth,Washington,United States
 3154927,W1SPS,Richard,Torrington,Connecticut,United States
 3154928,N2PES,Philip,E. Islip,New York,United States
-3154929,K4TQL,Bruce,Cartersville,Georgia,United States
+3154929,K4TQL,Bruce,Cartersville,Georgia,USA
 3154932,KN4GDZ,Mickey,Granite Falls,N.Carolina,United States
 3154933,KC0SDQ,Douglas,N. Bend,Washington,United States
 3154934,N3RZL,Michael,Brockway,Pennsylvania,United States
@@ -184304,7 +184339,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 3155951,N2DML,David,Somerset,New Jersey,United States
 3155952,N6FRW,Jeffrey,Hemet,California,United States
 3155953,KN6FVA,Anthony,El CAJON,California,United States
-3155954,WX1D,BJ,Kennebunk,Maine,United States
+3155954,WX1D,BJ,Kennebunk,Maine,USA
 3155955,AA7BD,Darrell,Portland,Oregon,United States
 3155956,AC2RE,Joseph,Kings Park,New York,United States
 3155957,AE0CG,Michael,Dardenne Prairie,Missouri,United States
@@ -186146,7 +186181,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 3157832,WF2Z,Matthew,Micco Fl,Florida,United States
 3157833,K4DPA,Dawson,Jasper,Florida,United States
 3157834,KN4EWL,John,Panama City,Florida,United States
-3157835,W4FFW,Dan,Lantana,Florida,United States
+3157835,W4FFW,Dan,Lantana,Florida,USA
 3157836,W1JXG,Daniel,Lee,Florida,United States
 3157837,KS4GD,Jonathan,Ormond Beach,Florida,United States
 3157838,KK4NUJ,Robert,Port Saint Lucie,Florida,United States
@@ -189077,7 +189112,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 3160829,NC4TE,Christopher,Kinston,N.Carolina,United States
 3160830,KI4SFB,Kenny,La Grange,Kentucky,United States
 3160831,KG4YFA,Joshua,Joelton,Tennessee,United States
-3160832,K0FG,Fred,Sunrise Beach,Missouri,USA
+3160832,K0FG,Fred,Sunrise Beach,Missouri,United States
 3160833,NA6MF,NASA,Mountain View,California,United States
 3160834,KF7AHO,Daniel,Tracyton,Washington,United States
 3160836,K0YP,Douglas,San Antonio,Texas,United States
@@ -190991,7 +191026,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 3162782,N0ZTN,Peter,Longmont,Colorada,United States
 3162783,KN6HDF,Andrew,Dana Point,California,United States
 3162784,K1SEA,Kurt,Manchester,Massachusetts,United States
-3162785,KG7ELE,Luis,Redmond,Washington,United States
+3162785,KG7ELE,Javi,Redmond,Washington,United States
 3162786,WX4RRR,Ronald,Plattsmouth,Nebraska,United States
 3162787,KD5SBC,Thomas,Falkner,Mississippi,United States
 3162788,KN4CRW,Kingsley,Lithia Springs,Georgia,United States
@@ -191192,7 +191227,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 3162989,KC9DLP,Caleb,Tipp City,Ohio,United States
 3162990,KC8CIE,Timothy,Three Rivers,Michigan,United States
 3162991,WD4DX,Brian,Tucker,Georgia,United States
-3162992,N8HDT,Donald,Ishpeming,Michigan,United States
+3162992,N8HDT,Donald,Ishpeming,Michigan,USA
 3162993,N7DMR,Kun,Acadia,California,United States
 3162994,KB0CIV,Jeremy,Elk River,Minnesota,United States
 3162995,KM4ATK,Allan,Bastrop,Texas,United States
@@ -194889,7 +194924,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 3166756,KO4CGX,Clayton,New Tazewell,Tennessee,United States
 3166757,KK4LB,David,W. Alexandria,Ohio,United States
 3166758,KD9PNZ,James,Naperville,Illinois,United States
-3166759,W9HQV,Daniel,Harlingen,Texas,United States
+3166759,W9HQV,Daniel,Harlingen,Texas,USA
 3166760,KO4EAC,Scott,Dallas,Georgia,United States
 3166761,KK6HKK,Dusty,Long Beach,California,United States
 3166762,K4BWW,Michael,Pace,Florida,United States
@@ -198654,7 +198689,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 3170583,KC1NUN,Douglas,Keene,New Hampshire,United States
 3170584,KD9KVF,John,Crown Point,Indiana,United States
 3170585,K8BLZ,Thomas,Miamisburg,Ohio,United States
-3170586,N6OUI,William,Fallbrook,California,United States
+3170586,N6OUI,William,Fallbrook,California,USA
 3170587,KJ4SYP,Michael,Mocksville,N.Carolina,United States
 3170588,N0JLF,Jesse,Lebanon,Tennessee,United States
 3170589,KC2KJO,Stu,Clyde,New York,United States
@@ -200416,7 +200451,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 3172370,KC1NRQ,Bruce,Meriden,Connecticut,United States
 3172371,AD8AL,Kirk,W. Jefferson,Ohio,United States
 3172372,N3XWB,Robert,Mechanicsburg,Pennsylvania,United States
-3172373,N1WWJ,Lee,Andover,Massachusetts,United States
+3172373,N1WWJ,Lee,Middleton,New Hampshire,United States
 3172374,AB4O,John,Erwin,Tennessee,United States
 3172375,KJ6BYK,Rene,Stockton,California,United States
 3172376,K7STB,Stuart,Saint HELENS,Oregon,United States
@@ -201511,7 +201546,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 3173483,KO4JUQ,Ed,TAMPA,Florida,United States
 3173484,K2KGR,Glenn,Hudson Falls,New York,United States
 3173485,WV4O,Josh,Murray,Kentucky,United States
-3173486,KO4FKC,Russell,Knoxville,Tennessee,United States
+3173486,K4FKC,Russell,Knoxville,Tennessee,United States
 3173487,W3TMP,Marc,Eagleville,Pennsylvania,United States
 3173488,KF4CSS,Michael,Rochester Hills,Michigan,United States
 3173489,K7NSS,National,Leesburg,Virginia,United States
@@ -202430,7 +202465,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 3174417,K0CCA,Matt,Cottage Grove,Minnesota,United States
 3174418,N1MRI,Kevin,N. Haven,Connecticut,United States
 3174419,W4IRT,Tracy,Murray,Kentucky,United States
-3174420,W5PGZ,William,Houston,Texas,United States
+3174420,W5PGZ,William,Houston,Texas,USA
 3174421,N5MAK,Michael,Tuttle,Oklahoma,United States
 3174422,KL5AY,Patrick,Chancellor,Alabama,United States
 3174423,KC3KOB,Christopher,Harrison City,Pennsylvania,United States
@@ -203029,7 +203064,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 3175020,KO4DTZ,Jonnie,Nashville,Tennessee,United States
 3175021,W4AFD,Richard,Neptune,New Jersey,United States
 3175022,KF0CYO,Timothy,Kansas City,Missouri,United States
-3175023,K1PMD,Peter,Somers,Connecticut,United States
+3175023,K1PMD,Peter,Taylorsville,N.Carolina,United States
 3175024,KJ7PAZ,Michael,Coquille,Oregon,United States
 3175025,KD9OKS,Daniel,River Falls,Wisconsin,United States
 3175026,KB1IKN,Matthew,Greenland,New Hampshire,United States
@@ -206671,7 +206706,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 3178706,KJ7KFW,Jeffrey,Salt Lake City,Utah,United States
 3178707,KE0BOE,John,Lakewood,Colorada,United States
 3178708,W0IOU,Todd,Altoona,Iowa,United States
-3178709,W0JJG,Jerry,Centennial,Colorada,United States
+3178709,W0JJG,JJ,Centennial,Colorada,United States
 3178710,KC7UDH,Chris,tucson,Arizona,United States
 3178711,WA0SXV,Michael,Arroyo Seco,New Mexico,United States
 3178712,KO4NYE,Jacob,Cordova,Tennessee,United States
@@ -208145,7 +208180,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 3180205,KI5OOV,Jeffrey,Big Spring,Texas,United States
 3180206,K7BQ,Kenton,Eugene,Oregon,United States
 3180207,AC8HY,Roger,E. Liverpool,Ohio,United States
-3180208,K6UIT,John,Gardnerville,Nevada,United States
+3180208,K6UIT,John,Gardnerville,Nevada,USA
 3180209,N9RMG,Richard,Pekin,Illinois,United States
 3180210,KJ7WXN,Nathanael,Roseburg,Oregon,United States
 3180211,AH2EJ,Shane,Chesapeake,Virginia,United States
@@ -217959,7 +217994,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 3190182,N2QXM,Robert,Flemington,New Jersey,United States
 3190183,KL7KO,Kathleen,Anchorage,Alaska,United States
 3190184,KO4DRC,Melvin,Onley,Virginia,United States
-3190185,KK7DWZ,Devon,Ten Sleep,Wyoming,United States
+3190185,KK7DWZ,Devon,Sturgeon Bay,Wisconsin,United States
 3190186,KI4HFY,Curtiss,Southport,N.Carolina,United States
 3190187,KB2WSU,William,Allendale,New Jersey,United States
 3190188,N9CWB,Christopher,Plainview,New York,United States
@@ -219377,7 +219412,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 3191621,N5JDC,Jason,Thomasville,N.Carolina,United States
 3191622,W4NCH,Cory,Rocky Point,N.Carolina,United States
 3191623,N8RCS,Scott,Pendleton,Indiana,United States
-3191624,KB6ENY,Jay,Castro Valley,California,United States
+3191624,KB6ENY,Jay,Murphys,California,United States
 3191625,KF0BCZ,Shawn,Pueblo,Colorada,United States
 3191626,KM6AVE,Chester,Berkeley,California,United States
 3191627,N1SVL,John,Canaan,Connecticut,United States
@@ -222475,7 +222510,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 3194760,KB1QCL,Christopher,Watertown,Connecticut,United States
 3194761,KB2YYC,Fernando,Brooklyn,New York,United States
 3194762,W2JEL,John,Chesapeake,Virginia,United States
-3194763,K2MSC,Michael,Allentown,New Jersey,United States
+3194763,K2MSC,Michael,Allentown,New Jersey,USA
 3194764,KN6VXR,Philip,Campo,California,United States
 3194765,KA2ZAL,Rodger,Canton,Michigan,United States
 3194766,WH6DCE,Timothy,Honolulu,,United States
@@ -231860,7 +231895,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 3204272,KD0NMA,Michael,Colorado Springs,Colorada,United States
 3204273,K1JVM,Richard,Adams,Massachusetts,United States
 3204274,KE2CHZ,Robert,Blackwood,New Jersey,United States
-3204275,W9DBL,Bruce,Lincolnshire,Illinois,United States
+3204275,W9DBL,Bruce,Mundelein,Illinois,United States
 3204276,K4JPX,Michael,Crestview,Florida,United States
 3204277,KN4NQW,Richard,Spanish Fort,Alabama,United States
 3204278,K0ATY,Michael,Watertown,S.Dakota,United States
@@ -232110,7 +232145,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 3204523,KM4JBX,Gary,Guntersville,Alabama,United States
 3204524,WD4CIL,Neil,Canton,N.Carolina,United States
 3204525,KF0NNY,Justin,Marionville,Missouri,United States
-3204526,N8GK,Gary,Bluefield,W.Virginia,USA
+3204526,N8GK,Gary,Bluefield,W.Virginia,United States
 3204527,KE8ZRH,Charles,Williamston,Michigan,United States
 3204528,KB6UBH,William,Tujunga,California,United States
 3204529,KC3ASK,Austin,Prescott Valley,Arizona,United States
@@ -240569,7 +240604,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 3213062,KQ4VLW,Amanda,Arcadia,Florida,United States
 3213063,K4AGF,Gregory,Goose Creek,S.Carolina,United States
 3213064,KF0SWD,Luke,Englewood,Colorada,United States
-3213065,WD5GNR,Albert,Friendswood,Texas,United States
+3213065,WD5GNR,Albert,Owensboro,Kentucky,United States
 3213066,KD2EXQ,Michael,Syracuse,New York,United States
 3213067,KK4QML,David,Unicoi,Tennessee,United States
 3213068,KJ5JOD,Ian,Oklahoma City,Oklahoma,United States
@@ -243541,7 +243576,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 3216067,KC1H,Steve,S. Weymouth,Massachusetts,United States
 3216068,W7DNS,Deverl,Eagle,Idaho,United States
 3216069,WE4DUG,Doug,Johns Island,S.Carolina,United States
-3216070,K6HSB,Ronald,Tacoma,Washington,United States
+3216070,K6HSB,Ronald,Tacoma,Washington,USA
 3216071,KE9BPO,Jordan,Sandwich,Illinois,United States
 3216072,KJ6MZS,Brian,Vail,Arizona,United States
 3216073,KQ4AWM,Eric,Cedar Grove,Tennessee,United States
@@ -245175,7 +245210,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 3217711,K4SST,Anthony,Sacramento,California,United States
 3217712,KE2BCA,Ely,New York,New York,United States
 3217713,K6WRX,Jonathan,Long Beach,California,United States
-3217714,AA6AV,Peter,Napa,California,United States
+3217714,AA6AV,Peter,Napa,California,USA
 3217715,KC1VHX,Melvyn,Cambridge,Massachusetts,United States
 3217716,K9JFM,Jackie,Mills River,N.Carolina,United States
 3217717,N0RWU,Jason,Ames,Iowa,United States
@@ -249124,7 +249159,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 3221709,KR4ANE,Tom,Shelbyville,Kentucky,United States
 3221710,WA1YLE,Peter,Fort Myers,Florida,United States
 3221711,KE2HED,Albert,Vineland,New Jersey,United States
-3221712,KF8FSQ,Fredrick,Fenton,Michigan,United States
+3221712,NK8E,Fredrick,Fenton,Michigan,United States
 3221713,W7TBX,Timothy,Meridian,Idaho,United States
 3221714,W3MLY,Emily,Northampton,Pennsylvania,United States
 3221715,KE6ESZ,David,Yucaipa,California,United States
@@ -251487,7 +251522,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 3224100,KF8DMA,John,Charleston,W.Virginia,United States
 3224101,N5CXI,Jacob,Glen Flora,Texas,United States
 3224102,K9EJS,Edward,Columbia City,Indiana,United States
-3224103,KE9AYI,Evan,Baraboo,Wisconsin,United States
+3224103,W9RAT,Evan,Baraboo,Wisconsin,United States
 3224104,KX6W,Douglas,Manteca,California,United States
 3224105,KO6JQV,Brennan,Tulare,California,United States
 3224106,KD9FIO,Charles,Lac Du Flambeau,Wisconsin,United States
@@ -257785,6 +257820,43 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 3230475,KV4XE,James,Bartlett,Tennessee,United States
 3230476,KA0IZK,Dan,Saint Paul,Minnesota,United States
 3230477,NC2I,William,Maspeth,New York,United States
+3230478,KG5RRH,Ron,Flower Mound,Texas,United States
+3230479,KM4UJD,David,Pensacola,Florida,United States
+3230480,KG6WHJ,Barry,Lake Arrowhead,California,United States
+3230481,KR4OWU,Stephen,Adger,Alabama,United States
+3230482,N6VLG,Daniel,Polson,Montana,United States
+3230483,K5ZQX,Cole,Milpitas,California,United States
+3230484,KO6PXI,Theodore,Loma Linda,California,United States
+3230485,KE0MEI,Joseph,Topeka,Kansas,United States
+3230486,KO6PVS,David,Canyon Lake,California,United States
+3230487,AG4ZI,Randy,Alto,Georgia,United States
+3230488,KR4QMB,Brian,Johns Creek,Georgia,United States
+3230489,KJ7JMT,Jonathan,Baldwyn,Mississippi,United States
+3230490,N3EJU,Anthony,Sewell,New Jersey,United States
+3230491,KD4KPO,Christopher,Mills River,N.Carolina,United States
+3230492,W4WXR,Tony,Keavy,Kentucky,United States
+3230493,KQ4LDE,Eileen,Conway,S.Carolina,United States
+3230494,N8BLB,Brenda,,Michigan,United States
+3230495,KJ5SKY,Karolyn,Amarillo,Texas,United States
+3230496,KD6QFO,Kevin,Apison,Tennessee,United States
+3230497,KM7DVO,Jarin,Ronan,Montana,United States
+3230498,KJ5LFN,Joel,Amarillo,Texas,United States
+3230499,AJ7EO,Brian,Seattle,Washington,United States
+3230500,WR7AY,Ray,Gillette,Wyoming,United States
+3230501,N6VIN,Steve,Anacortes,Washington,United States
+3230502,KO4JTA,Raymond,Longwood,Florida,United States
+3230503,N3BBF,Abe,Potomac,Maryland,United States
+3230504,WA0VLL,Roger,Pequot Lakes,Minnesota,United States
+3230505,KF0OYW,Arthur,Jackson,Missouri,United States
+3230506,KQ4JDU,Henry,Pendleton,S.Carolina,United States
+3230507,KK7RFX,Richard,Snohomish,Washington,United States
+3230508,W4JMT,James,Forest City,N.Carolina,United States
+3230509,KQ4YTA,Josh,Davidson,N.Carolina,United States
+3230510,KN4PBM,Robert,Chattanooga,Tennessee,United States
+3230511,KF8HAQ,Harry,Belleville,W.Virginia,United States
+3230512,KB8SDG,Danny,Peebles,Ohio,United States
+3230513,KG0ABL,Bradley,St Paul,Minnesota,United States
+3230514,KI5GII,Colby,,,United States
 3231337,KF6DMA,Clive,Livermore,California,United States
 3232323,W0KOS,Kostiantyn,Castle Rock,Colorada,United States
 3232719,K2MXA,Matt,Palo Alto,California,United States
@@ -262211,6 +262283,8 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 4041365,VU36KN,Somasundareswar,Ketty Ootty Nilgiris District Tamil Nadu,Tamil Nadu,India
 4041366,VU34TN,Mouleeswaran,Erode,Tamil Nadu,India
 4041367,VU2AIR,Vijayarengan,,Tamil Nadu,India
+4041368,VU36HM,Hari,Hyderabad,Telangana,India
+4041369,VU39RF,Ruchir,Gandhinagar,Gujarat,India
 4043001,VU2IB,Karan,New Delhi,Delhi,India
 4043002,VU3GTE,Tanu,New Delhi,Delhi,India
 4043003,VU3FUN,Rajesh,New Delhi,Delhi,India
@@ -268735,7 +268809,8 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 4502161,6K5XUN,Youngtae,Dalsung Gun,,Korea Republic of
 4502162,HL5BKC,Sungha,,,Korea Republic of
 4502163,HL1IUG,Jungguk,Seoul,,Korea Republic of
-4502164,6K2LUP,Ko,Gumdan-Gu,InChon Si,Korea Republic of
+4502164,6K2LUP,Ko-Yeyu,Geomdan-Gu,InChon Si,Korea Republic of
+4502165,HL5NNC,Jang,,DaeKu Si,Korea Republic of
 4503001,HL4CNR,Kevin,Jeju-city,CheJu-Do,Korea Republic of
 4503003,DS4RMX,Ma,Iksan,Jeonlla Buk-Do,Korea Republic of
 4503004,DS4CPN,Keumyeon,Nam-myeon,Jeonlla Nam Do,Korea Republic of
@@ -285599,7 +285674,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 4616397,BI1QYN,Liuxudong,Daxing,Beijing,China
 4616398,BG7ZJU,Cocacola,Haikou,Hunan Guangdong Guangxi Hainan,China
 4616399,BD1BRP,Zhao,Beijing,Beijing,China
-4616400,BG7NAU,ZHIXIN,Guangzhou,Hunan Guangdong Guangxi Hainan,China
+4616400,BG7NAU,Peng,Guangzhou,Hunan Guangdong Guangxi Hainan,China
 4616401,BH6RVK,Huajian,Wuhan,Henan Hubei Anhui,China
 4616402,BI3USF,Xutong,Taiyuan,Shanxi Hebei Tianjin,China
 4616403,BI1SSE,Liuchao,Beijing Fangshan,Beijing,China
@@ -286288,6 +286363,14 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 4617091,BG7LMO,Hu,,Hunan Guangdong Guangxi Hainan,China
 4617092,BG0ER,Minghai,Hami,Xinjiang,China
 4617093,BH4CRM,Sijun,Shanghai,Shanghai Shandong Jiangsu,China
+4617094,BI3CDT,Davis,Tianjin,Shanxi Hebei Tianjin,China
+4617095,BA4LMM,Jingxuan,Zibo,Shanghai Shandong Jiangsu,China
+4617096,BD6KXM,Zimo,,,China
+4617097,BA4LPX,Kehai,,Shanghai Shandong Jiangsu,China
+4617098,BG5AWH,Chance,Ningbo Zhejiang,Zhejiang Fujian Jiangxi,China
+4617099,BA4WPB,Pengbo,,Shanghai Shandong Jiangsu,China
+4617100,BD1FKN,Shuai,Beijing,,China
+4617101,BH6DGE,Zhao,Bengbu,Henan Hubei Anhui,China
 4617108,BI7IOB,Lin,Foshan,Hunan Guangdong Guangxi Hainan,China
 4617333,BA4KUH,Shitao,Qingdao,Shanghai Shandong Jiangsu,China
 4617373,BA4KAD,Liudachuan,Binzhou,Shanghai Shandong Jiangsu,China
@@ -287792,7 +287875,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 5020578,9W2YIB,Muhammad,Kapar,W. Malaysia,Malaysia
 5020579,9M2VPR,Kamarul,Taman Palm Grove Klang Selangor Malaysia,W. Malaysia,Malaysia
 5020580,9W2LDD,Koh,Penang,W. Malaysia,Malaysia
-5020581,9W2DLG,Kamarul,Klang,W. Malaysia,Malaysia
+5020581,9M2KAS,Kamarul,Klang,E. Malaysia,Malaysia
 5020582,9W3FAB,Fabian,Kuching Sarawak,E. Malaysia,Malaysia
 5020583,9W2KAW,Mohd,Kuala Pilah,W. Malaysia,Malaysia
 5020584,9M2ODD,Hafiz, Island,Spratly Is.,Malaysia
@@ -288109,6 +288192,8 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 5020902,9W3SJO,Sajoli,Ampang,W. Malaysia,Malaysia
 5020903,9M2SAJ,Amsyar,Kamunting,,Malaysia
 5020904,9W2BAL,Pubalan,Kula Lumpur,E. Malaysia,Malaysia
+5020905,9W2SGK,Johnson,Kuantan,W. Malaysia,Malaysia
+5020906,9W2SGK,Johnson,Kuantan,W. Malaysia,Malaysia
 5022001,9M2AOC,Alexander,Bayan Lepas,,Malaysia
 5022002,9M2SF,See,ISland Glades,,Malaysia
 5022003,9M2PEN,Soon,Taman Sri Nibong,,Malaysia
@@ -293116,6 +293201,9 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 5054701,VK2BLU,Mirek,Sydney,New S.Wales,Australia
 5054702,VK2CHE,Jair,Albury,New S.Wales,Australia
 5054703,VK3EAD,Nathan,,Victoria,Australia
+5054704,VK3TAP,Peter,Melbourne,Victoria,Australia
+5054705,VK3SMD,Malcolm,,Victoria,Australia
+5054706,VK2TOF,Nell,,New S.Wales,Australia
 5055001,VK5FBFB,Brendan,Adelaide,S.Australia,Australia
 5055002,VK5FBFB,Brendan,Adelaide,S.Australia,Australia
 5055003,VK5RZ,Stephan,Seaford Rise,S.Australia,Australia
@@ -299663,7 +299751,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 5201965,E25ZAQ,Wachi,Nongchok,Bangkok,Thailand
 5201966,E25ZCX,Onuma,Bangkok,Bangkok,Thailand
 5201967,E25ZVB,Watanyoo,Khon Kaen,Khon Kaen,Thailand
-5201968,E25ZXB,Noppadon,None,Bangkok,Thailand
+5201968,E25ZXB,Noppadon,Bangkok,Bangkok,Thailand
 5201969,HS3UYI,Witoon,Nang Rong,Buri Ram,Thailand
 5201970,E25YWW,Nimit,None,Suphan Buri,Thailand
 5201971,E25ITL,Phattaraphon,Bangkok,Bangkok,Thailand
@@ -300081,9 +300169,10 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 5202388,HS3RWR,Sompong,Ban Bueng,Chon Buri,Thailand
 5202389,E26EIF,Petcharat,,,Thailand
 5202390,E27BPB,Chaloemcha,Kleang,Rayong,Thailand
-5202391,E26ATX,Mana,Suratthani-Thailand,Surat Thani,Thailand
+5202391,E26ATX,Mana,Phunphin,Surat Thani,Thailand
 5202392,HS3XCC,Watcharin,Rayong,Rayong,Thailand
 5202393,HS6DAK,Payub,Thai,Phichit,Thailand
+5202394,E26CPR,Suppachai,Nakhon Si Thammar,Nakhon Si Thammarat,Thailand
 5206001,HS0ZET,Ralf,Nongkrot,Nakhon Sawan,Thailand
 5206002,HS3LIQ,WiwatM,Digital Radio,Nakhon Ratchasima,Thailand
 5250001,9V1JC,Jacob,Orchard,Singapore,Singapore
@@ -302010,7 +302099,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 6470077,FR4AW,Wilfried,Piton Saint Leu,,Reunion
 6470078,FR4BI,Cory,Saint-Denis,All Regions,Reunion
 6470079,FR4AC,Boucher,La Possession,All Regions,Reunion
-6470080,FR4QA,Joseph,Le Tampon,All Regions,Reunion
+6470080,FR4QA,Jean-Noel,Le Tampon,All Regions,Reunion
 6480001,Z21NRT,David,Harare,,Zimbabwe
 6480002,Z21EK,Howard,Harare,,Zimbabwe
 6480003,Z21LW,Chuck,Harare,All Regions,Zimbabwe
@@ -306992,6 +307081,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 7240534,PT9JC,Jose,Dourados,Mato Grosso do Sul,Brazil
 7240535,PU2YJQ,Joaquim,pindamonhangaba,Sao Paulo,Brazil
 7240536,PY2CEM,Carlos,Sao Paulo,Sao Paulo,Brazil
+7240537,PY1MBY,Magalhaes,Saquarema,Rio de Janeiro,Brazil
 7240538,PU2LMW,MARCELO,IRACEMAPOLIS,Sao Paulo,Brazil
 7240539,PU7OHS,Marco,Juazeiro do Norte,Ceara,Brazil
 7240540,PU3BOE,Carlos,Uruguaiana,Rio Grande do Sul,Brazil
@@ -312479,7 +312569,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 7246084,PU7MWQ,Emerson,Maraba,Para,Brazil
 7246085,PY4EN,Emerson,Belo Horizonte,Minas Gerais,Brazil
 7246086,PU4APE,Adriano,Formiga,Minas Gerais,Brazil
-7246087,PY2RAN,Ranieri,Sao Paulo,Sao Paulo,Brazil
+7246087,PY2RAN,Ricardo,Sao Paulo,Sao Paulo,Brazil
 7246088,PU2UOS,Souza,Sao Paulo,Sao Paulo,Brazil
 7246089,PY3CM,Marcos,Cacapava do Sul,Rio Grande do Sul,Brazil
 7246090,PU6RTT,Henrique,Brumado,Bahia,Brazil
@@ -313741,6 +313831,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 7247367,PU2OQD,Bolfarini,,Sao Paulo,Brazil
 7247368,PU2UYO,Diego,Indaiatuba,Sao Paulo,Brazil
 7247369,PU5DMR,Demis,Joinville,Santa Catarina,Brazil
+7247370,PU5DMR,Demis,Joinville,Santa Catarina,Brazil
 7247474,PU2MLO,Simonka,Sao Paulo,Sao Paulo,Brazil
 7248000,PY1UZ,Ivan,Itaperuna,Rio de Janeiro,Brazil
 7248001,PU8ASR,Airam,Manaus,Amazonas,Brazil
@@ -317422,6 +317513,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 7303678,CD2PNE,Maximiliano,Coquimbo,Coquimbo,Chile
 7303679,CD3ITS,John,,,Chile
 7303680,CA3ENB,Mario,San Miguel,Reg.Metr. de Santiago,Chile
+7303681,CD1PKC,Juan,Huara,Tarapac,Chile
 7304001,CE4CSC,Carlos,Cauquenes,Maule,Chile
 7304002,CE4KRC,Jonathan,Chillan,Bio Bio,Chile
 7304003,CE4RAY,Fernando,Cauquenes,Maule,Chile
@@ -319940,6 +320032,7 @@ RADIO_ID,CALLSIGN,FIRST_NAME,CITY,STATE,COUNTRY
 7480391,CX1BJ,Juan,Montevideo,Montevideo,Uruguay
 7480392,CX1AAH,Jorge,Montevideo,Montevideo,Uruguay
 7480393,CX9DXX,Repetidor,Las Toscas,Canelones,Uruguay
+7480394,CX1CK,Juan,Solymar,Canelones,Uruguay
 7481001,CX2AL,Hipolito,Montevideo,Montevideo,Uruguay
 7481002,CX1RK,Miguel,Maldonado,Maldonado,Uruguay
 7481003,CX9BX,Edgardo,Montevideo,Montevideo,Uruguay
