@@ -1,4 +1,4 @@
-Private Call,  15907122,,-,,15907122
+Private Call,  15913311,,-,,15913311
 Private Call,VE3JMR  1023008,Mark,Niagara Falls-ON,Canada,1023008
 Private Call,VA3AMO  1023009,Rolando,Scarborough-ON,Canada,1023009
 Private Call,VA3AMO  1023010,Rolando,Scarborough-ON,Canada,1023010
@@ -32,7 +32,7 @@ Private Call,VA3DBL  1023071,David,Utopia-ON,Canada,1023071
 Private Call,VE3WMZ  1023072,Bill,-ON,Canada,1023072
 Private Call,VE3MDN  1023080,Mark,Mississauga-ON,Canada,1023080
 Private Call,VE3JSO  1023083,Jamie,Sarnia-ON,Canada,1023083
-Private Call,VE3RET  1023084,Alan,-ON,Canada,1023084
+Private Call,VE3RET  1023084,Alan,-ON,CA,1023084
 Private Call,VE3CYE  1023088,Robert,Dundas-ON,Canada,1023088
 Private Call,VA3DSW  1023089,Kevin,Windsor-ON,Canada,1023089
 Private Call,VE3MDN  1023091,Mark,Mississauga-ON,Canada,1023091
@@ -178,7 +178,7 @@ Private Call,K6UUW  1106132,James,Sonoma-CA,United States,1106132
 Private Call,K6UUW  1106133,James,Sonoma-CA,United States,1106133
 Private Call,KM6HIU  1106134,Geoff,San Francisco-CA,United States,1106134
 Private Call,KJ6QVI  1106135,Laurence,Mi Wuk Village-CA,United States,1106135
-Private Call,KM6HJA  1106137,Mike,San Lorenzo-CA,United States,1106137
+Private Call,KM6HJA  1106137,Mike,San Lorenzo-CA,US,1106137
 Private Call,KC6UHM  1106144,Betsy,Long Beach-CA,United States,1106144
 Private Call,N6TGI  1106147,Alphonso,Bakersfield-CA,United States,1106147
 Private Call,WD6DUR  1106149,Monte,Calimesa-CA,United States,1106149
@@ -1584,7 +1584,7 @@ Private Call,K0RAD  1108178,John,Grand Junction-CO,United States,1108178
 Private Call,K0RAD  1108181,John,Grand Junction-CO,United States,1108181
 Private Call,K0AMA  1108182,Al,Rifle-CO,United States,1108182
 Private Call,KE0JKY  1108183,Cody,Aurora-CO,United States,1108183
-Private Call,W3OEM  1108184,Andrew,Fruita-CO,United States,1108184
+Private Call,W3OEM  1108184,Andrew,Fruita-CO,US,1108184
 Private Call,AA0DS  1108187,David,Lakewood-CO,United States,1108187
 Private Call,N0BAF  1108190,Dan,Arvada-CO,United States,1108190
 Private Call,AE9S  1108195,Kristopher,Elizabeth-CO,United States,1108195
@@ -2128,7 +2128,7 @@ Private Call,N4HBM  1112349,Harry,Titusville-FL,United States,1112349
 Private Call,N1US  1112351,Brian,Lake Worth-FL,United States,1112351
 Private Call,KM4DIF  1112355,Bernard,Boynton Beach-FL,United States,1112355
 Private Call,W4MAG  1112356,Michael,Altamonte Springs-FL,US,1112356
-Private Call,WZ4SKY  1112357,David,Naples-FL,US,1112357
+Private Call,WZ4SKY  1112357,David,Naples-FL,United States,1112357
 Private Call,N9AMI  1112358,John,Silver Springs-NV,United States,1112358
 Private Call,KK4EXX  1112359,Richard,N. Port-FL,United States,1112359
 Private Call,WB4YUC  1112360,Bruce,N. Lauderdale-FL,United States,1112360
@@ -2882,7 +2882,7 @@ Private Call,KD9GLB  1117434,Timothy,Lagrange-IL,United States,1117434
 Private Call,KC9QKD  1117435,Robbin,Pekin-IL,United States,1117435
 Private Call,KD9EWR  1117437,Slawomir,Merrillville-IN,United States,1117437
 Private Call,W9NAI  1117438,Daniel,Pekin-IL,United States,1117438
-Private Call,KB9SXC  1117441,Bartlomiej,Chicago-IL,United States,1117441
+Private Call,KB9SXC  1117441,Bartlomiej,Chicago-IL,US,1117441
 Private Call,KB9KFI  1117443,James,Zion-IL,United States,1117443
 Private Call,W9LT  1117445,Thomas,Safety Harbor-FL,United States,1117445
 Private Call,N9HSJ  1117446,Thomas,Aurora-IL,United States,1117446
@@ -5024,7 +5024,7 @@ Private Call,N4LAG  1137843,Lynn,Asheville-NC,United States,1137843
 Private Call,W4JZA  1137844,Thomas,Mooresville-NC,United States,1137844
 Private Call,N4LQ  1137846,Stephen,Charlotte-NC,United States,1137846
 Private Call,KN4DOH  1137847,John,Cherryville-NC,United States,1137847
-Private Call,WA9VFD  1137848,Kevin,Matthews-NC,United States,1137848
+Private Call,WA9VFD  1137848,Kevin,Matthews-NC,US,1137848
 Private Call,KE4BML  1137849,Carlton,Franklin-NC,United States,1137849
 Private Call,KC4OBB  1137850,Don,Bessemer City-NC,United States,1137850
 Private Call,KK4CMA  1137851,Elizabeth,Burlington-NC,United States,1137851
@@ -5878,7 +5878,7 @@ Private Call,N1XGH  1142010,Ralph,Chambersburg-PA,United States,1142010
 Private Call,W3LSX  1142012,Dennis,Levittown-PA,United States,1142012
 Private Call,K0MB  1142013,Martin,Carlisle-PA,US,1142013
 Private Call,W3SYY  1142014,Richard,Ebensburg-PA,United States,1142014
-Private Call,W3IIY  1142016,Christopher,Effort-PA,United States,1142016
+Private Call,W3IIY  1142016,Christopher,Effort-PA,US,1142016
 Private Call,W3PNM  1142018,William,Willow Hill-PA,United States,1142018
 Private Call,KB3BUZ  1142021,Tim,Lancaster-PA,United States,1142021
 Private Call,KB3OYN  1142022,Matthew,Harrisburg-PA,United States,1142022
@@ -8840,6 +8840,7 @@ Private Call,SV8TWT  2021790,Erich,Mytilini-N. Aegean,Greece,2021790
 Private Call,SY1FDJ  2021791,Dimitrios,Spata-Attiki Sterea Ellada Dytiki Ellada,Greece,2021791
 Private Call,SY3CSV  2021792,Yiannis,Loutraki-Peloponnisos,Greece,2021792
 Private Call,SV1NQT  2021793,Sotiris,Athens-Attiki Sterea Ellada Dytiki Ellada,Greece,2021793
+Private Call,SV1EJM  2021794,Nick,-Attiki Sterea Ellada Dytiki Ellada,Greece,2021794
 Private Call,SV2XI  2022001,Kleanthis,Thessaloniki-Dytiki Makedonia Kentriki Makedonia,Greece,2022001
 Private Call,SV2RGC  2022002,Konstantinos,Kastoria-,Greece,2022002
 Private Call,SV2LLJ  2022003,Giannis,Naoussa-,Greece,2022003
@@ -9724,7 +9725,7 @@ Private Call,PA3GPU  2040154,Gerd,Leeuwarden-,Netherlands,2040154
 Private Call,PA7R  2040155,Rene,Assen-DR,Netherlands,2040155
 Private Call,PD1XAG  2040156,Johnny,Dinxperlo-GE,Netherlands,2040156
 Private Call,PB0TUX  2040157,Bart,Veenendaal-,Netherlands,2040157
-Private Call,PD8F  2040158,John,-,Netherlands,2040158
+Private Call,PD8F  2040158,John,Capelle Aan Den Ijssel-ZH,Netherlands,2040158
 Private Call,PA3EKL  2040159,Gerard,Purley-,Netherlands,2040159
 Private Call,PA9FT  2040160,Frank,Voerendaal-,Netherlands,2040160
 Private Call,PA3ADE  2040161,Wim,Den Haag-,Netherlands,2040161
@@ -14347,7 +14348,7 @@ Private Call,ON7RVV  2061279,Rudi,Sint-Niklaas-,Belgium,2061279
 Private Call,ON6VDS  2061280,Rudy,Undisclosed-O-V,Belgium,2061280
 Private Call,ON5IG  2061281,Ignace,Oostakker-,Belgium,2061281
 Private Call,ON5MA  2061282,Nic,Elsegem-,Belgium,2061282
-Private Call,ON5YK  2061283,Jan,Erpe-Mere-,Belgium,2061283
+Private Call,ON5YK  2061283,Jan,Erpe-Mere-O-V,Belgium,2061283
 Private Call,ON7BJ  2061284,Peter,Temse-,Belgium,2061284
 Private Call,1K0Q  2061285,Rudy,Undisclosed-,Latvia,2061285
 Private Call,ON4DD  2061286,Dieter,Ghent-,Belgium,2061286
@@ -24828,7 +24829,7 @@ Private Call,EB6ACD  2146037,Pedro,PALMA De MALLORCA-Baleares,Spain,2146037
 Private Call,EA6AKL  2146038,LINARES,PALMA De MALLORCA-,Spain,2146038
 Private Call,EA6SB  2146039,Alberto,MAHoN-,Spain,2146039
 Private Call,EA3GYP  2146040,Xavier,Ciutadella de Menorca-,Spain,2146040
-Private Call,EA6AMR  2146041,Jose,Santa Ponsa-Baleares,Spain,2146041
+Private Call,EA6AMR  2146041,Josemaria,Santa Ponsa-Baleares,Spain,2146041
 Private Call,EA6ALW  2146042,Javier,Mahon-,Spain,2146042
 Private Call,EA6AIH  2146043,Julian,Palma de Mallorca-,Spain,2146043
 Private Call,EA6OI  2146044,Joaquin,Inca Mallorca-,Spain,2146044
@@ -29548,9 +29549,12 @@ Private Call,EA7LUO  2150782,Jesus,Castilleja De Guzman-Sevilla,Spain,2150782
 Private Call,EA7LWD  2150783,Antonio,Alcaudete-Jaen,Spain,2150783
 Private Call,EA1KCZ  2150784,Jose,Castro Caldelas-Ourense,Spain,2150784
 Private Call,EA1AD  2150785,Miguel,Ourense-Ourense,Spain,2150785
-Private Call,EA2ABJ  2150786,Antonio,Vitoria-Alava,Spain,2150786
+Private Call,EA2ABJ  2150786,Andoni,Vitoria-Alava,Spain,2150786
 Private Call,EA2DYB  2150787,Diego,Zumarraga-Gipuzkoa,Spain,2150787
 Private Call,EA4IHT  2150788,Jaime,Alcorcon-Madrid,Spain,2150788
+Private Call,EC2AFJ  2150789,Javier,Bilbao-Vizcaya,Spain,2150789
+Private Call,EA4JEJ  2150790,Isaac,-Madrid,Spain,2150790
+Private Call,EA8ABQ  2150791,Enrique,-Las Palmas,Spain,2150791
 Private Call,EA7IYR  2157000,Juan-Carlos,Granada-Granada,Spain,2157000
 Private Call,HA8DJ  2160001,Sandor,Bordany-,Hungary,2160001
 Private Call,HA4XA  2160002,Istvan,Budapest-,Hungary,2160002
@@ -32701,6 +32705,7 @@ Private Call,YU4PST  2200893,Nikola,Sopot-All Regions,Serbia,2200893
 Private Call,YU7SOS  2200894,Nebojsa,Vrsac-,Serbia,2200894
 Private Call,YT2DLZ  2200895,Sasa,Zemun-All Regions,Serbia,2200895
 Private Call,YT1DND  2200896,Dimitrije,Nis-,Serbia,2200896
+Private Call,YT5RTE  2200897,Zeljko,Zajecar-,Serbia,2200897
 Private Call,YT3VD  2200999,Dejan,Belgrade-All Regions,Serbia,2200999
 Private Call,YU4RIS  2201000,Ivan,Beograd-All Regions,Serbia,2201000
 Private Call,YT5HOK  2202222,Marko,Beograd-All Regions,Serbia,2202222
@@ -40213,7 +40218,7 @@ Private Call,IW2OCB  2227613,Marco,Milano-LOM,Italy,2227613
 Private Call,IT9IOD  2227614,Gerlando,Realmonte-Sicily,Italy,2227614
 Private Call,IW6CUY  2227615,Fiorino,San Severino Marche-,Italy,2227615
 Private Call,IZ3CGE  2227616,FUSER,MONTEBELLUNA-,Italy,2227616
-Private Call,IH9GSM  2227617,Vittoriopl,Pantelleria-Sicily,Italy,2227617
+Private Call,IH9GSM  2227617,Vittorio,Pantelleria-Sicily,Italy,2227617
 Private Call,IW3BVA  2227618,Alberto,SCURELLE-,Italy,2227618
 Private Call,IU2NAI  2227619,Mario,Villaguardia-LOM,Italy,2227619
 Private Call,IZ2ODI  2227620,giambattista,fino del monte-LOM,Italy,2227620
@@ -46085,6 +46090,8 @@ Private Call,IU0XRP  2233539,Andrea,Roma-Lazio Umbria Sardinia,Italy,2233539
 Private Call,IU2XTX  2233540,Francesco,Morbegno-LOM,Italy,2233540
 Private Call,IZ0EJL  2233541,Stefano,Orte-Lazio Umbria Sardinia,Italy,2233541
 Private Call,IV3LYO  2233542,Roberto,Trieste-Veneto Trentino-AA Friuli-VG,Italy,2233542
+Private Call,IZ3SLY  2233543,Matteo,Verona-Veneto Trentino-AA Friuli-VG,Italy,2233543
+Private Call,IU1WVO  2233544,Renato,Chivasso-Piedmont Liguria Aosta,Italy,2233544
 Private Call,IT9JFW  2242222,Lorenzo,Palermo-Sicily,Italy,2242222
 Private Call,YO3DSG  2260001,Daniel,Bucharest-Bucuresti Ilfov,Romania,2260001
 Private Call,YO6YLJ  2260002,Nicoleta,Tirgu-Mures-Brasov Covasna Harghita Mures Sibiu,Romania,2260002
@@ -46893,6 +46900,7 @@ Private Call,YO3TSC  2260824,Gabriel,Bucuresti-Bucuresti Ilfov,Romania,2260824
 Private Call,YO3ATN  2260825,Alexandru,Bucharest-Bucuresti Ilfov,Romania,2260825
 Private Call,YO9IVU  2260826,Iulian,-,Romania,2260826
 Private Call,YO3GBI  2260827,Gabriel,-Bucuresti Ilfov,Romania,2260827
+Private Call,YO9HCV  2260828,Vasile,Ploiesti-Buzau Calarasi Dambovita Giurgiu Ialomita Prahova Teleorman,Romania,2260828
 Private Call,YO5MDA  2261000,Dumi,Satu Mare-Alba Bihor Bistrita-Nasaud Cluj Maramures Salaj Satu Mare,Romania,2261000
 Private Call,YO3GTS  2261001,Dan,Bucharest-,Romania,2261001
 Private Call,YO3IHG  2261111,Vlad,Bucharest-Bucuresti Ilfov,Romania,2261111
@@ -47998,6 +48006,7 @@ Private Call,HB3YVT  2280593,Daniel,Wiedlisbach-Bern,Switzerland,2280593
 Private Call,HB3YYD  2280594,Daniel,Kloten-Zurich,Switzerland,2280594
 Private Call,HB3YTK  2280595,Martin,Alpnach Dorf-Obwalden,Switzerland,2280595
 Private Call,HB9KAG  2280596,Rudolf,-Lucerne,Switzerland,2280596
+Private Call,HB9GHP  2280597,Michele,Kuesnacht-Zurich,Switzerland,2280597
 Private Call,HB3YNV  2281001,Cedric,Saint-Cergue-Vaud,Switzerland,2281001
 Private Call,HB3YNV  2281002,Cedric,Saint-Cergue-Vaud,Switzerland,2281002
 Private Call,HB3YNV  2281003,Cedric,Saint-Cergue-Vaud,Switzerland,2281003
@@ -50134,6 +50143,7 @@ Private Call,OK1SPA  2300564,Petr,-Central Bohemian Region,Czech Republic,230056
 Private Call,OK2MTS  2300565,Martin,Velke Pavlovice-,Czech Republic,2300565
 Private Call,OK1XVZ  2300566,Vladimir,Karlovy Vary-,Czech Republic,2300566
 Private Call,OK1GUN  2300567,Pavel,-Pilsen Region,Czech Republic,2300567
+Private Call,OK3MB  2300568,Martin,Chyne-Central Bohemian Region,Czech Republic,2300568
 Private Call,OK9DTZ  2301001,David,Prague-,Czech Republic,2301001
 Private Call,OK3ZB  2301002,Zdenek,Praha-,Czech Republic,2301002
 Private Call,OK1MX  2301003,Milan,Praha-Prague,Czech Republic,2301003
@@ -57107,7 +57117,7 @@ Private Call,M6SPD  2343554,Sean,Stevenage-,United Kingdom,2343554
 Private Call,M0NDE  2343555,Nigel,Rhyl-Wales,United Kingdom,2343555
 Private Call,G8GBP  2343556,Chris,Southampton-,United Kingdom,2343556
 Private Call,G8OSZ  2343557,Soundman,Wellingborough-,United Kingdom,2343557
-Private Call,2E0OFF  2343558,Giz,Manchester-England,United Kingdom,2343558
+Private Call,2E0OFF  2343558,George,Manchester-England,United Kingdom,2343558
 Private Call,G4KVI  2343559,Chris,Midsomer Norton-England,United Kingdom,2343559
 Private Call,2E0CFY  2343560,Crow,Bristol-,United Kingdom,2343560
 Private Call,G4EBN  2343561,MikeV,Durham-,United Kingdom,2343561
@@ -58312,7 +58322,7 @@ Private Call,M0RGV  2344773,Ray,Fleetwood-,United Kingdom,2344773
 Private Call,M6NMX  2344774,Milos,London-,United Kingdom,2344774
 Private Call,G6JFC  2344775,James,Nuneaton-England,United Kingdom,2344775
 Private Call,2E0MOW  2344776,Chris,Poulton-England,United Kingdom,2344776
-Private Call,M6SYB  2344777,Steve,Rotherham-,United Kingdom,2344777
+Private Call,M6SYB  2344777,Steve,Dalbeattie-,United Kingdom,2344777
 Private Call,M6NKR  2344778,Robert,Duston-,United Kingdom,2344778
 Private Call,G0OMH  2344779,Peter,Orpington-,United Kingdom,2344779
 Private Call,G6YBC  2344780,Dennis,Manchester-,United Kingdom,2344780
@@ -60354,7 +60364,7 @@ Private Call,G4TPA  2346830,David,Wirral-England,United Kingdom,2346830
 Private Call,G2BGI  2346831,Dominic,Willesborough-England,United Kingdom,2346831
 Private Call,M6KVR  2346832,Dean,Rotherham-,United Kingdom,2346832
 Private Call,M3LXP  2346833,Peter,Blyth-,United Kingdom,2346833
-Private Call,2E0OFF  2346834,Giz,Manchester-England,United Kingdom,2346834
+Private Call,2E0OFF  2346834,George,Manchester-England,United Kingdom,2346834
 Private Call,2E0PSO  2346835,Peter,Wirral-England,United Kingdom,2346835
 Private Call,G6TJS  2346836,Mike,S. Molton-,United Kingdom,2346836
 Private Call,M7STE  2346837,Stephen,Chorley-,UK,2346837
@@ -62301,7 +62311,7 @@ Private Call,M7GUY  2348794,Guy,High Wycombe-England,United Kingdom,2348794
 Private Call,2E0SEI  2348795,Alan,Nottingham-England,United Kingdom,2348795
 Private Call,M7WIN  2348796,M7WIN,London-,United Kingdom,2348796
 Private Call,2E0XPW  2348797,John,Rochester-,United Kingdom,2348797
-Private Call,2E0XMX  2348798,Tony,Berkshire-England,United Kingdom,2348798
+Private Call,2E0XMX  2348798,Tony,W. Berkshire-England,United Kingdom,2348798
 Private Call,G1SSO  2348799,Yorkie8,STANLEY-,United Kingdom,2348799
 Private Call,M0BEO  2348800,Ken,Hull-,United Kingdom,2348800
 Private Call,M0IVL  2348801,Peter,Ilkeston-,United Kingdom,2348801
@@ -62507,7 +62517,7 @@ Private Call,2E0XXI  2349002,Phil,Nottingham-,United Kingdom,2349002
 Private Call,2E0MPQ  2349003,Jason,Huntingdon-,United Kingdom,2349003
 Private Call,M7BBH  2349004,Katie,York-,United Kingdom,2349004
 Private Call,M0DOP  2349005,Allen,Basingstoke-,United Kingdom,2349005
-Private Call,2E0NIQ  2349006,Nicola,Wakefield-England,United Kingdom,2349006
+Private Call,M9NKY  2349006,Nicola,Wakefield-England,United Kingdom,2349006
 Private Call,M1BIK  2349007,Chris,Chatham-England,United Kingdom,2349007
 Private Call,2E0HYY  2349008,Keith,Exeter-England,United Kingdom,2349008
 Private Call,2E0VCK  2349009,Kevin,Rainhill-,United Kingdom,2349009
@@ -63892,7 +63902,7 @@ Private Call,M7BNG  2350395,Malcolm,Smethwick-England,United Kingdom,2350395
 Private Call,G8UHO  2350396,David,LANCASTER-England,United Kingdom,2350396
 Private Call,M7RET  2350397,Paul,Northampton-England,United Kingdom,2350397
 Private Call,GD3MAN  2350398,Foxdale,Foxdale-Isle of Man,United Kingdom,2350398
-Private Call,G4LOP  2350399,Chris,Alford-England,United Kingdom,2350399
+Private Call,G4LOP  2350399,Chris,Burgh Le Marsh-England,United Kingdom,2350399
 Private Call,G0DRL  2350400,Gary,Southsea-England,United Kingdom,2350400
 Private Call,M7CZH  2350401,Steve,Rushden-England,United Kingdom,2350401
 Private Call,MJ0IEW  2350402,Clive,St Brelade-Channel Isles,United Kingdom,2350402
@@ -65992,7 +66002,7 @@ Private Call,M0CMF  2352516,Trevor,Camberley-,United Kingdom,2352516
 Private Call,G1SYS  2352517,Alan,Tamworth-,United Kingdom,2352517
 Private Call,G5AMX  2352518,Alan,Stanford-Le-Hope-England,United Kingdom,2352518
 Private Call,2E1MEX  2352519,Allan,Sheffield-,United Kingdom,2352519
-Private Call,2E1HYI  2352520,Paul,Nottinghamshire-,United Kingdom,2352520
+Private Call,2E1HYI  2352520,Paul,Nottinghamshire-England,United Kingdom,2352520
 Private Call,G4AJY  2352521,David,Benfleet-,United Kingdom,2352521
 Private Call,G6OVR  2352522,Ian,Bradford-,United Kingdom,2352522
 Private Call,G4FXE  2352523,Rob,Dover-England,United Kingdom,2352523
@@ -68347,7 +68357,7 @@ Private Call,M7EJX  2354905,John,Manchester-England,United Kingdom,2354905
 Private Call,M9POL  2354906,Paul,Doncaster-England,United Kingdom,2354906
 Private Call,M0XYN  2354907,Yorkshire,Yorkshire-England,United Kingdom,2354907
 Private Call,M3UFT  2354908,Derek,lancaster-England,United Kingdom,2354908
-Private Call,2E0NFX  2354909,Nathan,Dover-England,United Kingdom,2354909
+Private Call,M0NFX  2354909,Nathan,Dover-England,United Kingdom,2354909
 Private Call,2E1FXN  2354910,David,Gloucester-England,United Kingdom,2354910
 Private Call,M7AVN  2354911,Tim,Gloucester-England,United Kingdom,2354911
 Private Call,M7MMD  2354912,James,-England,United Kingdom,2354912
@@ -70287,7 +70297,7 @@ Private Call,G8LGE  2356874,Pat,Outwood Wakefield-England,United Kingdom,2356874
 Private Call,M9VMT  2356875,Martyn,Bristol-England,United Kingdom,2356875
 Private Call,M7EGH  2356876,Aaron,Whitburn Sunderland-England,United Kingdom,2356876
 Private Call,G4BRA  2356877,Bracknell,Bracknell Berks-England,United Kingdom,2356877
-Private Call,MW7GNM  2356878,Craig,Bridgend-Wales,United Kingdom,2356878
+Private Call,MW3NEW  2356878,Craig,Bridgend-Wales,United Kingdom,2356878
 Private Call,M7XRW  2356879,Ray,Salisbury-England,United Kingdom,2356879
 Private Call,2E0JML  2356880,James,dunstable-England,United Kingdom,2356880
 Private Call,MB6JM  2356881,James,dunstable-England,United Kingdom,2356881
@@ -73150,6 +73160,12 @@ Private Call,M7INY  2359795,Andrew,Deal-England,United Kingdom,2359795
 Private Call,M7LXR  2359796,Gary,Barnoldswick-England,United Kingdom,2359796
 Private Call,M8PDM  2359797,Paul,-England,United Kingdom,2359797
 Private Call,M0XRB  2359798,Rich,Cheltenham-England,United Kingdom,2359798
+Private Call,M0JZV  2359799,Zee,Ilford-,United Kingdom,2359799
+Private Call,G8NZU  2359800,Martyn,Blandford-England,United Kingdom,2359800
+Private Call,G6SDX  2359801,Shaun,-England,United Kingdom,2359801
+Private Call,M0MOR  2359802,Anthony,Grays-England,United Kingdom,2359802
+Private Call,M7LDX  2359803,Gary,Warrington Cheshire-,United Kingdom,2359803
+Private Call,G1HRI  2359804,Stuart,-England,United Kingdom,2359804
 Private Call,M0NOA  2360000,Anthony,Leeds-England,United Kingdom,2360000
 Private Call,M1HAC  2360001,Alex,Southampton-England,United Kingdom,2360001
 Private Call,M1HAC  2360002,Alex,Southampton-England,United Kingdom,2360002
@@ -73518,7 +73534,7 @@ Private Call,5P5H  2380355,Michael,Albertslund-Hovedstaden,Denmark,2380355
 Private Call,OZ07C  2380356,Chris,Maribo-Sjaelland,Denmark,2380356
 Private Call,OZ88CT  2380357,Tommy,Jelling-Syddanmark,Denmark,2380357
 Private Call,5P4SS  2380358,Eric,Aarhus-Midtjylland,Denmark,2380358
-Private Call,OZ7JET  2380359,Reykjavik,Koebenhavn Sv-Hovedstaden,Denmark,2380359
+Private Call,OZ7JET  2380359,Iceland,Reykjavik Iceland-Hovedstaden,Denmark,2380359
 Private Call,OZ9DKJ  2380360,Dennis,Bogense-Syddanmark,Denmark,2380360
 Private Call,OZ1CTZ  2380361,Brian,Bording-Midtjylland,Denmark,2380361
 Private Call,OZ9WAV  2380362,Ford,Copenhagen-Hovedstaden,Denmark,2380362
@@ -73562,6 +73578,8 @@ Private Call,OZ1DPP  2380399,Finn,Helsinge-Sjaelland,Denmark,2380399
 Private Call,OZ7POL  2380400,Pawel,Copenhagen-,Denmark,2380400
 Private Call,OZ6OU  2380401,Ole,-Midtjylland,Denmark,2380401
 Private Call,OZ7AMG  2380402,Taarnby,Kastrup-Hovedstaden,Denmark,2380402
+Private Call,OZ2ZQ  2380403,Tommy,Hadsten-Syddanmark,Denmark,2380403
+Private Call,OZ2ZQ  2380404,Tommy,Hadsten-Syddanmark,Denmark,2380404
 Private Call,OZ8ADK  2380822,Anders,Lyngby-Hovedstaden,Denmark,2380822
 Private Call,5P4L  2380823,Matt,Vejle-Syddanmark,Denmark,2380823
 Private Call,OV4SB  2380824,Sana,Ringsted-Sjaelland,Denmark,2380824
@@ -76634,7 +76652,7 @@ Private Call,SM4DJM  2404111,Kaare,Torsby-,Sweden,2404111
 Private Call,SM6GZL  2404112,Leif,Charlottenberg-,Sweden,2404112
 Private Call,SM4IHY  2404113,Gunnar,Karlskoga-,Sweden,2404113
 Private Call,SM4IPX  2404114,Hasse,Karlskoga-,Sweden,2404114
-Private Call,SA4JOY  2404115,Johannes,Zinkgruvan-,Sweden,2404115
+Private Call,SA4JOY  2404115,Johannes,Zinkgruvan-Orebro,Sweden,2404115
 Private Call,SM4VWD  2404116,SM4VWD,Degerfors-,Sweden,2404116
 Private Call,SM4IQA  2404117,Bo,Degerfors-,Sweden,2404117
 Private Call,SM4LRA  2404118,Chris,Lindesberg-,Sweden,2404118
@@ -78296,6 +78314,7 @@ Private Call,LB6NK  2420704,Kjell,Espeland-,Norway,2420704
 Private Call,LA2KUA  2420705,Ole,Kongsberg-Buskerud,Norway,2420705
 Private Call,LB9UK  2420706,Vidar,Brekstad-Troendelag,Norway,2420706
 Private Call,LB8VA  2420707,Ivar,Oslo-,Norway,2420707
+Private Call,LA1JUA  2420708,Roger,-,Norway,2420708
 Private Call,LA6VMA  2421001,Tommy,Dal-,Norway,2421001
 Private Call,LA7ZKA  2421002,Arve,Trollasen-Akershus,Norway,2421002
 Private Call,LA2YUA  2421003,Robin,Strømmen-Innlandet,Norway,2421003
@@ -82606,7 +82625,7 @@ Private Call,UB3DXX  2501478,Mikhail,Podolsk-All Regions,Russia,2501478
 Private Call,RL6D  2501479,Evgeny,Novokubansk-All Regions,Russia,2501479
 Private Call,R4FDW  2501480,Alexander,Zasechnoe-All Regions,Russia,2501480
 Private Call,RY3IAC  2501481,Aleksandr,Tver-,Russia,2501481
-Private Call,UB3BCH  2501482,Антон,Москва-All Regions,Russia,2501482
+Private Call,UB3BCH  2501482,Anton,Moscow-All Regions,Russia,2501482
 Private Call,R1OCA  2501483,Alexey,Moscow-All Regions,Russia,2501483
 Private Call,UB1AUE  2501484,Alexander,Sankt-Peterburg-,Russia,2501484
 Private Call,UB3BCG  2501485,Victor,Moscow-All Regions,Russia,2501485
@@ -84016,6 +84035,7 @@ Private Call,RZ3AIQ  2503019,Alexey,-,Russia,2503019
 Private Call,R5CX  2503024,Evgeniy,-,Russia,2503024
 Private Call,R2BBO  2503033,Aleksandr,-,Russia,2503033
 Private Call,RU3DVW  2503034,Maxim,-,Russia,2503034
+Private Call,RN3DFJ  2503035,Alexander,Moscow-All Regions,Russia,2503035
 Private Call,RX3AQG  2503036,Sergey,-,Russia,2503036
 Private Call,UB3AIA  2503038,Sergey,-,Russia,2503038
 Private Call,RA4ANM  2503039,Valeriy,Volgograd-All Regions,Russia,2503039
@@ -84607,6 +84627,11 @@ Private Call,UB3FEL  2503833,Oleg,Podolsk-All Regions,Russia,2503833
 Private Call,UB8AIQ  2503834,Igor,Chelyabinsk-,Russia,2503834
 Private Call,R3DPA  2503835,Yury,Shambala-,Russia,2503835
 Private Call,UC0W  2503836,Sergey,Beliy Yar-All Regions,Russia,2503836
+Private Call,RA9AA  2503837,Sergey,Chelyabinsk-,Russia,2503837
+Private Call,UA9CDC  2503838,Igor,Ekaterinburg-,Russia,2503838
+Private Call,R6OJK  2503839,Igor,-All Regions,Russia,2503839
+Private Call,UB1QBR  2503840,Maxim,-,Russia,2503840
+Private Call,UC6UBF  2503841,Ruben,-All Regions,Russia,2503841
 Private Call,UD4NAD  2504002,Alexey,-,Russia,2504002
 Private Call,RA4NHY  2504003,Anton,Kirov-All Regions,Russia,2504003
 Private Call,R4WBI  2504011,Aleksandr,-,Russia,2504011
@@ -85966,7 +85991,7 @@ Private Call,UT4NL  2550974,Valerii,Kalynivka-All Regions,Ukraine,2550974
 Private Call,UR7IJM  2550975,Maxim,Kiev-All Regions,Ukraine,2550975
 Private Call,UT2UEK  2550976,Maksim,Kiev-All Regions,Ukraine,2550976
 Private Call,US5ZCZ  2550977,Svitlana,Mykolaiv-All Regions,Ukraine,2550977
-Private Call,UR3INV  2550978,Sergey,Pervomaysk-All Regions,Ukraine,2550978
+Private Call,UZ5ZC  2550978,Sergey,Pervomaysk-All Regions,Ukraine,2550978
 Private Call,US1GHH  2550979,Volodymer,Kherson-All Regions,Ukraine,2550979
 Private Call,UR5XAI  2550980,Oleksandr,Myropil-All Regions,Ukraine,2550980
 Private Call,UR5TOJ  2550981,Olesia,Dunaivtsi-All Regions,Ukraine,2550981
@@ -86018,6 +86043,7 @@ Private Call,UT2UFE  2551028,Andrii,Kyiv-,Ukraine,2551028
 Private Call,UR5KGA  2551029,Olexandr,Null-,Ukraine,2551029
 Private Call,UR5FQH  2551030,Mykola,-,Ukraine,2551030
 Private Call,UR3HAB  2551031,Valeriy,-,Ukraine,2551031
+Private Call,UV5IZ  2551032,Serhii,-,Ukraine,2551032
 Private Call,UW5ENW  2552552,Den,Dnipro-All Regions,Ukraine,2552552
 Private Call,UT3USQ  2555552,Mykola,Kyiv-All Regions,Ukraine,2555552
 Private Call,UR5SSB  2555555,Yaroslav,Ivano-Frankivsk-All Regions,Ukraine,2555555
@@ -90800,6 +90826,8 @@ Private Call,SP4U  2604719,Maciej,Bialystok-PLPD,Poland,2604719
 Private Call,SQ5OQR  2604720,Marcin,-PLMZ,Poland,2604720
 Private Call,SO9WW  2604721,Maciej,Laziska-śląskie,Poland,2604721
 Private Call,SQ9DIN  2604722,Wojciech,-,Poland,2604722
+Private Call,SP6JMS  2604723,Jakub,Wroclaw-PLMZ,Poland,2604723
+Private Call,SP9EDB  2604724,Grzegorz,Krakow-,Poland,2604724
 Private Call,SP5GDM  2605001,Jan,Wierzbica-,Poland,2605001
 Private Call,SP5GDM  2605002,Jan,Wierzbica-,Poland,2605002
 Private Call,SP5GDM  2605003,Jan,Wierzbica-,Poland,2605003
@@ -91507,7 +91535,7 @@ Private Call,SQ7HQZ  2607131,Lukasz,Busko-Zdroj-świętokrzyskie,Poland,2607131
 Private Call,SP7IIY  2607132,Piotr,Busko-Zdroj-,Poland,2607132
 Private Call,SQ7OFM  2607133,Klaudiusz,Pabianice-,Poland,2607133
 Private Call,SQ7IQT  2607135,Krzysztof,Janow-łódzkie,Poland,2607135
-Private Call,SQ7HIK  2607136,Karol,Radom-,Poland,2607136
+Private Call,SQ7HIK  2607136,Karol,Radom-,PL,2607136
 Private Call,SQ7PTE  2607138,Piotr,Koprzywnica-świętokrzyskie,Poland,2607138
 Private Call,SP7UTO  2607139,Tomasz,Sieradz-łódzkie,Poland,2607139
 Private Call,SP7ML  2607140,Mateusz,Borowa Gora-,Poland,2607140
@@ -93675,7 +93703,7 @@ Private Call,DL7UKT  2621527,Hans,Schulzendorf-,Germany,2621527
 Private Call,DG1RPH  2621528,Peter,Mittenwalde-,Germany,2621528
 Private Call,DL6US  2621529,Uwe,Werder-Berlin Brandenburg,Germany,2621529
 Private Call,DH6TF  2621530,Jochen,Berlin-,Germany,2621530
-Private Call,DO7JWD  2621531,Thomas,Potsdam-Berlin Brandenburg,Germany,2621531
+Private Call,DO7JWD  2621531,Thomas,Jo Sechs Zwei Mj-Berlin Brandenburg,Germany,2621531
 Private Call,DG2BUE  2621532,Bernd,Berlin-,Germany,2621532
 Private Call,DL7UAW  2621533,Andy,Berlin-,Germany,2621533
 Private Call,DL7MKR  2621534,Chris,Berlin-,Germany,2621534
@@ -107685,7 +107713,7 @@ Private Call,DA1ASA  2636247,Borja,Wunstorf-Niedersachsen Bremen,Germany,2636247
 Private Call,DO9BW  2636248,Bernd,Gielde-Niedersachsen Bremen,Germany,2636248
 Private Call,DL6TZ  2636249,Torsten,Gummersbach-NW,Germany,2636249
 Private Call,DC4TG  2636250,Thomas,Willich-NW,Germany,2636250
-Private Call,DN9SHA  2636251,Sascha,Gevelsberg-Niedersachsen Bremen,Germany,2636251
+Private Call,DN9SHA  2636251,Sascha,Gevelsberg-NW,Germany,2636251
 Private Call,DJ6JH  2636252,John,Hambruecken-BW,Germany,2636252
 Private Call,DA6TLA  2636253,Thomas,Remagen-Rheinland-Pfalz Saarland,Germany,2636253
 Private Call,DN9FR  2636254,Ronald,Mannheim-BW,Germany,2636254
@@ -109102,6 +109130,9 @@ Private Call,DN9MAS  2637674,Max,Null-,Germany,2637674
 Private Call,DF6AK  2637675,Arne,Berlin-Berlin Brandenburg,Germany,2637675
 Private Call,DN9HD  2637676,Dirk,-NW,Germany,2637676
 Private Call,DF2TH  2637677,Thomas,Schwanewede-Niedersachsen Bremen,Germany,2637677
+Private Call,DO3DL  2637678,Markus,Herne-NW,Germany,2637678
+Private Call,DL9DCA  2637679,Bjoern,Wanne-Eickel-NW,Germany,2637679
+Private Call,DG1FAZ  2637680,Ulf,Frankfurt Am Main-HE,Germany,2637680
 Private Call,DC7SU  2637771,Henrik,Letschin-Sietzing-Berlin Brandenburg,Germany,2637771
 Private Call,DK1FM  2638001,FelixCM,Neubiberg-,Germany,2638001
 Private Call,DL0VHS  2638002,VHS,Schrobenhausen-,Germany,2638002
@@ -110751,7 +110782,7 @@ Private Call,DL2KCW  2644836,Erwin,Koenigswinter-,Germany,2644836
 Private Call,DB8DQ  2644837,Volker,Hagen-,Germany,2644837
 Private Call,DL6EAN  2644838,Wolfgang,Kempen-,Germany,2644838
 Private Call,DO5YSD  2644839,Sascha,Ingolstadt-,Germany,2644839
-Private Call,DL4YBI  2644841,Karl,Muenster-,Germany,2644841
+Private Call,DL4YBI  2644841,Karl,Muenster-NW,Germany,2644841
 Private Call,DO6BD  2644842,Daniel,Bergheim-NW,Germany,2644842
 Private Call,DJ2ZX  2644843,Manfred,Bielefeld-NW,Germany,2644843
 Private Call,DK9DU  2644844,Swoni,Hagen-,Germany,2644844
@@ -111410,7 +111441,7 @@ Private Call,CR7BUE  2680634,Claudio,Mafra-Regiao de Lisboa,Portugal,2680634
 Private Call,CR7BTV  2680635,Pedro,Seixal-Regiao de Lisboa,Portugal,2680635
 Private Call,CR7BUQ  2680636,Martim,Loule-Regiao de Algarve,Portugal,2680636
 Private Call,CR7BUT  2680637,Danilo,Aveiro-Regiao Centro,Portugal,2680637
-Private Call,CS7BUW  2680638,Hugo,Mafra-Regiao de Lisboa,Portugal,2680638
+Private Call,CT7BUW  2680638,Hugo,Mafra-Regiao de Lisboa,Portugal,2680638
 Private Call,CT7BUF  2680639,Rui,Lisboa-Regiao de Lisboa,Portugal,2680639
 Private Call,CR7BTR  2680640,Leandro,Cantanhede-Regiao Centro,Portugal,2680640
 Private Call,CR7BOV  2680641,Ricardo,None-Regiao de Lisboa,Portugal,2680641
@@ -111704,6 +111735,8 @@ Private Call,CT5IZL  2680948,Jose,Cavernaes Viseu-Regiao Centro,Portugal,2680948
 Private Call,CT7BRV  2680949,Nuno,Quinta Do Anjo-Regiao de Lisboa,Portugal,2680949
 Private Call,CR7BXU  2680950,Afonso,Vila Nova De Gaia-,Portugal,2680950
 Private Call,CT5GYL  2680951,David,Grijo-Regiao Norte,Portugal,2680951
+Private Call,CR7CLJ  2680952,Victor,Esteiro - Bunheiro-Regiao Centro,Portugal,2680952
+Private Call,CR8AEF  2680953,Rui,Ponta Delgada-Azores,Portugal,2680953
 Private Call,CT2HMR  2681001,Manuel,Amarante-Regiao Norte,Portugal,2681001
 Private Call,CT1DQV  2681002,Eduardo,Chaves-Regiao Norte,Portugal,2681002
 Private Call,CT2GSW  2681003,Rui,Maia-Regiao Norte,Portugal,2681003
@@ -112109,7 +112142,7 @@ Private Call,CT4UE  2683037,Luis,Sintra-,Portugal,2683037
 Private Call,CT5KGP  2683038,Eduardo,Mem Martins-Regiao de Lisboa,Portugal,2683038
 Private Call,CT2IRY  2683039,Nuno,Sao Domingos De Rana-Regiao de Lisboa,Portugal,2683039
 Private Call,CT1END  2683041,Carlos,Massama-Regiao de Lisboa,Portugal,2683041
-Private Call,CT7ACK  2683042,Jose,ZIbreira de Fetais-,Portugal,2683042
+Private Call,CT7ACK  2683042,Jose,ZIbreira de Fetais-Regiao de Lisboa,Portugal,2683042
 Private Call,CT1EYY  2683043,Miguel,Torres Vedras-Regiao de Lisboa,Portugal,2683043
 Private Call,CS7AED  2683044,Luis,Sao Francisco-Regiao de Lisboa,Portugal,2683044
 Private Call,CT7ABP  2683045,Pedro,Alcochete-Regiao de Lisboa,Portugal,2683045
@@ -118077,7 +118110,7 @@ Private Call,TB6BTO  2863703,Turgut,Çorum-,Turkiye,2863703
 Private Call,TA4AUJ  2863704,Ferdi,Muratpasa-,Turkiye,2863704
 Private Call,TA4AQO  2863705,Zulfikar,Kepez-,Turkiye,2863705
 Private Call,TA2CC  2863706,Bilal,Düzce-,Turkiye,2863706
-Private Call,TA2SSY  2863707,Sedat,İstanbul-,Turkiye,2863707
+Private Call,TA2SSY  2863707,Sedat,İstanbul-Marmara Region,Turkiye,2863707
 Private Call,TA2MKK  2863708,Mustafa,Istanbul-Marmara Region,Turkiye,2863708
 Private Call,TA3UFK  2863709,Ufuk,Bursa-Marmara Region,Turkiye,2863709
 Private Call,TB3ARG  2863710,İsmail,Ayvalık-,Turkiye,2863710
@@ -118530,7 +118563,7 @@ Private Call,TA1AKP  2864162,Mahmut,İstanbul-Marmara Region,Turkiye,2864162
 Private Call,TA2AJH  2864163,Alper,Istanbul-Marmara Region,Turkiye,2864163
 Private Call,TB7CEA  2864165,Orcun,ORDUALTINORDU-Black Sea Region,Turkiye,2864165
 Private Call,TA7LRC  2864166,Ridvan,Gi̇resun-Black Sea Region,Turkiye,2864166
-Private Call,TB2ISC  2864167,İsmet,İstanbul-Marmara Region,Turkiye,2864167
+Private Call,TB2ISC  2864167,Ismet,Istanbul-Marmara Region,Turkiye,2864167
 Private Call,TA3KOR  2864168,Koray,Bursa-Marmara Region,Turkiye,2864168
 Private Call,TA7DC  2864169,Yavuz,Kayseri-Central Anatolia Region,Turkiye,2864169
 Private Call,TA1MAZ  2864170,Mehmet,Istanbul-Marmara Region,Turkiye,2864170
@@ -121246,7 +121279,7 @@ Private Call,TA3AFM  2866933,Emin,Bergama-Aegean Region,Turkiye,2866933
 Private Call,TA2MID  2866934,Alpay,Kocaeli-Marmara Region,Turkiye,2866934
 Private Call,TB5PQF  2866935,Ali,Konya-Central Anatolia Region,Turkiye,2866935
 Private Call,TA2NND  2866936,Emre,Istanbul-Marmara Region,Turkiye,2866936
-Private Call,TA1TER  2866937,Erdener,Bursa-Marmara Region,Turkiye,2866937
+Private Call,TA1TER  2866937,Erdener,Istanbul-Marmara Region,Turkiye,2866937
 Private Call,TA9HMD  2866938,Muhammed,RIZE-Black Sea Region,Turkiye,2866938
 Private Call,TA2MUI  2866939,Mustafa,Sakarya Kocaali-Black Sea Region,Turkiye,2866939
 Private Call,TA2TTV  2866940,Emrah,Duzce Boludagi Kasabi-Black Sea Region,Turkiye,2866940
@@ -123037,7 +123070,7 @@ Private Call,TA1AWY  2868744,Yusuf,Istanbul-Marmara Region,Turkiye,2868744
 Private Call,TA1CYY  2868745,Yucel,Tekirdag-Marmara Region,Turkiye,2868745
 Private Call,TA2YRJ  2868746,Halil,Cankaya-Central Anatolia Region,Turkiye,2868746
 Private Call,TA6AHN  2868747,Cinar,Samsun-Black Sea Region,Turkiye,2868747
-Private Call,TA7AKA  2868748,Murat,Kayseri-Central Anatolia Region,Turkiye,2868748
+Private Call,TA7MX  2868748,Murat,Kayseri-Central Anatolia Region,Turkiye,2868748
 Private Call,TA3TST  2868749,Tolga,Manisa-Aegean Region,Turkiye,2868749
 Private Call,TA2GPU  2868750,Beykan,Istanbul-Marmara Region,Turkiye,2868750
 Private Call,TA2ZDB  2868751,Hasan,Zonguldak-Black Sea Region,Turkiye,2868751
@@ -123396,6 +123429,8 @@ Private Call,TA5YER  2869104,Yusuf,Konya-Central Anatolia Region,Turkiye,2869104
 Private Call,TA5YER  2869105,Yusuf,Konya-Central Anatolia Region,Turkiye,2869105
 Private Call,TB1CKK  2869106,Umutcan,-,Turkiye,2869106
 Private Call,TA3BTP  2869107,Ilker,Izmir-Aegean Region,Turkiye,2869107
+Private Call,TA5PAA  2869108,Fevzi,-,Turkiye,2869108
+Private Call,TA3UEZ  2869109,Erhan,-,Turkiye,2869109
 Private Call,OY8W  2880001,Steffen,Kollafjordur-All Regions,Faroe Islands,2880001
 Private Call,OY1DZ  2880002,Oy1dz,Hoyvik-,Faroe Islands,2880002
 Private Call,OY5X  2880003,Oy5x,Hoyvik-,Faroe Islands,2880003
@@ -124541,6 +124576,8 @@ Private Call,S53BC  2931130,Branko,-Osrednjeslovenska,Slovenia,2931130
 Private Call,S59NR  2931131,Robert,-Osrednjeslovenska,Slovenia,2931131
 Private Call,S55KM  2931132,Negro,Recica Ob Savinji-Savinjska,Slovenia,2931132
 Private Call,S56ZMS  2931133,Matic,Velenje-Savinjska,Slovenia,2931133
+Private Call,S57FG  2931134,Fahir,Preserje-Osrednjeslovenska,Slovenia,2931134
+Private Call,S50M  2931135,Janko,Nova Gorica-Goriška,Slovenia,2931135
 Private Call,Z36AEC  2940001,Herolind,Gostivar-All Regions,Macedonia,2940001
 Private Call,Z32IT  2940002,Dragan,Skopje-All Regions,Macedonia,2940002
 Private Call,Z32IT  2940003,Dragan,Skopje-All Regions,Macedonia,2940003
@@ -131297,6 +131334,14 @@ Private Call,VA7LGM  3027705,Leonard,Nanaimo-BC,Canada,3027705
 Private Call,VA7TM  3027706,Theodore,Port Alberni-BC,Canada,3027706
 Private Call,VE7ZOC  3027707,Joseph,Burnaby-BC,Canada,3027707
 Private Call,VA3FCQ  3027708,Barry,-ON,Canada,3027708
+Private Call,VE2FKA  3027709,Martin,Saint Zotique-QC,Canada,3027709
+Private Call,VE6NSN  3027710,Paul,Airdrie-AB,Canada,3027710
+Private Call,VA6CL  3027711,Michael,Grande Prairie-AB,Canada,3027711
+Private Call,VA2TLD  3027712,Pierre,Montreal-QC,Canada,3027712
+Private Call,VE2TIE  3027713,Michel,Sainte Julie-QC,Canada,3027713
+Private Call,VE3RFH  3027714,Frank,Ottawa-ON,Canada,3027714
+Private Call,VE7QDM  3027715,Dave,-BC,Canada,3027715
+Private Call,VY2MI  3027716,Chris,Canavoy-PE,Canada,3027716
 Private Call,VE3YUL  3028002,John,Ottawa-YT,Canada,3028002
 Private Call,VE3GCT  3028005,Gary,N. York-YT,Canada,3028005
 Private Call,VE3YCX  3028006,Sean,Anonymous-ON,Canada,3028006
@@ -132503,7 +132548,7 @@ Private Call,W4END  3101210,Paul,Harvest-AL,United States,3101210
 Private Call,N4WGY  3101211,Robert,Huntsville-AL,United States,3101211
 Private Call,N4WGY  3101212,Robert,Huntsville-AL,United States,3101212
 Private Call,KE4GA  3101213,Allen,Alabaster-AL,United States,3101213
-Private Call,WR4JW  3101214,James,Somerville-AL,United States,3101214
+Private Call,WR4JW  3101214,James,Priceville-AL,United States,3101214
 Private Call,AI4U  3101215,Christopher,Harvest-AL,United States,3101215
 Private Call,N4TWO  3101216,Andrew,Alabaster-AL,United States,3101216
 Private Call,KF4JIF  3101217,Arnold,Semmes-AL,United States,3101217
@@ -132685,7 +132730,7 @@ Private Call,KF6DXT  3101405,Clarence,Dothan-AL,United States,3101405
 Private Call,AE4IN  3101407,Steven,Equality-AL,United States,3101407
 Private Call,KG4TJO  3101408,Lawrence,Athens-AL,United States,3101408
 Private Call,KM4HKY  3101409,Scott,Huntsville-AL,United States,3101409
-Private Call,WA4IMR  3101410,Bernard,Dothan-AL,United States,3101410
+Private Call,WA4IMR  3101410,Bernard,Dothan-AL,US,3101410
 Private Call,W2VET  3101411,Carl,Huntsville-AL,United States,3101411
 Private Call,KI4KI  3101412,Malcolm,Somerville-AL,United States,3101412
 Private Call,KK7KOH  3101413,Jesus,Keizer-OR,United States,3101413
@@ -137970,7 +138015,7 @@ Private Call,KK6NTV  3106918,Jerome,Villa Park-CA,United States,3106918
 Private Call,N6PIV  3106919,Art,Pleasanton-CA,United States,3106919
 Private Call,W5REX  3106920,Kevin,Los Angeles-CA,United States,3106920
 Private Call,K6AGA  3106921,Aris,Arcadia-CA,United States,3106921
-Private Call,N6PQP  3106922,Glen,San Jose-CA,United States,3106922
+Private Call,N6PQP  3106922,Glen,San Jose-CA,US,3106922
 Private Call,W6CZB  3106924,Gary,Susanville-CA,United States,3106924
 Private Call,KD6ZXF  3106925,Gary,San Ramon-CA,United States,3106925
 Private Call,K6FED  3106926,Frank,Rancho Cucamonga-CA,United States,3106926
@@ -152374,7 +152419,7 @@ Private Call,K7RFH  3121855,Richard,Renton-WA,United States,3121855
 Private Call,K2UWC  3121856,Chris,Haycock-PA,United States,3121856
 Private Call,KM6WPF  3121857,Tom,Fremont-CA,United States,3121857
 Private Call,KE3ITH  3121858,Keith,Chicago-IL,United States,3121858
-Private Call,WR4JW  3121859,James,Somerville-AL,United States,3121859
+Private Call,WR4JW  3121859,James,Priceville-AL,United States,3121859
 Private Call,KI4GMQ  3121860,Cameron,Port Richey-FL,United States,3121860
 Private Call,KF4DAO  3121861,Mark,Murphy-NC,United States,3121861
 Private Call,KN4PFT  3121862,Robert,Tampa-FL,United States,3121862
@@ -154240,7 +154285,7 @@ Private Call,WE4EE  3123783,Maury,Durham-NC,United States,3123783
 Private Call,KC2FSP  3123784,Alberto,Ridgefield Park-NJ,United States,3123784
 Private Call,WB4MBU  3123785,John,Hawthorne-FL,United States,3123785
 Private Call,KA6MZE  3123786,Phillip,Mountain View-CA,United States,3123786
-Private Call,N4FJT  3123787,Richard,Kingsport-TN,US,3123787
+Private Call,N4FJT  3123787,Richard,Kingsport-TN,United States,3123787
 Private Call,KI4KQU  3123788,David,Everglades City-FL,United States,3123788
 Private Call,AC5H  3123789,Shelby,Baton Rouge-LA,United States,3123789
 Private Call,K5CHR  3123790,Arturo,Corpus Christi-TX,United States,3123790
@@ -161054,7 +161099,7 @@ Private Call,KD8THX  3130843,Jeffrey,Holland-MI,United States,3130843
 Private Call,KD2IPD  3130844,Reid,Greenville-NY,United States,3130844
 Private Call,KN4QLP  3130845,Gary,Foley-AL,United States,3130845
 Private Call,KX4NM  3130846,Jeffrey,Melbourne-FL,United States,3130846
-Private Call,KI7JOU  3130847,Prasad,Phoenix-AZ,United States,3130847
+Private Call,KI7JOU  3130847,Prasad,Phoenix-AZ,US,3130847
 Private Call,K1DEG  3130848,Michael,Platteville-CO,United States,3130848
 Private Call,K8KDR  3130849,Matthew,Powell-OH,United States,3130849
 Private Call,KN4SEI  3130850,Bradley,Melbourne-FL,United States,3130850
@@ -163990,7 +164035,7 @@ Private Call,W6BLL  3133884,William,Ontario-CA,United States,3133884
 Private Call,K9NH  3133885,Michael,McKinnon-TN,United States,3133885
 Private Call,KI5DFE  3133886,David,Mabelvale-AR,United States,3133886
 Private Call,W8RIH  3133887,Thomas,Columbus-OH,United States,3133887
-Private Call,K6TJP  3133888,Thomas,Santa Rosa-CA,United States,3133888
+Private Call,K6TJP  3133888,Thomas,Santa Rosa-CA,US,3133888
 Private Call,KN6AQU  3133890,Travis,Mariposa-CA,United States,3133890
 Private Call,AJ7F  3133891,Timothy,Granite Falls-WA,United States,3133891
 Private Call,K9NIB  3133892,Vincent,Pomona-IL,United States,3133892
@@ -169820,7 +169865,7 @@ Private Call,KE8ANU  3139922,Edmund,London-OH,United States,3139922
 Private Call,KB8JTH  3139923,Bryon,Wadsworth-OH,United States,3139923
 Private Call,KD8DLY  3139924,Jonna,Marietta-OH,United States,3139924
 Private Call,KD8VIG  3139925,Ryan,Beavercreek-OH,United States,3139925
-Private Call,N8CXN  3139926,John,Columbus-OH,United States,3139926
+Private Call,N8CXN  3139926,John,Columbus-OH,US,3139926
 Private Call,KD8VPT  3139927,Stephen,Beavercreek-OH,United States,3139927
 Private Call,KD8VWH  3139928,Heather,Beavercreek-OH,United States,3139928
 Private Call,KE8FLQ  3139929,Scott,Middletown-OH,US,3139929
@@ -170914,7 +170959,7 @@ Private Call,K7KLW  3141066,Ken,Junction City-OR,United States,3141066
 Private Call,N5IET  3141067,Richard,Salem-OR,United States,3141067
 Private Call,W7OZM  3141068,Randy,Troutdale-OR,United States,3141068
 Private Call,N7XZZ  3141069,Thomas,Hillsboro-OR,United States,3141069
-Private Call,KE7UKP  3141070,Scott,Damascus-OR,United States,3141070
+Private Call,KE7UKP  3141070,Scott,Damascus-OR,US,3141070
 Private Call,K7JCN  3141071,Chad,Molalla-OR,United States,3141071
 Private Call,W7WHN  3141072,Timothy,Sandy-OR,United States,3141072
 Private Call,KI7ESW  3141073,Curtis,Keizer-OR,United States,3141073
@@ -181462,7 +181507,7 @@ Private Call,KA4JDD  3151985,Jeffrey,Evington-VA,United States,3151985
 Private Call,WO1G  3151986,Todd,Ormond Beach-FL,United States,3151986
 Private Call,WA4YVM  3151987,Bradley,Fredericksburg-VA,United States,3151987
 Private Call,N4LVP  3151988,David,Roanoke-VA,United States,3151988
-Private Call,KI4SHC  3151989,Jason,Brodnax-VA,United States,3151989
+Private Call,KI4SHC  3151989,Jason,Brodnax-VA,US,3151989
 Private Call,KD4WKP  3151990,Danny,Richmond-VA,United States,3151990
 Private Call,NW3V  3151991,Michael,Arlington-VA,United States,3151991
 Private Call,K1ANG  3151992,John,Reston-VA,United States,3151992
@@ -182789,7 +182834,7 @@ Private Call,K7ZXO  3153348,Christophe,Bellevue-WA,United States,3153348
 Private Call,KG7MEL  3153349,Guy,Marysville-WA,United States,3153349
 Private Call,W7NP  3153350,Mike,Lynnwood-WA,United States,3153350
 Private Call,WB7NXC  3153351,Bryan,Seattle-WA,United States,3153351
-Private Call,WB7UBD  3153352,Edward,Redmond-WA,United States,3153352
+Private Call,WB7UBD  3153352,Edward,Redmond-WA,US,3153352
 Private Call,K3QB  3153353,Brendan,Seattle-WA,United States,3153353
 Private Call,K1ZIL  3153354,Mark,Fife-WA,United States,3153354
 Private Call,WB7RBN  3153355,James,Pasco-WA,United States,3153355
@@ -186351,7 +186396,7 @@ Private Call,KD4YOQ  3157007,Michael,Clearwater-FL,United States,3157007
 Private Call,AC5XP  3157008,Loek,Port Charlotte-FL,United States,3157008
 Private Call,WE8RV  3157009,Terry,Mesa-AZ,United States,3157009
 Private Call,KN4DYP  3157010,Douglas,Palm Bay-FL,United States,3157010
-Private Call,N1WTC  3157011,Eugene,The Villages-FL,United States,3157011
+Private Call,N1WTC  3157011,Eugene,The Villages-FL,US,3157011
 Private Call,KD8RXO  3157012,Kim,Sanibel-FL,United States,3157012
 Private Call,N2LBJ  3157013,Rafael,Miami-FL,United States,3157013
 Private Call,K9MDW  3157014,Al,Tinley Park-IL,United States,3157014
@@ -186486,7 +186531,7 @@ Private Call,K4NDJ  3157147,Lee,De Funiak Springs-FL,United States,3157147
 Private Call,KM4ZEB  3157148,Daniel,Freeport-FL,United States,3157148
 Private Call,KK4WFW  3157149,Timothy,Live Oak-FL,United States,3157149
 Private Call,K4ZXI  3157151,Scott,Port Charlotte-FL,United States,3157151
-Private Call,K0LUX  3157152,John,Brandon-FL,United States,3157152
+Private Call,K0LUX  3157152,John,Brandon-FL,US,3157152
 Private Call,KF4ZW  3157153,Mike,Pembroke Pines-FL,United States,3157153
 Private Call,KN4FCJ  3157154,Bill,Boynton Beach-FL,United States,3157154
 Private Call,KN4DST  3157155,Garson,Coral Springs-FL,United States,3157155
@@ -191944,7 +191989,7 @@ Private Call,W8MQ  3162728,James,Oregon-IL,United States,3162728
 Private Call,KI3DNY  3162729,Sean,Palm Beach Gardens-FL,United States,3162729
 Private Call,KJ4VMT  3162730,Leslie,Benton-KY,United States,3162730
 Private Call,K5HRV  3162731,Harvey,Austin-TX,United States,3162731
-Private Call,KF4NXY  3162732,David,Honea Path-SC,United States,3162732
+Private Call,KF4NXY  3162732,David,Honea Path-SC,US,3162732
 Private Call,KE0ZQX  3162733,Timothy,Junction City-KS,United States,3162733
 Private Call,KM6CNF  3162734,David,Anaheim-CA,United States,3162734
 Private Call,KD2TNX  3162735,Leslie,La Fargeville-NY,United States,3162735
@@ -193253,7 +193298,7 @@ Private Call,KB0IDO  3164066,Ronald,Topeka-KS,United States,3164066
 Private Call,AB0LM  3164067,Robert,Noel-MO,United States,3164067
 Private Call,KD2ADW  3164068,Shawn,Kingston-NY,United States,3164068
 Private Call,AI4OE  3164069,Jonathan,Huntsville-AL,United States,3164069
-Private Call,WD9IDV  3164070,Robert,Grayslake-IL,United States,3164070
+Private Call,WD9IDV  3164070,Robert,Grayslake-IL,US,3164070
 Private Call,KD0NDO  3164071,Martin,Elk River-MN,United States,3164071
 Private Call,K0LWY  3164072,Wallace,Villa Ridge-MO,United States,3164072
 Private Call,KF6WBU  3164073,Kenneth,Lindsay-CA,United States,3164073
@@ -193801,7 +193846,7 @@ Private Call,WA8NQE  3164621,David,Knoxville-TN,United States,3164621
 Private Call,KB9DT  3164622,David,Driggs-ID,United States,3164622
 Private Call,K1DFA  3164623,Roger,Bartlett-NH,United States,3164623
 Private Call,KD4USF  3164624,Robert,Cumming-GA,United States,3164624
-Private Call,K4GSU  3164625,Jeff,Chepachet-RI,United States,3164625
+Private Call,K4GSU  3164625,Jeff,Chapin-SC,United States,3164625
 Private Call,K6ISS  3164626,Alonso,San Bernardino-CA,United States,3164626
 Private Call,K1DP  3164627,Domenic,Medway-MA,United States,3164627
 Private Call,KD2OIO  3164628,Linda,Haledon-NJ,United States,3164628
@@ -194867,7 +194912,7 @@ Private Call,KG7JOP  3165706,Yue,Mill Creek-WA,United States,3165706
 Private Call,N1IWN  3165707,Edward,Hudson-NH,United States,3165707
 Private Call,AJ4HT  3165708,Raymond,Stephens City-VA,United States,3165708
 Private Call,N9IJS  3165709,John,Schaumburg-IL,United States,3165709
-Private Call,AJ6RX  3165710,Greg,Alta Loma-CA,United States,3165710
+Private Call,NV6T  3165710,Greg,Alta Loma-CA,United States,3165710
 Private Call,WX9VOR  3165711,Deborah,Aurora-IL,United States,3165711
 Private Call,K6DZE  3165712,Kevin,N. Hollywood-CA,United States,3165712
 Private Call,KC9AWO  3165713,Brian,Porter-IN,United States,3165713
@@ -200588,7 +200633,7 @@ Private Call,AB5ZR  3171523,John,Canyon-TX,United States,3171523
 Private Call,KG7CKE  3171524,Scott,Mililani-HI,United States,3171524
 Private Call,KO4AWT  3171525,Keith,Cumming-GA,United States,3171525
 Private Call,W1HHP  3171526,Harry,E. Haddam-CT,United States,3171526
-Private Call,KG5MXS  3171527,Martha,Salt Flat-TX,United States,3171527
+Private Call,KG5MXS  3171527,Martha,Salt Flat-TX,US,3171527
 Private Call,W4CKX  3171528,Pierre,Sugar Hill-GA,United States,3171528
 Private Call,NI6V  3171529,John,San Diego-CA,United States,3171529
 Private Call,KM6UGN  3171530,Steven,Redding-CA,United States,3171530
@@ -203923,7 +203968,7 @@ Private Call,KM4TAW  3174904,Mark,Reston-VA,United States,3174904
 Private Call,K7XST  3174905,David,Snohomish-WA,United States,3174905
 Private Call,KD2THV  3174906,Mark,Rochester-NY,United States,3174906
 Private Call,KS4DOW  3174907,Kadar,Peyton-CO,United States,3174907
-Private Call,KC2QLB  3174908,Thomas,New Eygpt-NJ,United States,3174908
+Private Call,KC2QLB  3174908,Thomas,New Eygpt-NJ,US,3174908
 Private Call,N8HXA  3174909,Joel,Ruskin-FL,United States,3174909
 Private Call,W3SGJ  3174910,Beaver,S. Heights-PA,United States,3174910
 Private Call,KU8J  3174911,Donald,Chelsea-AL,United States,3174911
@@ -205143,7 +205188,7 @@ Private Call,N4LGN  3176138,Morris-Little,Milledgeville-GA,United States,3176138
 Private Call,W1EPL  3176139,Eric,Jefferson-MA,United States,3176139
 Private Call,W5KCH  3176140,John,Kenner-LA,United States,3176140
 Private Call,KN6MPB  3176141,Andrew,Livermore-CA,United States,3176141
-Private Call,N0EMT  3176142,Anthony,Holiday Island-AR,United States,3176142
+Private Call,N0EMT  3176142,Tony,Holiday Island-AR,United States,3176142
 Private Call,WB1AAL  3176143,Jeffrey,Morgantown-WV,United States,3176143
 Private Call,KF8NI  3176144,Timothy,Massillon-OH,United States,3176144
 Private Call,KA0NKU  3176145,Jeanette,Oakdale-MN,United States,3176145
@@ -216034,7 +216079,7 @@ Private Call,WX4D  3187207,Randolph,Mount Airy-MD,United States,3187207
 Private Call,N8RLW  3187208,Steven,Mount Vernon-OH,United States,3187208
 Private Call,K5BXN  3187209,Russell,Robstown-TX,United States,3187209
 Private Call,AA8CL  3187210,Carmen,Lyndhurst-OH,United States,3187210
-Private Call,KE7PT  3187211,David,Mesa-AZ,United States,3187211
+Private Call,KE7PT  3187211,David,Mesa-SC,United States,3187211
 Private Call,KK7CRC  3187212,Mark,Reno-NV,United States,3187212
 Private Call,KD9TTA  3187213,David,Northlake-IL,United States,3187213
 Private Call,KA2ENC  3187214,Paul,Maple Shade-NJ,United States,3187214
@@ -217077,7 +217122,7 @@ Private Call,KW6V  3188261,Ken,Mendocino-CA,United States,3188261
 Private Call,KE0TEB  3188262,Kevin,St Cloud-MN,United States,3188262
 Private Call,KO4VZX  3188263,Stephen,Avon-NC,United States,3188263
 Private Call,KM4YRQ  3188264,John,Tulsa-OK,United States,3188264
-Private Call,K5HLI  3188265,Javier,Mcallen-TX,United States,3188265
+Private Call,K5HLI  3188265,Javier,Edinburg-TX,United States,3188265
 Private Call,KL5ST  3188266,Jason,Glennallen-AK,United States,3188266
 Private Call,WB8SJQ  3188267,Terry,Hamilton-OH,United States,3188267
 Private Call,W1JOF  3188268,Joseph,Spirit Lake-ID,United States,3188268
@@ -219588,7 +219633,7 @@ Private Call,KI5UWL  3190814,Mike,Whitehouse-TX,United States,3190814
 Private Call,KJ0J  3190815,Jack,Arvada-CO,United States,3190815
 Private Call,KD2KDI  3190816,Juan,Bronx-NY,United States,3190816
 Private Call,WX5OKE  3190817,Matthew,Claremore-OK,United States,3190817
-Private Call,KE5LOH  3190818,Jeff,Rio Rancho-NM,United States,3190818
+Private Call,KE5LOH  3190818,Jeff,Rio Rancho-NM,US,3190818
 Private Call,WB2BIN  3190819,Gregory,Whitesboro-NY,United States,3190819
 Private Call,K7KEI  3190820,John,Sahuarita-AZ,United States,3190820
 Private Call,KO4ZJI  3190821,Steve,Morris-AL,United States,3190821
@@ -222179,7 +222224,7 @@ Private Call,KE8VKZ  3193439,Asher,Howell-MI,United States,3193439
 Private Call,KD2WKQ  3193440,David,Stratford-NY,United States,3193440
 Private Call,KD9VIK  3193442,Arron,Taylorville-IL,United States,3193442
 Private Call,KC3UQA  3193443,Charles,Philadelphia-PA,United States,3193443
-Private Call,W5OKC  3193444,Evan,Oklahoma City-OK,United States,3193444
+Private Call,W5OKC  3193444,Evan,Yukon-OK,United States,3193444
 Private Call,KE8VKT  3193445,Dennis,Sandusky-OH,United States,3193445
 Private Call,KC8PMK  3193446,Darius,Norman-OK,United States,3193446
 Private Call,AG5KR  3193447,Darwin,Houston-TX,United States,3193447
@@ -228362,7 +228407,7 @@ Private Call,KQ4IAG  3199706,Evan,Melbourne Bch-FL,United States,3199706
 Private Call,KQ4IFO  3199707,Christopher,Walton-KY,United States,3199707
 Private Call,N7ZJL  3199708,Zachary,Coos Bay-OR,United States,3199708
 Private Call,KJ5AXO  3199709,Andrew,The Woodlands-TX,United States,3199709
-Private Call,W0ODL  3199710,Benjamin,Boulder-CO,United States,3199710
+Private Call,W0ODL  3199710,Benjamin,Bossier City-LA,United States,3199710
 Private Call,KJ5AYX  3199711,Douglas,Denham Springs-LA,United States,3199711
 Private Call,N4BBB  3199712,George,Columbia-TN,United States,3199712
 Private Call,KQ4IHJ  3199713,Nathan,Johnson City-TN,United States,3199713
@@ -228994,7 +229039,7 @@ Private Call,KA1DIZ  3200346,Claudia,Easton-CT,United States,3200346
 Private Call,KD9HOJ  3200347,Aaron,Yorkville-IL,United States,3200347
 Private Call,KJ5BHC  3200348,Robert,Bellaire-TX,United States,3200348
 Private Call,W2JMW  3200349,James,Austin-TX,United States,3200349
-Private Call,N4SRF  3200350,Bradley,Burkeville-VA,United States,3200350
+Private Call,KZ2R  3200350,Bradley,Burkeville-VA,United States,3200350
 Private Call,KQ4CZY  3200351,David,Saint Cloud-FL,United States,3200351
 Private Call,KI7NKG  3200352,Brian,Tigard-OR,United States,3200352
 Private Call,KN6ZZC  3200353,Joseph,Santa Rosa-CA,United States,3200353
@@ -229687,7 +229732,7 @@ Private Call,KJ5BUJ  3201047,David,Fairview-TX,United States,3201047
 Private Call,KM6MCJ  3201048,Mark,San Jose-CA,United States,3201048
 Private Call,KQ4GRG  3201049,Mauro,Athens-GA,United States,3201049
 Private Call,N9NQQ  3201050,Shaun,Weston-WI,United States,3201050
-Private Call,KL5MH  3201051,Clayton,Elim-AK,United States,3201051
+Private Call,KL5MH  3201051,Clayton,Wynne-AR,United States,3201051
 Private Call,KB8PRS  3201052,Scott,Banks-OR,United States,3201052
 Private Call,K6DMK  3201053,Douglas,Vancouver-WA,United States,3201053
 Private Call,KD3EVO  3201054,Devon,Boca Raton-FL,United States,3201054
@@ -233051,7 +233096,7 @@ Private Call,KQ4NDW  3204453,Nicholas,Hodges-SC,United States,3204453
 Private Call,KE4HZG  3204454,James,Chesnee-SC,United States,3204454
 Private Call,KB5OPE  3204455,Carl,Southaven-MS,United States,3204455
 Private Call,KB0NPW  3204456,Kenneth,Columbia-MO,United States,3204456
-Private Call,W2OJQ  3204457,Stephen,Myrtle Beach-SC,US,3204457
+Private Call,W2OJQ  3204457,Stephen,Myrtle Beach-SC,United States,3204457
 Private Call,KF0NPO  3204458,John,Pueblo-CO,United States,3204458
 Private Call,KC1SEH  3204459,Clifford,Sunapee-NH,United States,3204459
 Private Call,W8DMT  3204460,Andrew,Grand Haven-MI,United States,3204460
@@ -234987,7 +235032,7 @@ Private Call,KJ5EQE  3206402,Ralph,Little Rock-AR,United States,3206402
 Private Call,KE7YC  3206403,Chris,Port Orchard-WA,United States,3206403
 Private Call,KG4ZYA  3206404,Scott,Raleigh-NC,United States,3206404
 Private Call,KI5TIU  3206405,Winston,Lockhart-TX,United States,3206405
-Private Call,N1GRZ  3206406,Mark,Salem-OR,United States,3206406
+Private Call,KK7KRZ  3206406,Mark,Salem-OR,United States,3206406
 Private Call,W1JEC  3206407,Jose,Brooklyn-NY,United States,3206407
 Private Call,WB7NEX  3206408,Martin,Laughlin-NV,United States,3206408
 Private Call,K7PET  3206409,Scott,Redmond-OR,United States,3206409
@@ -241230,7 +241275,7 @@ Private Call,WD5FLU  3212707,John,Laredo-TX,United States,3212707
 Private Call,KF8CIN  3212708,George,Medina-OH,United States,3212708
 Private Call,KK7TNT  3212709,Robert,Smithfield-UT,United States,3212709
 Private Call,KQ4YXH  3212710,Roger,Troy-AL,United States,3212710
-Private Call,N8BDE  3212711,Brian,Arabi-LA,United States,3212711
+Private Call,N8BDE  3212711,Brian,Albany-LA,United States,3212711
 Private Call,KE7ZJL  3212712,Stephen,Lehi-UT,United States,3212712
 Private Call,KQ4ZUC  3212713,Daniel,Palm Beach Gardens-FL,United States,3212713
 Private Call,WB6UZZ  3212714,Thomas,Fullerton-CA,United States,3212714
@@ -243722,7 +243767,7 @@ Private Call,KF0THT  3215229,Jerry,W. Point-NE,United States,3215229
 Private Call,N5YEY  3215230,Mark,Kilgore-TX,United States,3215230
 Private Call,KG7PNO  3215231,Howard,Federal Way-WA,United States,3215231
 Private Call,K3GHI  3215232,Mark,Satellite Beach-FL,United States,3215232
-Private Call,KJ5KEF  3215233,Braeden,Baton Rouge-LA,United States,3215233
+Private Call,K5GEQ  3215233,Braeden,Baton Rouge-LA,United States,3215233
 Private Call,KK7ZRT  3215234,David,Sheridan-Wyoming,United States,3215234
 Private Call,KF0SVJ  3215235,Daniel,Wentzville-MO,United States,3215235
 Private Call,NA5RF  3215236,Robert,Spring-TX,United States,3215236
@@ -246952,6 +246997,7 @@ Private Call,N1NMR  3218483,Nyah,Nibley-UT,United States,3218483
 Private Call,KM7BCV  3218484,Carl,Las Vegas-NV,United States,3218484
 Private Call,WH6CVG  3218485,Francis,Keaau-HI,United States,3218485
 Private Call,NH7WP  3218486,Brevely,Keaau-HI,United States,3218486
+Private Call,KE8FAT  3218487,Eric,Chagrin Falls-OH,United States,3218487
 Private Call,KO6JZH  3218488,Steven,Barstow-CA,United States,3218488
 Private Call,KB5WS  3218489,Mark,Cantonment-FL,United States,3218489
 Private Call,KD3BNQ  3218490,Mike,Pittsburgh-PA,United States,3218490
@@ -248705,7 +248751,7 @@ Private Call,KA9WYK  3220252,Carl,Sheboygan-WI,United States,3220252
 Private Call,KM7CEM  3220253,Samuel,Moscow-ID,United States,3220253
 Private Call,KF8EFJ  3220254,Michael,Dayton-OH,United States,3220254
 Private Call,KJ5NOO  3220255,Justin,Tulsa-OK,United States,3220255
-Private Call,KM7DLH  3220256,Gary,Bend-OR,United States,3220256
+Private Call,KK7GM  3220256,Gary,Bend-OR,United States,3220256
 Private Call,KN4CFJ  3220257,Teresa,Leesburg-FL,United States,3220257
 Private Call,KO6LDO  3220258,Joshua,San Diego-CA,United States,3220258
 Private Call,KQ4YWI  3220259,Ray,Mocksville-NC,United States,3220259
@@ -248797,7 +248843,7 @@ Private Call,N8UBJ  3220346,James,Gassaway-WV,United States,3220346
 Private Call,KF0VXG  3220347,Kevin,Arvada-CO,United States,3220347
 Private Call,KD8BJW  3220348,Susan,Charleston-WV,United States,3220348
 Private Call,KC4LWI  3220349,John,Saint Charles-MO,United States,3220349
-Private Call,KB0ZTX  3220350,Kenneth,Claremore-OK,United States,3220350
+Private Call,KB0ZTX  3220350,Kenneth,Claremore-OK,US,3220350
 Private Call,KC1HBG  3220351,Donald,Framingham-MA,United States,3220351
 Private Call,KO6CDT  3220352,Chamomile,Elk Grove-CA,United States,3220352
 Private Call,AE8R  3220353,Jim,Tucson-AZ,United States,3220353
@@ -250018,7 +250064,7 @@ Private Call,N1OD  3221590,Paul,Oak Ridge-NC,United States,3221590
 Private Call,KB3FCJ  3221591,Timothy,W. Grove-PA,United States,3221591
 Private Call,KB3FCJ  3221592,Timothy,W. Grove-PA,United States,3221592
 Private Call,KB8TIS  3221593,Brent,Graham-NC,United States,3221593
-Private Call,KJ5NWU  3221594,Phil,Plano-TX,United States,3221594
+Private Call,AJ5DZ  3221594,Phil,Plano-TX,United States,3221594
 Private Call,W8HD  3221595,Kim,Hudson-OH,United States,3221595
 Private Call,WB2ZIA  3221596,David,Syracuse-NY,United States,3221596
 Private Call,KC1YXL  3221597,Miguel,Kingston-MA,United States,3221597
@@ -253307,7 +253353,7 @@ Private Call,KE2GDG  3224961,Robert,Commack-NY,United States,3224961
 Private Call,NA4BY  3224962,Gary,Byron-GA,United States,3224962
 Private Call,KC3BYF  3224963,Paul,Williamsburg-PA,United States,3224963
 Private Call,KF0YFA  3224964,Michael,Watertown-MN,United States,3224964
-Private Call,K4HKT  3224965,Howard,Woodstock-GA,United States,3224965
+Private Call,K4HKT  3224965,Kenny,Woodstock-GA,United States,3224965
 Private Call,KJ5LOM  3224966,Halen,Cresson-TX,United States,3224966
 Private Call,KQ4NJV  3224967,Stevie,Mocksville-NC,United States,3224967
 Private Call,AF0GJ  3224968,Dariusz,Thornton-CO,United States,3224968
@@ -259729,6 +259775,56 @@ Private Call,N9ZZ  3231408,Travis,Alvarado-TX,United States,3231408
 Private Call,KE2HIN  3231409,Mario,Bloomfield-NJ,United States,3231409
 Private Call,KB1WWI  3231410,Robert,Sidney-ME,United States,3231410
 Private Call,KJ7QES  3231411,Richard,Kirkland-WA,United States,3231411
+Private Call,KB4TFY  3231412,Marion,Chesapeake-VA,United States,3231412
+Private Call,KM6HJA  3231413,Mike,San Lorenzo-CA,United States,3231413
+Private Call,KD3ELK  3231414,Domenic,Coraopolis-PA,United States,3231414
+Private Call,KE9GVI  3231415,Patrick,Savanna-IL,United States,3231415
+Private Call,KM7IYF  3231416,Alan,Seattle-WA,United States,3231416
+Private Call,KO6QNV  3231417,Christopher,San Jose-,United States,3231417
+Private Call,KG0AOO  3231418,Jonathan,Saint Louis-MO,United States,3231418
+Private Call,N7RJC  3231419,Ryan,Elkridge-MD,United States,3231419
+Private Call,KJ5NUA  3231420,Edward,Edinburg-TX,United States,3231420
+Private Call,W8STR  3231421,David,Richmond-IN,United States,3231421
+Private Call,KD5VIA  3231422,Dustin,Mcloud-OK,United States,3231422
+Private Call,KF8FYH  3231423,Jeff,Muskegon-MI,United States,3231423
+Private Call,W8AWQ  3231424,Andrew,Lowell-MI,United States,3231424
+Private Call,KF8HZN  3231425,Jeffrey,Midland-MI,United States,3231425
+Private Call,KB9SXC  3231426,Bartlomiej,Chicago-IL,United States,3231426
+Private Call,KC0WOE  3231427,Luke,Alexandria-MN,United States,3231427
+Private Call,K9SGR  3231428,Stephen,Wauconda-IL,United States,3231428
+Private Call,KJ4RPD  3231429,Andrew,Gallatin-TN,United States,3231429
+Private Call,N8OML  3231430,John,Shelby Township-MI,United States,3231430
+Private Call,KE2KAK  3231431,Alan,Towaco-NJ,United States,3231431
+Private Call,KC1ZYF  3231432,Stephen,Uncasville-CT,United States,3231432
+Private Call,KD3EHY  3231433,Vladimir,Philadelphia-PA,United States,3231433
+Private Call,KI4UDE  3231434,William,Fredricksburg-VA,United States,3231434
+Private Call,KJ5RAU  3231435,Stacy,Oklahoma City-OK,United States,3231435
+Private Call,N4NEQ  3231436,Ralph,Kennesaw-GA,United States,3231436
+Private Call,KE0AXH  3231437,James,Maple Grove-MN,United States,3231437
+Private Call,KC1SRW  3231438,John,Dover-NH,United States,3231438
+Private Call,KR4RKT  3231439,William,Cornelius-NC,United States,3231439
+Private Call,KF4VRS  3231440,Frederick,Harbor Oaks-FL,United States,3231440
+Private Call,KC1YXT  3231441,Geoffrey,Dover Foxcroft-ME,United States,3231441
+Private Call,K6ZD  3231442,David,Saratoga-CA,United States,3231442
+Private Call,KE2GFP  3231443,Arfan,Marlton-NJ,United States,3231443
+Private Call,WA6T  3231444,Thomas,Irvine-CA,United States,3231444
+Private Call,KM4DYL  3231445,James,Summerville-GA,United States,3231445
+Private Call,KD3BKM  3231446,Joseph,Freedom-PA,United States,3231446
+Private Call,KF8FRA  3231447,Peter,Warren-MI,United States,3231447
+Private Call,KB2J  3231448,Jim,Northport-NY,United States,3231448
+Private Call,KC1WUV  3231449,Quinton,Malden-MA,United States,3231449
+Private Call,KO4DMR  3231450,Patricia,Spanish Fort-AL,United States,3231450
+Private Call,KK4MXX  3231451,Eric,Haymarket-VA,United States,3231451
+Private Call,KF0VNZ  3231452,Justin,Valentine-NE,United States,3231452
+Private Call,KG4FOR  3231453,Michael,Carrolton-VA,United States,3231453
+Private Call,KE5ZQV  3231454,William,Runaway Bay-TX,United States,3231454
+Private Call,W9SEM  3231455,Idhs,Indianapolis-IN,United States,3231455
+Private Call,KO6PPT  3231456,Alexander,San Ramon-CA,United States,3231456
+Private Call,KF8EBV  3231457,Michael,Farmington Hills-MI,United States,3231457
+Private Call,AD2JP  3231458,Ragavan,Holmdel-NJ,United States,3231458
+Private Call,KE9FSU  3231459,Ryan,Two Rivers-WI,United States,3231459
+Private Call,KK7ZKR  3231460,Ben,Clarkdale-AZ,United States,3231460
+Private Call,N9RYX  3231461,Richard,Winfield-IL,United States,3231461
 Private Call,W0KOS  3232323,Kostiantyn,Castle Rock-CO,United States,3232323
 Private Call,K2MXA  3232719,Matt,Palo Alto-CA,United States,3232719
 Private Call,KR4PCR  3233323,Michael,Selma-NC,United States,3233323
@@ -260232,7 +260328,7 @@ Private Call,KP4E  3300487,Jose,Grosse Pointe Farms-All Regions,Puerto Rico,3300
 Private Call,WP4TCA  3300488,Luis,Toa Alta-All Regions,Puerto Rico,3300488
 Private Call,KP4NWS  3300489,Jorge,Luquillo-All Regions,Puerto Rico,3300489
 Private Call,WP4NGK  3300490,Elvin,Toa Alta-All Regions,Puerto Rico,3300490
-Private Call,NP3ST  3300491,Nelson,Hialeah-PR,US,3300491
+Private Call,NP3ST  3300491,Nelson,Hialeah-PR,Puerto Rico,3300491
 Private Call,KP4GAR  3300492,Gerardo,Catano-All Regions,Puerto Rico,3300492
 Private Call,WP2S  3300493,Sean,Charlotte Amalie-All Regions,Puerto Rico,3300493
 Private Call,WP4SVD  3300494,Florencio,San Juan-All Regions,Puerto Rico,3300494
@@ -260429,7 +260525,7 @@ Private Call,WP4TTK  3300689,Daniel,Guaynabo-All Regions,Puerto Rico,3300689
 Private Call,WP4TMF  3300690,Alex,Humacao-All Regions,Puerto Rico,3300690
 Private Call,WP4ODT  3300691,Juan,Deltona-All Regions,Puerto Rico,3300691
 Private Call,KP4GSR  3300692,Guajataka,Aguadilla-All Regions,Puerto Rico,3300692
-Private Call,WP4TVV  3300693,Jonathan,San Juan-All Regions,Puerto Rico,3300693
+Private Call,WP4VV  3300693,Jonathan,San Juan-All Regions,Puerto Rico,3300693
 Private Call,WP4OLP  3300694,Melvin,Toa Alta-All Regions,Puerto Rico,3300694
 Private Call,WP4OYM  3300695,Carlos,Anasco-All Regions,Puerto Rico,3300695
 Private Call,WP4SWB  3300696,Katiana,Guanica-All Regions,Puerto Rico,3300696
@@ -260510,6 +260606,7 @@ Private Call,KP4KVE  3300772,Felix,Caguas-PR,Puerto Rico,3300772
 Private Call,WP4PSE  3300773,Eduardo,-PR,Puerto Rico,3300773
 Private Call,WP4IC  3300774,Ian,Canovanas-PR,Puerto Rico,3300774
 Private Call,KP4QK  3300775,Adalberto,Humacao-PR,Puerto Rico,3300775
+Private Call,WP4UHW  3300776,Edwin,Lajas-All Regions,Puerto Rico,3300776
 Private Call,WP4OV  3301001,Juan,Hatillo-PR,Puerto Rico,3301001
 Private Call,WP4OTW  3301002,Carla,San Juan-PR,Puerto Rico,3301002
 Private Call,NP4ET  3301003,Jose,Hatillo-PR,Puerto Rico,3301003
@@ -261244,7 +261341,7 @@ Private Call,XE2AAX  3340643,Tamez,Monterrey-Nuevo Leon,Mexico,3340643
 Private Call,XE1POC  3340644,Lyra,Cdmx-Mexico City,Mexico,3340644
 Private Call,XE1FAE  3340645,Janet,Mexico City-Mexico City,Mexico,3340645
 Private Call,XE2BDT  3340646,Jose,Tijuana-Baja California Norte,Mexico,3340646
-Private Call,XE2NLM  3340647,Federico,Monterrey-Nuevo Leon,Mexico,3340647
+Private Call,XE2NLM  3340647,Federico,Monterrey-Nuevo Leon,MX,3340647
 Private Call,XE1QRP  3341001,Oleg,Mexico City-Mexico City,Mexico,3341001
 Private Call,XE1QRP  3341002,Oleg,Mexico City-Mexico City,Mexico,3341002
 Private Call,XE1YED  3341003,Edgar,Mexico City-Mexico City,Mexico,3341003
@@ -263742,7 +263839,7 @@ Private Call,VU3EDA  4040932,Mahesh,Muncipal Colony Malakprt Hyderabad-,India,40
 Private Call,VU3RFT  4040933,Yusuff,Kannur Kerala-Kerala,India,4040933
 Private Call,VU3DAI  4040934,Guru,Coimbatore-Tamil Nadu,India,4040934
 Private Call,VU3CZW  4040935,Joseph,Chennai-Tamil Nadu,India,4040935
-Private Call,VU2RVK  4040937,R,-Tamil Nadu,India,4040937
+Private Call,VU2RVK  4040937,Vijay,-Tamil Nadu,India,4040937
 Private Call,VU3RWQ  4040938,Ken,Chennai-Tamil Nadu,India,4040938
 Private Call,VU3GMF  4040939,Amit,Nashik Maharashtra-Maharashtra,India,4040939
 Private Call,VU3DCZ  4040940,Rakesh,Sira-Karnataka,India,4040940
@@ -264862,6 +264959,7 @@ Private Call,4X5SB  4250249,Daniel,Avital-Northern,Israel,4250249
 Private Call,4Z9AFD  4250250,Nir,Tel Aviv-Tel Aviv,Israel,4250250
 Private Call,4X5JK  4250251,Josef,Yavne-Central,Israel,4250251
 Private Call,4X5FM  4250252,Sharon,-Tel Aviv,Israel,4250252
+Private Call,4Z4TC  4250253,Joseph,-Tel Aviv,Israel,4250253
 Private Call,4X1ZZ  4251001,Howard,Jerusalem-Jerusalem,Israel,4251001
 Private Call,4Z1MB  4251002,Moshe,Givat Zeev-Jerusalem,Israel,4251002
 Private Call,4Z1JS  4251003,Dr.,Alfei Menashe-Jerusalem,Israel,4251003
@@ -266541,8 +266639,8 @@ Private Call,JR1NNV  4401245,Kei,Yakumo Meguro-Ku Tokyo-Kanto,Japan,4401245
 Private Call,JE1ZVX  4401246,Hagoromo,Chiba-Kanto,Japan,4401246
 Private Call,7K4PTY  4401247,Yoshiyuki,Shouwa-MuraTone-GunGunma-Kanto,Japan,4401247
 Private Call,JQ1ZIN  4401248,Kashiwa,Ibaraki Japan-Kanto,Japan,4401248
-Private Call,JO1WSH  4401249,Kazuo,Kashiwa-City Chiba-Kanto,Japan,4401249
-Private Call,JO1WSH  4401250,Kazuo,Kashiwa-City Chiba-Kanto,Japan,4401250
+Private Call,JO1WSH  4401249,Sakamaki,Kashiwa-City Chiba-Kanto,Japan,4401249
+Private Call,JO1WSH  4401250,Sakamaki,Kashiwa-City Chiba-Kanto,Japan,4401250
 Private Call,JA1LSY  4401251,Haruo,NISHITAMA GUN TOKYO-Kanto,Japan,4401251
 Private Call,JG1RSI  4401252,Yoshio,Shinagawa Ku Tokyo-Kanto,Japan,4401252
 Private Call,JK1NVZ  4401253,Kiyokazu,Kashiwa-Kanto,Japan,4401253
@@ -266554,7 +266652,7 @@ Private Call,JA5BZ  4401258,Kenji,Iyo-Shikoku,Japan,4401258
 Private Call,JR3ELE  4401259,Katsuyuki,ITAMI-Kinki,Japan,4401259
 Private Call,JJ1JNK  4401260,David,Tokyo-Kanto,Japan,4401260
 Private Call,JA6CBJ  4401261,Kazuya,Fukuoka-Kyushu,Japan,4401261
-Private Call,JO1WSH  4401262,Kazuo,Kashiwa-City Chiba-Kanto,Japan,4401262
+Private Call,JO1WSH  4401262,Sakamaki,Kashiwa-City Chiba-Kanto,Japan,4401262
 Private Call,JS2KHC  4401263,Schn,None-Kinki,Japan,4401263
 Private Call,JR6LSU  4401264,Hiroshi,Nagasaki City-Kyushu,Japan,4401264
 Private Call,JQ7BDI  4401265,Junya,Hachinohe-Tohoku,JP,4401265
@@ -268174,6 +268272,8 @@ Private Call,JA5FNX  4402892,Bunshiro,Yawatahama City Ehime-,Japan,4402892
 Private Call,JL3MUY  4402893,Matumoto,Kobe-Kinki,Japan,4402893
 Private Call,JL1IDK  4402894,Masanori,Yokohama-Kanto,Japan,4402894
 Private Call,JJ1QMX  4402895,Hideki,Sagamihara City Kanagawa-,Japan,4402895
+Private Call,JL1MTN  4402896,Yuki,Matsudo-Kanto,Japan,4402896
+Private Call,JH5MXB  4402897,Tsutomu,Yawatahama City Ehime-,Japan,4402897
 Private Call,JP3KAF  4403001,Ryusho,Nishinomiya-Kinki,Japan,4403001
 Private Call,JO3XPH  4403002,Pascal,Kyoto-Kinki,Japan,4403002
 Private Call,JA3GQJ  4403003,Shuji,Takatuki Osaka-,Japan,4403003
@@ -269658,7 +269758,7 @@ Private Call,DS4FQS  4501071,Seung-Hwan,Gwangju City-,Korea Republic of,4501071
 Private Call,D73G  4501072,Gwangju,Gwangju-KWangJu Si,Korea Republic of,4501072
 Private Call,6K5ZUH  4501073,Jae,DaeguKorea-DaeKu Si,Korea Republic of,4501073
 Private Call,6K2KVS  4501074,Seung,Suwon-Gyeonggi Province,Korea Republic of,4501074
-Private Call,DS1TWS  4501075,Sung,Seoul-Seoul,Korea Republic of,4501075
+Private Call,DS1TWS  4501075,Sunghyuck,Seoul-Seoul,Korea Republic of,4501075
 Private Call,6K5EEV  4501076,Sanghoon,Ulsan-UlSan Si,Korea Republic of,4501076
 Private Call,6K2JGG  4501077,Jeongyong,Uiwang-Gyeonggi Province,Korea Republic of,4501077
 Private Call,6K2KWC  4501078,Sunghun,Hwaseong-Si-KyungKi-Do,Korea Republic of,4501078
@@ -270768,6 +270868,7 @@ Private Call,DS5PGB  4502186,Gyeongmuk,Sacheon City Gyeongnam Korea-,Korea Repub
 Private Call,HL5YLP  4502187,Jun,-,Korea Republic of,4502187
 Private Call,6K5TPP  4502188,Jongbo,-,Korea Republic of,4502188
 Private Call,DS3RDG  4502189,Junyoung,-,Korea Republic of,4502189
+Private Call,6K5ZVF  4502190,Jang-Seongcheon,-,Korea Republic of,4502190
 Private Call,HL4CNR  4503001,Kevin,Jeju-city-CheJu-Do,Korea Republic of,4503001
 Private Call,DS4RMX  4503003,Ma,Iksan-Jeonlla Buk-Do,Korea Republic of,4503003
 Private Call,DS4CPN  4503004,Keumyeon,Nam-myeon-Jeonlla Nam Do,Korea Republic of,4503004
@@ -271309,7 +271410,7 @@ Private Call,VR2WIS  4540151,Wilson,Hk-Hong Kong,Hong Kong,4540151
 Private Call,VR2XWW  4540152,Sum,Hong Kong-Hong Kong,Hong Kong,4540152
 Private Call,VR2UUT  4540153,Yeung,Shau Kei Wan-Hong Kong,Hong Kong,4540153
 Private Call,VR2XBP  4540154,Albert,Tai Po-Hong Kong,Hong Kong,4540154
-Private Call,VR2ZTK  4540155,Tang,Kowloon-Hong Kong,Hong Kong,4540155
+Private Call,VR2ZTK  4540155,Tang,Kowloon-Hong Kong,HK,4540155
 Private Call,VR2USA  4540156,Sam,Hong Kong-Hong Kong,Hong Kong,4540156
 Private Call,VR2WSF  4540157,Stephenkkf,Hong Kong-Hong Kong,Hong Kong,4540157
 Private Call,VR2WNI  4540158,Wah,Hong Kong-Hong Kong,Hong Kong,4540158
@@ -286558,7 +286659,7 @@ Private Call,BH6SLJ  4615279,Jie,wuhan-Henan Hubei Anhui,China,4615279
 Private Call,BG0FUY  4615280,Xxxmoon,Urumqi-Xinjiang,China,4615280
 Private Call,BG4KDD  4615281,Wangjifu,Shandong-Shanghai Shandong Jiangsu,China,4615281
 Private Call,BG7CDM  4615282,Limao,Hunan-Hunan Guangdong Guangxi Hainan,China,4615282
-Private Call,BI8SEF  4615283,LiuBo,QuJing-Shanxi Hebei Tianjin,China,4615283
+Private Call,BI8SEF  4615283,LiuBo,QuJing-Shanxi Hebei Tianjin,CN,4615283
 Private Call,BI8SAF  4615284,XingYu,Dehong Ruili-Sichuan Guizhou Chongqing Yunnan,China,4615284
 Private Call,BI7EDZ  4615285,Xiangjie,Changsha-Hunan Guangdong Guangxi Hainan,China,4615285
 Private Call,BD7DB  4615286,Tiehong,changsha-Hunan Guangdong Guangxi Hainan,China,4615286
@@ -288452,10 +288553,10 @@ Private Call,BI4CBP  4617215,Jiachang,-,China,4617215
 Private Call,BI8TEN  4617216,Zhouxiang,Kunming-Sichuan Guizhou Chongqing Yunnan,China,4617216
 Private Call,BH7IIP  4617217,Shizhenghao,-Hunan Guangdong Guangxi Hainan,China,4617217
 Private Call,BD6KPG  4617218,Haopeng,-Henan Hubei Anhui,China,4617218
-Private Call,BG6QMI  4617219,Jian,-,China,4617219
-Private Call,BG2HPF  4617220,Xiaoniao,-Heilongjiang Jilin Liaoning,China,4617220
+Private Call,BG6QMI  4617219,Ju,-,China,4617219
+Private Call,BG2HPF  4617220,Xiaoniao,Harbin-Heilongjiang Jilin Liaoning,China,4617220
 Private Call,BH7IHM  4617221,Ganglin,Shaoguan-Hunan Guangdong Guangxi Hainan,China,4617221
-Private Call,BI7FFB  4617222,Yang,Changsha-Hunan Guangdong Guangxi Hainan,China,4617222
+Private Call,BI7FFB  4617222,Deng-Yang,Changsha-Hunan Guangdong Guangxi Hainan,China,4617222
 Private Call,BA4IDC  4617223,Libowen,-Shanghai Shandong Jiangsu,China,4617223
 Private Call,BG3AEV  4617224,Xingtong,Tianjin-Shanxi Hebei Tianjin,China,4617224
 Private Call,BE6QAK  4617225,Lishiwei,-Henan Hubei Anhui,China,4617225
@@ -288466,6 +288567,14 @@ Private Call,BD4UOH  4617229,Jiangrui,Nanjing-Shanghai Shandong Jiangsu,China,46
 Private Call,BA4KWH  4617230,Jingkun,Jini-Shanghai Shandong Jiangsu,China,4617230
 Private Call,BG9CTF  4617231,Fengtao,XiAn-Shaanxi Ningxia Gansu Qinghai,China,4617231
 Private Call,BG6HJD  4617232,Majun,Hefei-Henan Hubei Anhui,China,4617232
+Private Call,BA4MDK  4617233,Sunpengfei,-Shanghai Shandong Jiangsu,China,4617233
+Private Call,BD1EPP  4617234,Zhaolihui,Beijing-Beijing,China,4617234
+Private Call,BG4IQO  4617235,Feng,Zibo-Shanghai Shandong Jiangsu,China,4617235
+Private Call,BG1TNF  4617236,Fuhanqing,Beijing-Beijing,China,4617236
+Private Call,BD1DRA  4617237,Liyan,Beijing-Beijing,China,4617237
+Private Call,BG9EYZ  4617238,Yangjianhong,Hanzhong-Shaanxi Ningxia Gansu Qinghai,China,4617238
+Private Call,BI9BTW  4617239,Yangyongrui,Hanzhong-Shaanxi Ningxia Gansu Qinghai,China,4617239
+Private Call,BI1QZM  4617240,Wanghaoyu,Huairou District Beijing City China-,China,4617240
 Private Call,BA4KUH  4617333,Shitao,Qingdao-Shanghai Shandong Jiangsu,China,4617333
 Private Call,BA4KAD  4617373,Liudachuan,Binzhou-Shanghai Shandong Jiangsu,China,4617373
 Private Call,BI3TDU  4617666,Guangwei,Taiyuan-Shanxi Hebei Tianjin,China,4617666
@@ -290311,6 +290420,8 @@ Private Call,9M2MTV  5020918,Khairi,Kuala Lipis-E. Malaysia,Malaysia,5020918
 Private Call,9W3AMM  5020919,Amnan,Kuala Lumpur-W. Malaysia,Malaysia,5020919
 Private Call,9W2EPO  5020920,Mohd,Tanjung Piandang-W. Malaysia,Malaysia,5020920
 Private Call,9W2BYW  5020921,Muhammad,Segamat-W. Malaysia,Malaysia,5020921
+Private Call,9W3FDM  5020922,Farhan,Shah Alam-W. Malaysia,Malaysia,5020922
+Private Call,9M2DRS  5020923,Syukri,Subang Jaya-W. Malaysia,Malaysia,5020923
 Private Call,9M2AOC  5022001,Alexander,Bayan Lepas-,Malaysia,5022001
 Private Call,9M2SF  5022002,See,ISland Glades-,Malaysia,5022002
 Private Call,9M2PEN  5022003,Soon,Taman Sri Nibong-,Malaysia,5022003
@@ -294455,7 +294566,7 @@ Private Call,VK2SWL  5053831,Cameron,Ryde-NSW,Australia,5053831
 Private Call,VK6BBM  5053832,Stephen,Booragoon-WAU,Australia,5053832
 Private Call,VK4TLS  5053833,Hayden,Wynnum North-QLD,Australia,5053833
 Private Call,VK3CRY  5053834,Aidan,Corryong-VIC,Australia,5053834
-Private Call,VK4DEV  5053835,David,Tanah Merah-QLD,Australia,5053835
+Private Call,VK4DEV  5053835,David,Wodonga-VIC,Australia,5053835
 Private Call,VK4BNT  5053836,Brent,Sunshine Coast-QLD,Australia,5053836
 Private Call,VK3CPA  5053837,Alex,Melbourne-VIC,Australia,5053837
 Private Call,VK6BDR  5053838,Pd,Northam-WAU,Australia,5053838
@@ -295349,6 +295460,7 @@ Private Call,VK2WSL  5054731,Ashley,Cessnock-NSW,Australia,5054731
 Private Call,VK8EE  5054732,Tom,-,Australia,5054732
 Private Call,VK4EP  5054733,Bruce,Eagleby-QLD,Australia,5054733
 Private Call,VK4JOD  5054734,Jodie,-QLD,Australia,5054734
+Private Call,VK3DEV  5054735,David,Wodonga Vic-,Australia,5054735
 Private Call,VK5FBFB  5055001,Brendan,Adelaide-SA,Australia,5055001
 Private Call,VK5FBFB  5055002,Brendan,Adelaide-SA,Australia,5055002
 Private Call,VK5RZ  5055003,Stephan,Seaford Rise-SA,Australia,5055003
@@ -297842,6 +297954,11 @@ Private Call,YD8RAH  5102161,Semuel,Amurang Minahasa Selatan-Sulawesi Utara,Indo
 Private Call,YH2BE  5102162,ORLOK,Kota Magelang-Jawa Tengah,Indonesia,5102162
 Private Call,YC7XVF  5102163,Ayuba,Kutai Timur-Kalimantan Timur,Indonesia,5102163
 Private Call,YD2ABV  5102164,Djoko,Semarang-Jawa Tengah,Indonesia,5102164
+Private Call,YG5NOC  5102165,Willy,Tanjungpinang-Kepulauan Riau,Indonesia,5102165
+Private Call,YD8BDX  5102166,Imam,Makassar-Sulawesi Selatan,Indonesia,5102166
+Private Call,YD8BGE  5102167,Suherman,Soppeng-Sulawesi Selatan,Indonesia,5102167
+Private Call,YF3CEJ  5102168,Moh,Lamongan-Jawa Timur,Indonesia,5102168
+Private Call,YF3CEJ  5102169,Moh,Lamongan-Jawa Timur,Indonesia,5102169
 Private Call,YD2CFW  5105555,Ghaffarel,Surakarta-Jawa Tengah,Indonesia,5105555
 Private Call,YD5NPC  5108888,Sutan,Pekanbaru-Riau,Indonesia,5108888
 Private Call,DU1UGZ  5150001,Ramon,Paranaque-National Capital Region,Philippines,5150001
@@ -299169,7 +299286,7 @@ Private Call,DW3NKJ  5151327,Ronaldo,Bulacan-Central Luzon,Philippines,5151327
 Private Call,DX9BC  5151328,Butuan,Butuan-Caraga,Philippines,5151328
 Private Call,DY1ZGX  5151329,Kyle,Bay-Calabarzon,Philippines,5151329
 Private Call,DX1CC  5151330,Cavcom,Imus City Cavite-Calabarzon,Philippines,5151330
-Private Call,DW1YTY  5151331,Arnel,Los Baños-Calabarzon,Philippines,5151331
+Private Call,DW1YTY  5151331,Arnel,Los Baños-Calabarzon,PH,5151331
 Private Call,DY3DHN  5151332,Dennis,Marilao-National Capital Region,Philippines,5151332
 Private Call,4I1AHC  5151333,Minarlo,Antipolo-Calabarzon,Philippines,5151333
 Private Call,DW2BRD  5151334,Modesty,Piat Cagayan Province-Cagayan Valley,Philippines,5151334
@@ -299241,7 +299358,7 @@ Private Call,DZ4E  5151400,Edfil,Imus Cavite-Calabarzon,Philippines,5151400
 Private Call,4E8JG  5151401,Jaime,Basilan-Zamboanga Peninsula,Philippines,5151401
 Private Call,DY2KHJ  5151402,Ricky,San Carlos City-Northern Luzon,Philippines,5151402
 Private Call,DW8CNV  5151403,Michael,Zamboanga City-Zamboanga Peninsula,Philippines,5151403
-Private Call,DV8BEA  5151404,JC,Zamboanga City-Zamboanga Peninsula,Philippines,5151404
+Private Call,DV8BEA  5151404,JC,Zamboanga City-Zamboanga Peninsula,PH,5151404
 Private Call,DV8ML  5151405,Marlon,Isabela Basilan-Zamboanga Peninsula,Philippines,5151405
 Private Call,DW1JBB  5151406,Manuel,Manila-National Capital Region,Philippines,5151406
 Private Call,DY7NOH  5151407,Michael,Dumaguete City-Central Visayas,Philippines,5151407
@@ -302389,6 +302506,7 @@ Private Call,E26AGN  5202409,Phattarakorn,-Bangkok,Thailand,5202409
 Private Call,E26EHQ  5202410,Akkhadet,-,Thailand,5202410
 Private Call,E26EIC  5202411,Chakkrapong,Sansai-Chiang Mai,Thailand,5202411
 Private Call,E26DGN  5202412,Narin,Sathorn-Bangkok,Thailand,5202412
+Private Call,HS0ZRK  5202413,Jack,Kut Chum-Yasothon,Thailand,5202413
 Private Call,HS0ZET  5206001,Ralf,Nongkrot-Nakhon Sawan,Thailand,5206001
 Private Call,HS3LIQ  5206002,WiwatM,Digital Radio-Nakhon Ratchasima,Thailand,5206002
 Private Call,9V1JC  5250001,Jacob,Orchard-Singapore,Singapore,5250001
@@ -308799,6 +308917,7 @@ Private Call,LU1AQY  7222587,Nicolas,Caba-,Argentina Republic,7222587
 Private Call,LW2HAC  7222588,Harry,Cordoba-Cordoba,Argentina Republic,7222588
 Private Call,LU7BDP  7222589,Bernardo,Ciudad Autonomo De Buenos Aires-,Argentina Republic,7222589
 Private Call,LU9MOD  7222590,Oscar,San Rafael-Mendoza,Argentina Republic,7222590
+Private Call,LU5HDN  7222591,Julio,Cordoba La Calera-,Argentina Republic,7222591
 Private Call,LU1JMA  7223001,Jose,Concepcion Del Urugu-Entre Rios,Argentina Republic,7223001
 Private Call,LU1UFC  7224001,Adrián,General Pico-La Pampa,Argentina Republic,7224001
 Private Call,LU4MDC  7224002,Dario,San Carlos-Mendoza,Argentina Republic,7224002
@@ -312978,7 +313097,7 @@ Private Call,PU5JEL  7244188,Julio,Joinvile-Santa Catarina,Brazil,7244188
 Private Call,PT9SS  7244189,Sandro,-Mato Grosso do Sul,Brazil,7244189
 Private Call,PS7PN  7244190,Antonio,-Rio Grande do Norte,Brazil,7244190
 Private Call,PU6WAM  7244191,Wallace,Feira de Santana-Bahia,Brazil,7244191
-Private Call,PY2WVG  7244192,Eliseu,Registro-Sao Paulo,Brazil,7244192
+Private Call,PY2WVG  7244192,Morivaldo,Registro-Sao Paulo,Brazil,7244192
 Private Call,PU2NUQ  7244193,Marcos,São Joaquim da Barra-Sao Paulo,Brazil,7244193
 Private Call,PU1JGZ  7244194,Jose,Rio de Janeiro-Rio de Janeiro,Brazil,7244194
 Private Call,PU1SSP  7244195,Flavio,Meier Rio de Janeiro-Rio de Janeiro,Brazil,7244195
@@ -314920,7 +315039,7 @@ Private Call,PU2YKH  7246146,Silvio,-Sao Paulo,Brazil,7246146
 Private Call,PU2CDP  7246147,Charles,Brasilia-Distrito Federal,Brazil,7246147
 Private Call,PU2UIH  7246148,Marcos,Santos-Sao Paulo,Brazil,7246148
 Private Call,PU6SIL  7246149,Silveira,Vitoria Da Conquista-Bahia,Brazil,7246149
-Private Call,PU5LKF  7246150,Lucas,Sao Jose-Santa Catarina,Brazil,7246150
+Private Call,PP5LF  7246150,Lucas,Sao Jose-Santa Catarina,Brazil,7246150
 Private Call,PU2PXS  7246151,Jose,Sao Paulo-Sao Paulo,Brazil,7246151
 Private Call,PP5BY  7246152,Douglas,Blumenau-Santa Catarina,Brazil,7246152
 Private Call,PU9RAV  7246153,Rafael,Cuiaba-Mato Grosso,Brazil,7246153
@@ -315646,7 +315765,7 @@ Private Call,PU2HMA  7246885,Marcio,Bela Vista De Goias-Goias,Brazil,7246885
 Private Call,PY1MDU  7246886,Marcos,Rio De Janeiro-Rio de Janeiro,Brazil,7246886
 Private Call,PU5ALC  7246887,Alberto,Florianopolis-Santa Catarina,Brazil,7246887
 Private Call,PY6MSR  7246888,Mario,Salvador-Bahia,Brazil,7246888
-Private Call,PU8WIN  7246889,Johnson,Jau-Sao Paulo,Brazil,7246889
+Private Call,PU8WIN  7246889,Johnson,Brasilia-Distrito Federal,Brazil,7246889
 Private Call,PY9DX  7246890,Angelo,Colider-Mato Grosso,Brazil,7246890
 Private Call,PU4ISB  7246891,Igor,Belo Horizonte-Minas Gerais,Brazil,7246891
 Private Call,PS8PI  7246892,Cleber,Teresina-Piaui,Brazil,7246892
@@ -316174,6 +316293,9 @@ Private Call,PU4AAO  7247421,Anderson,Itauna-Minas Gerais,Brazil,7247421
 Private Call,PU4DDG  7247422,Diogenes,Belo Horizonte-Minas Gerais,Brazil,7247422
 Private Call,PR7BA  7247423,Cyro,-Paraiba,Brazil,7247423
 Private Call,PY4AJN  7247424,Fabio,Juiz De Fora-Minas Gerais,Brazil,7247424
+Private Call,PU7TPR  7247425,Paulo,Timbauba-Pernambuco,Brazil,7247425
+Private Call,PU5LTT  7247426,Eloy,Joinville-Santa Catarina,Brazil,7247426
+Private Call,PY2AAH  7247427,Mauricio,Campinas-Sao Paulo,Brazil,7247427
 Private Call,PU2MLO  7247474,Simonka,Sao Paulo-Sao Paulo,Brazil,7247474
 Private Call,PY1UZ  7248000,Ivan,Itaperuna-Rio de Janeiro,Brazil,7248000
 Private Call,PU8ASR  7248001,Airam,Manaus-Amazonas,Brazil,7248001
@@ -317685,7 +317807,7 @@ Private Call,CD6WFK  7301477,Wladimir,Villarrica-La Araucania,Chile,7301477
 Private Call,CA2CVD  7301478,Alexis,valparaiso-Valparaiso,Chile,7301478
 Private Call,CA7MSN  7301479,Miguel,Coyhaique-Aisen,Chile,7301479
 Private Call,CD1CAQ  7301480,Vladimir,CALAMA-Antofagasta,Chile,7301480
-Private Call,CD3LSB  7301481,Luis,Santiago-Reg.Metr. de Santiago,Chile,7301481
+Private Call,CD3LSB  7301481,Luis,Santiago-Reg.Metr. de Santiago,CL,7301481
 Private Call,CD5GMR  7301482,Jean,San Pedro De La Paz-Bio Bio,Chile,7301482
 Private Call,CD3HBK  7301483,Rolando,Santiago-Reg.Metr. de Santiago,Chile,7301483
 Private Call,CA3ESO  7301484,Eduardo,Santiago-Reg.Metr. de Santiago,Chile,7301484
@@ -319888,6 +320010,8 @@ Private Call,CD2DAR  7303710,Dariann,Vina Del Mar-Valparaiso,Chile,7303710
 Private Call,CD6SUD  7303711,Giovanni,Temuco-La Araucania,Chile,7303711
 Private Call,CD3NZQ  7303712,Luis,-Reg.Metr. de Santiago,Chile,7303712
 Private Call,CD2INN  7303713,Victor,Villa Alemana-Valparaiso,Chile,7303713
+Private Call,CA4TPM  7303714,Tomas,Rancagua-O'Higgins,Chile,7303714
+Private Call,CD3OTG  7303715,Patricio,Santiago-Reg.Metr. de Santiago,Chile,7303715
 Private Call,CE4CSC  7304001,Carlos,Cauquenes-Maule,Chile,7304001
 Private Call,CE4KRC  7304002,Jonathan,Chillan-Bio Bio,Chile,7304002
 Private Call,CE4RAY  7304003,Fernando,Cauquenes-Maule,Chile,7304003
@@ -320930,6 +321054,7 @@ Private Call,HJ4LL  7320946,Juan,Sabaneta-Antioquia,Colombia,7320946
 Private Call,HJ3AJN  7320947,Adib,Funza-Cundinamarca,Colombia,7320947
 Private Call,HJ3OKR  7320948,Danilo,Cajica-Cundinamarca,Colombia,7320948
 Private Call,HK2NBB  7320949,Gordon,Valledupar-Cesar,Colombia,7320949
+Private Call,HJ6VEJ  7320950,Jaime,Pereira-Risaralda,Colombia,7320950
 Private Call,HK6CAN  7321001,William,Neiva-Huila,Colombia,7321001
 Private Call,YY6CCR  7340001,Jose,Barcelona-Anzoategui,Venezuela,7340001
 Private Call,YV7BFG  7340002,Mauro,Puerto Internacional Palua San Felix Edo Bolivar-Sucre,Venezuela,7340002
@@ -321063,6 +321188,7 @@ Private Call,YY4YAV  7340132,Manuel,Valencia-Carabobo,Venezuela,7340132
 Private Call,YV5BM  7340133,Jose,Quilicura Santiago-,Venezuela,7340133
 Private Call,YV5YA  7340134,Karl,-,Venezuela,7340134
 Private Call,YV5DKT  7340135,Ricardo,San Juan de los Morros-,Venezuela,7340135
+Private Call,YV3CSC  7340136,Anadelis,San Felipe-Yaracuy,Venezuela,7340136
 Private Call,YV4AVN  7340137,Angel,Maracay-Aragua,Venezuela,7340137
 Private Call,YY1JAP  7340138,Jonathan,maracaibo-Zulia,Venezuela,7340138
 Private Call,YY1ABC  7340139,Andres,Mcbo-Zulia,Venezuela,7340139
@@ -321578,6 +321704,7 @@ Private Call,YY3ALB  7340651,Jonas,-,Venezuela,7340651
 Private Call,YY5MAG  7340652,Manuel,Guatire-Miranda,Venezuela,7340652
 Private Call,YV5MXV  7340653,Carlos,Caracas-Miranda,Venezuela,7340653
 Private Call,YY5CEG  7340654,Cesar,Caracas-Distrito Capital,Venezuela,7340654
+Private Call,YY1AGJ  7340655,Jose,Timotes-Merida,Venezuela,7340655
 Private Call,YV1GAG  7341001,Hernedy,maracaibo-Zulia,Venezuela,7341001
 Private Call,YV1GAG  7341002,Hernedy,maracaibo-Zulia,Venezuela,7341002
 Private Call,YV5VE  7341003,William,Altagracia-Guarico,Venezuela,7341003
@@ -322220,7 +322347,7 @@ Private Call,CX1HL  7480174,Sergio,Young-Rio Negro,Uruguay,7480174
 Private Call,CX4CRZ  7480175,Pablo,Montevideo-Montevideo,Uruguay,7480175
 Private Call,CX2VC  7480176,Alex,MeloCerro Largo-,Uruguay,7480176
 Private Call,CX1VA  7480177,Eduardo,MELO-Cerro Largo,Uruguay,7480177
-Private Call,CX2VJ  7480178,Juan,Melo-,Uruguay,7480178
+Private Call,CX2VJ  7480178,Juan,Melo-Cerro Largo,Uruguay,7480178
 Private Call,CX1VI  7480179,Diego,Melo-Cerro Largo,Uruguay,7480179
 Private Call,CX9TI  7480180,Eduardo,VELAZQUEZ ROCHA-Rocha,Uruguay,7480180
 Private Call,CX2VF  7480181,Winston,-,Uruguay,7480181
