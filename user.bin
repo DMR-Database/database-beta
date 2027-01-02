@@ -1,4 +1,4 @@
-15932992
+15937486
 1023008,VE3JMR,Mark,Niagara Falls,ON,,Canada
 1023009,VA3AMO,Rolando,Scarborough,ON,,Canada
 1023010,VA3AMO,Rolando,Scarborough,ON,,Canada
@@ -4771,7 +4771,7 @@
 1137508,KE4HSD,Michalene,Granite Falls,NC,,United States
 1137509,WA4TNG,James,Granite Falls,NC,,United States
 1137510,KW4HKY,Eugene,Hickory,NC,,United States
-1137511,KN4AUQ,Scott,Boone,NC,,United States
+1137511,KN4AUQ,Scott,Boone,NC,,US
 1137512,KB2WQQ,David,Clayton,NC,,United States
 1137514,W4GDC,Gareth,Pineville,NC,,United States
 1137516,KE4TEP,Rick,Statesville,NC,,United States
@@ -5283,7 +5283,7 @@
 1139196,W8TW,Emery,Mount Vernon,OH,,United States
 1139197,KC8BVF,James,Ashley,OH,,United States
 1139198,KD8OOB,Cesidio,Cincinnati,OH,,United States
-1139199,KE8GFX,Dan,Centerburg,OH,,United States
+1139199,KE8GFX,Dan,Centerburg,OH,,US
 1139200,N8MRX,Richard,Tipp City,OH,,United States
 1139202,K8GLC,Gib,Sciotoville,OH,,United States
 1139203,KB8RYA,Donald,Mansfield,OH,,United States
@@ -5717,7 +5717,7 @@
 1139804,N8NRE,Steven,Tipp City,OH,,United States
 1139806,KE8IED,Ian,Ravenna,OH,,United States
 1139807,KD8NIH,Kurt,Toledo,OH,,United States
-1139808,KD8HEE,Bryan,Toledo,OH,,United States
+1139808,KD8HEE,Bryan,Toledo,OH,,US
 1139809,KE8IED,Ian,Ravenna,OH,,United States
 1139813,WD8CHL,James,Lorain,OH,,United States
 1139814,KC8WBG,Dawnn,Lorain,OH,,United States
@@ -11167,7 +11167,7 @@
 2041686,PD1MJ,Michiel,Amersfoort,UTR,,Netherlands
 2041687,PA0RSZ,Rolf,,OV,,Netherlands
 2041688,PE1ASE,Arthur,Hilversum,N-H,,Netherlands
-2041689,PD0PCI,Hans,Amersfoort,,,Netherlands
+2041689,PD0PCI,Hans,Amersfoort,UTR,,Netherlands
 2041690,PD1EMT,Jeroen,Veghel,N-B,,Netherlands
 2041691,PA5TP,Ted,Schagen,N-H,,Netherlands
 2041692,PG0RVK,Rob,Nijkerk,GE,,Netherlands
@@ -11204,6 +11204,8 @@
 2041723,PE1KGZ,Aat,Heemstede,,,Netherlands
 2041724,PD1ROM,Rob,Leidschendam,,,Netherlands
 2041725,PD1JST,John,Born,VLI,,Netherlands
+2041726,PD4TS,Tim,Borne,OV,,Netherlands
+2041727,PE1OOV,Bas,Groningen,GR,,Netherlands
 2042001,PA0HTW,Henk,Rotterdam,,,Netherlands
 2042002,PA0HTW,Henk,Rotterdam,,,Netherlands
 2042003,PA3DFN,Philip,Spijkenisse,,,Netherlands
@@ -14085,7 +14087,7 @@
 2061003,ON5LUC,Luc,Gent,O-V,,Belgium
 2061004,ON4AKH,Wim,Gent,,,Belgium
 2061005,ON2BA,Bart,Lokeren,,,Belgium
-2061006,ON1DGR,Patrick,Dendermonde,O-V,,BE
+2061006,ON1DGR,Patrick,Dendermonde,O-V,,Belgium
 2061007,ON5OB,Bernard,Oudenaarde,O-V,,Belgium
 2061008,ON8SVH,Stijn,Oudenaarde,,,Belgium
 2061009,ON5ZZ,Geoffrey,Gentbrugge,,,Belgium
@@ -27126,7 +27128,7 @@
 2148337,EA7LCO,Fernando,Benalmádena,Malaga,,Spain
 2148338,EA3IUK,Francesc,Barcelona,Barcelona,,Spain
 2148339,EA2FCQ,Blanca,Zaragoza,Zaragoza,,Spain
-2148340,EA1FVU,M,Siero,Asturias,,Spain
+2148340,EA1FVU,Nieves,Siero,Asturias,,Spain
 2148341,EA3FHC,Miguel,Rubí Barcelona,Barcelona,,Spain
 2148342,EA3IQU,Joaquin,Sabadell,Barcelona,,Spain
 2148343,EA3FJT,Bruno,montroig del camp,Tarragona,,Spain
@@ -29567,6 +29569,9 @@
 2150793,EA4GXD,Sam,Tarancon,Cuenca,,Spain
 2150794,EA1IWO,Macu,Cantabro Repartido Entre Cantabria Y Zamora,Zamora,,Spain
 2150795,EA2FNT,Alberto,Pamplona,Navarra,,Spain
+2150796,EA2FEZ,Javier,Fraga,,,Spain
+2150797,EA4IUJ,Francisco,,Madrid,,Spain
+2150798,EA3JND,Luis,,Barcelona,,Spain
 2157000,EA7IYR,Juan-Carlos,Granada,Granada,,Spain
 2160001,HA8DJ,Sandor,Bordany,,,Hungary
 2160002,HA4XA,Istvan,Budapest,,,Hungary
@@ -29868,7 +29873,7 @@
 2160301,HA3HZ,Gyula,Siofok,,,Hungary
 2160302,HA5UA,Laszlo,Tóalmás,,,Hungary
 2160303,HG8LVB,Tibor,Erd,,,Hungary
-2160304,HG5BMW,Attila,Mississauga,,,Hungary
+2160304,HG5BMW,Attila,Budapest,Budapest,,Hungary
 2160305,HA1SZA,Ágoston,Kecskemét,,,Hungary
 2160306,HA7SLY,Norbert,Szolnok,Eszak-Alfold,,Hungary
 2160307,HG5BBH,Sandor,Budapest,Budapest,,Hungary
@@ -32722,10 +32727,11 @@
 2200898,YT1DKK,Dragan,,,,Serbia
 2200899,YU4DBI,Dragan,Belgrade,,,Serbia
 2200900,YU4DBI,Dragan,Belgrade,,,Serbia
-2200901,YT2TCM,Tomislav,Mileticevo,,,Serbia
+2200901,YT2TCM,Tomislav,Mileticevo,All Regions,,Serbia
 2200902,YU7RDS,Nikola,Rusko Selo,All Regions,,Serbia
 2200903,YT7KMK,Marko,Cicevac,,,Serbia
 2200904,YU6KOS,Dejan,Lazarevo,All Regions,,Serbia
+2200905,YT7REL,Goran,Mokrin,All Regions,,Serbia
 2200999,YT3VD,Dejan,Belgrade,All Regions,,Serbia
 2201000,YU4RIS,Ivan,Beograd,All Regions,,Serbia
 2202222,YT5HOK,Marko,Beograd,All Regions,,Serbia
@@ -34858,7 +34864,7 @@
 2222159,IZ2SNY,Marco,Pavia,,,Italy
 2222160,IW2FZR,Dario,Sondrio,,,Italy
 2222161,IK2QCA,Claudio,Milano,LOM,,Italy
-2222162,IU2EZB,Silvio,Arcore,,,Italy
+2222162,IU2EZB,Silvio,Arcore,LOM,,Italy
 2222163,IZ2WYA,Christian,Morbegno,LOM,,Italy
 2222164,IZ2UQK,Paolo,Milano,,,Italy
 2222165,IW2DCN,Paolo,Brescia,,,Italy
@@ -35818,7 +35824,7 @@
 2223135,IW3AMQ,Thomas,Bolzano - Bozen,Veneto Trentino-AA Friuli-VG,,Italy
 2223136,IN3DOV,Kurt,San Lorenzo di Sebato,,,Italy
 2223137,IZ3VCR,Andrea,Salizzole,Veneto Trentino-AA Friuli-VG,,Italy
-2223138,I3QFC,Ernesto,Villafranca - Verona,,,Italy
+2223138,I3QFC,Ernesto,Villafranca Di Verona,Veneto Trentino-AA Friuli-VG,,Italy
 2223139,IN3HBF,Oskar,Meran- Moos Passeier,,,Italy
 2223140,IZ3LBC,Gabriele,Verona,,,Italy
 2223141,IW3INL,Fabrizio,Rovigo,,,Italy
@@ -44748,7 +44754,7 @@
 2232166,IZ5TRT,Marco,Prato,TOS,,Italy
 2232167,IW2OGZ,Francesco,Liscate,LOM,,Italy
 2232168,IZ0EDD,Yuri,Rome,Lazio Umbria Sardinia,,Italy
-2232169,IZ1BII,Stefano,Magliolo Savona,Piedmont Liguria Aosta,,IT
+2232169,IZ1BII,Stefano,Magliolo Savona,Piedmont Liguria Aosta,,Italy
 2232170,IX1KUT,Marco,Aosta,Piedmont Liguria Aosta,,Italy
 2232171,IU0UYZ,Gianluca,Roma,Lazio Umbria Sardinia,,Italy
 2232172,IU2UWD,Nicola,Angera,LOM,,Italy
@@ -46122,8 +46128,10 @@
 2233552,IU0XNO,Marco,Roma,Lazio Umbria Sardinia,,Italy
 2233553,IU1TRT,Giuseppe,,Piedmont Liguria Aosta,,Italy
 2233554,IU2XUT,Fabio,,LOM,,Italy
-2233555,IZ8QTY,Ciro-Gerardo,,Molise Campania Calabria,,Italy
+2233555,IZ8QTY,Ciro-Gerardo,Avellino,Molise Campania Calabria,,Italy
 2233556,IU1GDJ,Elisabetta,Paruzzaro,Piedmont Liguria Aosta,,Italy
+2233557,IW9ALA,Pietro,Monreale,Sicily,,Italy
+2233558,IU5XFW,Giovanni,Arezzo,TOS,,Italy
 2242222,IT9JFW,Lorenzo,Palermo,Sicily,,Italy
 2260001,YO3DSG,Daniel,Bucharest,Bucuresti Ilfov,,Romania
 2260002,YO6YLJ,Nicoleta,Tirgu-Mures,Brasov Covasna Harghita Mures Sibiu,,Romania
@@ -46936,6 +46944,7 @@
 2260829,YO3ZPZ,Nichita,Bucharest,Bucuresti Ilfov,,Romania
 2260830,YO5ZDV,Daniel,Nasaud,Alba Bihor Bistrita-Nasaud Cluj Maramures Salaj Satu Mare,,Romania
 2260831,YO7DGA,Gabriel,Drobeta-Turnu Severin,Arges Dolj Gorj Mehedinti Olt Valcea,,Romania
+2260832,YO6GZY,Mihai,Brasov,Brasov Covasna Harghita Mures Sibiu,,Romania
 2261000,YO5MDA,Dumi,Satu Mare,Alba Bihor Bistrita-Nasaud Cluj Maramures Salaj Satu Mare,,Romania
 2261001,YO3GTS,Dan,Bucharest,,,Romania
 2261111,YO3IHG,Vlad,Bucharest,Bucuresti Ilfov,,Romania
@@ -48978,7 +48987,7 @@
 2286109,HB9JBZ,Daniel,Emmen,,,Switzerland
 2286110,HB9FXU,Thomas,Ennetmoos,Nidwalden,,Switzerland
 2286111,HB3YLZ,Fabbrom,Airolo,,,Switzerland
-2286112,HB9FIK,Davide,Arbedo,,,Switzerland
+2286112,HB9FIK,Davide,Balerna,Ticino,,Switzerland
 2286113,HB3YUD,Elio,Scareglia,,,Switzerland
 2286114,HB9GFP,Pino,Rivera,,,Switzerland
 2286115,HB9OAJ,Davide,Camignolo,,,Switzerland
@@ -50397,7 +50406,7 @@
 2303023,OK3RS,OK3RS,Usti na dLabem,,,Czech Republic
 2303024,OK1MPO,OK1MPO,Trebusin,,,Czech Republic
 2303025,OK1TZL,Martin,Nejdek,Karlovy Vary Region,,Czech Republic
-2303026,OK1XPA,Petr,Teplice,,,Czech Republic
+2303026,OK1XPA,Petr,Teplice,Usti nad Labem Region,,Czech Republic
 2303027,OK1XFM,Martin,Krasna Lipa,Usti nad Labem Region,,Czech Republic
 2303028,OK1TPC,Pepa,Jirkov,,,Czech Republic
 2303029,OK1VKQ,Vaclav,Karlovy Vary,,,Czech Republic
@@ -52342,6 +52351,8 @@
 2321352,OE6BBS,Herbert,,Steiermark,,Austria
 2321353,OE3MIX,Thomas,,Niederoesterreich,,Austria
 2321354,OE1TWM,Thomas,,Wien,,Austria
+2321355,OE1OCO,Can,Wien,Wien,,Austria
+2321356,OE1RHC,Reinhard,Wien,Wien,,Austria
 2322001,OE2AIP,Philipp,Slazburg,,,Austria
 2322002,OE2WAO,Michael,Obertrum Am See,Salzburg,,Austria
 2322003,OE2KLM,Herwig,Saalfelden,,,Austria
@@ -62484,7 +62495,7 @@
 2348929,M7EDA,Benjamin,Derby,,,United Kingdom
 2348930,M7DRR,Dave,Stockton on Tees,,,United Kingdom
 2348931,M7POG,James,Chesterfield,,,United Kingdom
-2348932,2E0NDD,Nick,Glossop,England,,United Kingdom
+2348932,M9NBD,Nick,Leeds,England,,United Kingdom
 2348933,G8MGQ,David,Bradford-on-Avon,,,United Kingdom
 2348934,G7JRM,Chris,Worthing,,,United Kingdom
 2348935,M7AYU,Paul,S. Shields,,,United Kingdom
@@ -62935,7 +62946,7 @@
 2349383,M7GLB,Gav,Sheffield,England,,United Kingdom
 2349384,G0FBY,Rod,Kenilworth,,,United Kingdom
 2349385,M7XUK,Andrew,Nottingham,,,United Kingdom
-2349386,M7AWX,M7AWX,Taunton,,,United Kingdom
+2349386,M7AWX,Kevin,Taunton,England,,United Kingdom
 2349387,M7PCX,Paul,Weston Super Mare,England,,United Kingdom
 2349388,2E0GIY,Teodor,Northampton,England,,United Kingdom
 2349389,2E0YLD,Lance,Chapel-En-Le-Frith,England,,United Kingdom
@@ -71934,7 +71945,7 @@
 2358482,M7XJC,James,Melksham,England,,United Kingdom
 2358483,M6EAO,James,Wrexham,Wales,,United Kingdom
 2358484,M9JUC,Yucheng,Winchester,England,,United Kingdom
-2358485,2E0LVO,Carl,Tyldesley Manchester,England,,United Kingdom
+2358485,M8LVO,Carl,Tyldesley Manchester,England,,United Kingdom
 2358486,M0JJK,James,Surrey,England,,United Kingdom
 2358487,2E0KXC,Ryan,Sutton Coldfield,England,,United Kingdom
 2358488,G7LPV,Gary,Derby,England,,United Kingdom
@@ -72415,7 +72426,7 @@
 2359003,M3AJG,James,Bolton,England,,United Kingdom
 2359004,M9VVE,Kenny,Doncaster,England,,United Kingdom
 2359005,MM0PRM,m0prm,Scotland,Scotland,,United Kingdom
-2359006,M8ERO,Adrian,Northampton,England,,United Kingdom
+2359006,M9OET,Adrian,Northampton,England,,United Kingdom
 2359007,M7WRI,Steve,Somerset,England,,United Kingdom
 2359008,M7HVL,Kenneth,Harrogate,England,,United Kingdom
 2359009,MM9RAB,Robert,Maybole South Ayrshire,Scotland,,United Kingdom
@@ -73221,6 +73232,13 @@
 2359817,M7RQW,Yigit,,England,,United Kingdom
 2359818,G7PUL,Richard,Doncaster,England,,United Kingdom
 2359819,M3CPN,Dan,Rotherham,,,United Kingdom
+2359820,MM0ABM,Alex,Kilbirnie,Scotland,,United Kingdom
+2359821,M8DGO,Dave,,,,United Kingdom
+2359822,G1MNP,Howard,,England,,United Kingdom
+2359823,M7KIC,Milosz,Slough,England,,United Kingdom
+2359824,M8LVO,Carl,Tyldesley Manchester,England,,United Kingdom
+2359825,M7RTN,Martin,Exeter,,,United Kingdom
+2359826,MW7VLB,Adam,Bridgend,Wales,,United Kingdom
 2360000,M0NOA,Anthony,Leeds,England,,United Kingdom
 2360001,M1HAC,Alex,Southampton,England,,United Kingdom
 2360002,M1HAC,Alex,Southampton,England,,United Kingdom
@@ -76178,6 +76196,7 @@
 2401153,SM7UGM,AriCristianKesti,Jonkoping,Jonkoping,,Sweden
 2401154,SH5TTY,Lars,Stallarholmen,Sodermanland,,Sweden
 2401155,SA0ASI,Anton,Sigtuna,Stockholm,,Sweden
+2401156,SM6ZCU,Stefan,Viskafors,Vastra Gotaland,,Sweden
 2401157,SH5HLT,Anders,Norrkoping,Ostergotland,,Sweden
 2401158,SA6DIN,David,lidkoping,Vastra Gotaland,,Sweden
 2401159,SM7YMD,Ulf,Arlov,Skane,,Sweden
@@ -79620,7 +79639,7 @@
 2441421,OH6HL,Henri,Orivesi,All Regions,,Finland
 2441422,OH1MLR,Seppo,Salo,,,Finland
 2441423,OH2CKO,Petri,Helsinki,,,Finland
-2441424,OH9CGC,Jari,Töysä,,,Finland
+2441424,OH9CGC,Jari,Seinajoki,,,Finland
 2441425,OH1YOU,Tatu,Pori,,,Finland
 2441426,OH6CAY,Marko,Jamsa,All Regions,,Finland
 2441427,OH1MYG,Matti,Pori Preiviiki,,,Finland
@@ -89662,7 +89681,7 @@
 2603459,SQ5MAR,Marcin,Warszawa,PLMZ,,Poland
 2603460,SP5SOP,Jaroslaw,Wolomin,PLMZ,,Poland
 2603461,SP9ZX,Tomasz,Czestochowa,śląskie,,Poland
-2603462,SQ2MMV,Maciej,Komorniki,PLPM,,Poland
+2603462,SQ2MMV,Maciej,Komorniki,małopolskie,,Poland
 2603463,SO8M,Mariusz,Rzeszow,PLPK,,Poland
 2603464,SP1OP,Oskar,Stargard,PLZP,,Poland
 2603465,SQ6NCZ,Krzysztof,Sobotka,dolnośląskie,,Poland
@@ -90912,6 +90931,8 @@
 2604735,SP6OCP,Pawel,Kowary,dolnośląskie,,Poland
 2604736,SP3PO,Lukas,,PLWP,,Poland
 2604737,SP3PO,Lukas,,PLWP,,Poland
+2604738,SQ3TP,Tomasz,Poznan,PLWP,,Poland
+2604739,SQ8MXP,Lukasz,Lublin,PLLU,,Poland
 2605000,SP5GG,Grzegorz,Kurpie,PLMZ,,Poland
 2605001,SP5GDM,Jan,Wierzbica,,,Poland
 2605002,SP5GDM,Jan,Wierzbica,,,Poland
@@ -93036,7 +93057,7 @@
 2620765,DG7BO,Werner,Verden,Niedersachsen Bremen,,Germany
 2620766,DG9LQ,Frank,Nottensdorf,,,Germany
 2620767,DL8CU,Helmut,Regen,,,Germany
-2620768,DG5CAK,Heinz,Pullach,,,Germany
+2620768,DG5CAK,Heinz,Pullach,Bayern,,Germany
 2620769,DL2SV,Niko,Neumarkt,,,Germany
 2620770,DG6NFU,Andreas,Nuernberg,,,Germany
 2620771,DC7DQ,Richard,Berlin,,,Germany
@@ -100544,7 +100565,7 @@
 2628521,DM5XX,Michael,Wendelstein,,,Germany
 2628522,DG1NJ,Joachim,Veitshoechheim,,,Germany
 2628523,DL1MOH,Olaf,Augsburg,,,Germany
-2628524,DG5CAK,Heinz,Pullach,,,Germany
+2628524,DG5CAK,Heinz,Pullach,Bayern,,Germany
 2628525,DL5NEY,Markus,Memmelsdorf,Bayern,,Germany
 2628526,DF1CE,Karl,Reichertsbeuern,,,Germany
 2628527,DF6RH,Hans,Parkstetten,,,Germany
@@ -109225,6 +109246,7 @@
 2637685,DG3BRB,Michael,Bad Freienwalde,Berlin Brandenburg,,Germany
 2637686,DM2TB,Til,Geesthacht,Hamburg Schleswig-Holstein,,Germany
 2637687,DO6MPK,Marcel,Maselheim,BW,,Germany
+2637688,DA2JM,Martin,Losheim,Rheinland-Pfalz Saarland,,Germany
 2637771,DC7SU,Henrik,Letschin-Sietzing,Berlin Brandenburg,,Germany
 2638001,DK1FM,FelixCM,Neubiberg,,,Germany
 2638002,DL0VHS,VHS,Schrobenhausen,,,Germany
@@ -111829,6 +111851,7 @@
 2680951,CT5GYL,David,Grijo,Regiao Norte,,Portugal
 2680952,CR7CLJ,Victor,Esteiro - Bunheiro,Regiao Centro,,Portugal
 2680953,CR8AEF,Rui,Ponta Delgada,Azores,,Portugal
+2680954,CR7CAI,Andreia,,Regiao de Lisboa,,Portugal
 2681001,CT2HMR,Manuel,Amarante,Regiao Norte,,Portugal
 2681002,CT1DQV,Eduardo,Chaves,Regiao Norte,,Portugal
 2681003,CT2GSW,Rui,Maia,Regiao Norte,,Portugal
@@ -112111,7 +112134,7 @@
 2682135,CT1HSO,Luis,Lamego,Regiao Centro,,Portugal
 2682136,CT1EIS,Vicente,Sao Joao DA PESQUEIRA,,,Portugal
 2682137,CT5GAD,Luis,Alfeizerao,Regiao Centro,,Portugal
-2682138,CS7ARA,Nuno,Fundao,Regiao Centro,,Portugal
+2682138,CS7ARA,Nuno,Fundao,Regiao Centro,,PT
 2682139,CT2GXE,Xavi,Mira,,,Portugal
 2682140,CT2IMP,Costa,Santa COMBA DAO,,,Portugal
 2682141,CT2IQJ,Rodrigo,Santa COMBA DAO,Regiao Centro,,Portugal
@@ -113649,8 +113672,8 @@
 2800104,5B4ASJ,Georgios,Limassol,All Regions,,Cyprus
 2800105,5B4ASN,Evgenios,Limassoll,All Regions,,Cyprus
 2800106,5B4ASQ,Demetris,Limassol,All Regions,,Cyprus
-2800107,5B4ASP,EVANGELOS,LIMASSOL,All Regions,,Cyprus
-2800108,5B4ASP,EVANGELOS,LIMASSOL,All Regions,,Cyprus
+2800107,5B4ASP,EVANGELOS,LIMASSOL,All Regions,,CY
+2800108,5B4ASP,EVANGELOS,LIMASSOL,All Regions,,CY
 2800109,5B8AM,Michail,Limassol,All Regions,,Cyprus
 2800110,5B8AY,George,Limassol,All Regions,,Cyprus
 2800111,5B4ATF,Simon,Paphos,All Regions,,Cyprus
@@ -113660,6 +113683,7 @@
 2800115,5B4ZB,Vassilis,Nicosia,,,Cyprus
 2800116,5B4ATU,Antreas,Nicosia,,,Cyprus
 2800117,5B4ATY,Mark,Larnaca,All Regions,,Cyprus
+2800118,5B4ASR,Alexander,Limassol,,,Cyprus
 2820001,4L2M,Mamuka,Tbilisi,,,Georgia
 2820002,4L7KA,4L7KA,Telavi,,,Georgia
 2820003,4L4GB,Givi,Telavi,,,Georgia
@@ -121231,7 +121255,7 @@
 2866789,TB6ELV,Elvan,cankırı,Central Anatolia Region,,Turkiye
 2866790,TB7HYD,Halit,Kayseri,Central Anatolia Region,,Turkiye
 2866791,TB1HCO,Cüneyt,Istanbul,Marmara Region,,Turkiye
-2866792,TA1SCX,Seckin,Sariyer Istanbul,Marmara Region,,Turkiye
+2866792,TA1SCX,Seckin,Istanbul,Marmara Region,,Turkiye
 2866793,TA5TCH,Hakan,Konya,Central Anatolia Region,,Turkiye
 2866794,TB8DKA,Oguzhan,Mersin,Mediterranean Region,,Turkiye
 2866795,TB3DRR,Mustafa,İzmir,Aegean Region,,Turkiye
@@ -123535,6 +123559,9 @@
 2869117,TA4MEM,Mehmet,,,,Turkiye
 2869118,TA4SLV,Suleyman,,Southeastern Anatolia Region,,Turkiye
 2869119,TB5HDT,Huseyin,Nevsehir,Central Anatolia Region,,Turkiye
+2869120,TA8HPO,Hamza,Gaziantep,Southeastern Anatolia Region,,Turkiye
+2869121,TA2VCX,Cagla,,Marmara Region,,Turkiye
+2869122,TA4HJ,Ozgur,Aydin,Aegean Region,,Turkiye
 2880001,OY8W,Steffen,Kollafjordur,All Regions,,Faroe Islands
 2880002,OY1DZ,Oy1dz,Hoyvik,,,Faroe Islands
 2880003,OY5X,Oy5x,Hoyvik,,,Faroe Islands
@@ -127607,7 +127634,7 @@
 3023470,VE3JJQ,James,,ON,,Canada
 3023471,VE3SV,Greg,Midland,ON,,Canada
 3023473,VE3KEM,Cm,Norfolk,ON,,Canada
-3023474,VE3ZBT,Greg,Erin,ON,,Canada
+3023474,VE3ZBT,Greg,Erin,ON,,CA
 3023475,VA3POQ,Victor,Toronto,ON,,Canada
 3023477,VE3RPN,Scott,Oshawa,ON,,Canada
 3023478,VE3RTT,Tulino,mississauga,ON,,Canada
@@ -131464,6 +131491,9 @@
 3027730,VE2APJ,Jean-Denis,Salaberry-De-Valleyfield,QC,,Canada
 3027731,VE3BVK,Charles,St Thomas,ON,,Canada
 3027732,VE1WPS,William,W. Pennant,NS,,Canada
+3027733,VE2RIH,Richard,Bois-Des-Filion,QC,,Canada
+3027734,VE9HK,Henri,,NB,,Canada
+3027735,VA7WXM,Marcus,Chilliwack,BC,,Canada
 3028002,VE3YUL,John,Ottawa,YT,,Canada
 3028005,VE3GCT,Gary,N. York,YT,,Canada
 3028006,VE3YCX,Sean,Anonymous,ON,,Canada
@@ -141381,7 +141411,7 @@
 3110284,W5NNI,Majors,Farmersville,TX,,United States
 3110285,KE8USN,Thomas,Cresaptown,MD,,United States
 3110286,KC8URM,Robert,Columbus,OH,,United States
-3110287,WB4EHG,Richard,Davie,FL,,United States
+3110287,WB4EHG,Richard,Davie,FL,,US
 3110288,KE0OAL,Patrick,Des Moines,IA,,United States
 3110289,WA7TUG,Gary,Lake Stevens,WA,,United States
 3110290,KR4CWX,Vane,Holly Springs,NC,,United States
@@ -141684,6 +141714,7 @@
 3110604,KG7NCW,Michelle,Mesa,AZ,,United States
 3110605,W0PP,Jerry,Springfield,MO,,United States
 3110606,W7MEH,Jake,Worcester,MA,,United States
+3110607,KI7GES,Robert,New Braunfels,TX,,United States
 3110608,K7OFV,Fabian,San Antonio,TX,,United States
 3110609,KE5HMV,Michael,Greenville,TX,,United States
 3110610,K2QA,John,Mount Laurel,NJ,,United States
@@ -145193,7 +145224,7 @@
 3114225,WS7EMA,Shane,N. Las Vegas,NV,,United States
 3114226,KK7SLP,Aaron,Spanaway,WA,,United States
 3114227,KD8WVX,Andrew,Athens,OH,,United States
-3114228,W0QH,Emmett,Lake Saint Louis,MO,,United States
+3114228,W0QH,Emmett,Lake Saint Louis,MO,,US
 3114229,KC3FJZ,John,Richland,PA,,United States
 3114230,KD7RMT,Phillip,Mesa,AZ,,United States
 3114231,KD7RMU,Gloria,Phoenix,AZ,,United States
@@ -149999,7 +150030,7 @@
 3119220,WA0UAY,Rick,Osage,IA,,United States
 3119221,K0DMX,Tom,Johnson,IA,,United States
 3119222,KF5ZZJ,Rodney,Lubbock,TX,,United States
-3119223,KE0LFX,Jeremy,Cedar Rapids,IA,,United States
+3119223,KE0LFX,Jeremy,Cedar Rapids,IA,,US
 3119224,N0RXB,Wendell,Dike,IA,,United States
 3119225,WY0E,Randy,Otho,IA,,United States
 3119226,WD0AXI,James,Gilmore City,IA,,United States
@@ -150314,7 +150345,7 @@
 3119547,KE0GOW,Troy,Indianola,IA,,United States
 3119548,N0IBS,Jeff,Vinton,IA,,United States
 3119549,N0LMS,Randal,Clive,IA,,United States
-3119550,KE0LFX,Jeremy,Cedar Rapids,IA,,United States
+3119550,KE0LFX,Jeremy,Cedar Rapids,IA,,US
 3119551,N0PYG,Charles,Davenport,IA,,United States
 3119552,N0FAM,Michael,Indianola,IA,,United States
 3119553,KC0DXD,Leon,Sioux City,IA,,United States
@@ -152682,11 +152713,11 @@
 3121999,WF6Y,Kurt,Lebanon,OH,,United States
 3122000,N1JIW,Joseph,Holliston,MA,,United States
 3122001,KD5SSQ,Anthony,Covington,LA,,United States
-3122002,W5ELM,Earl,Oberlin,LA,,United States
+3122002,W5ELM,Earl,Oberlin,LA,,US
 3122003,W5JAB,Jean,Lafayette,LA,,United States
 3122004,KD5TGY,Laurent,Youngsville,LA,,United States
 3122005,AC5A,Lonnie,Sam Rayburn,TX,,United States
-3122006,W5ELM,Earl,Oberlin,LA,,United States
+3122006,W5ELM,Earl,Oberlin,LA,,US
 3122007,K5OZ,David,Slidell,LA,,United States
 3122008,N5LCP,Laurent,Youngsville,LA,,United States
 3122009,KG5DDW,Lambert,Kentwood,LA,,United States
@@ -153505,7 +153536,7 @@
 3122850,KF6POE,Christian,Cleveland,OH,,United States
 3122851,WA5AIR,Charles,Montgomery,TX,,United States
 3122852,KE4WYS,Paul,Atlanta,GA,,United States
-3122853,N4ERT,Jerry,Jackson,TN,,United States
+3122853,N4ERT,Jerry,Jackson,TN,,US
 3122854,KC1JZG,Christopher,Peabody,MA,,United States
 3122855,W6MGM,Marco,Reseda,CA,,United States
 3122856,KC1IAS,Cassandra,Templeton,MA,,United States
@@ -153537,7 +153568,7 @@
 3122883,K2KJS,Kevin,Ramsey,NJ,,United States
 3122884,W4MDV,Michael,Enterprise,AL,,United States
 3122885,KE8AXQ,Eddy,Ypsilanti,MI,,US
-3122886,N4ERT,Jerry,Jackson,TN,,United States
+3122886,N4ERT,Jerry,Jackson,TN,,US
 3122887,W6MGM,Marco,Reseda,CA,,United States
 3122888,KC0YT,Charlotte,Kansas City,MO,,United States
 3122889,KB6BF,Neil,Pismo Beach,CA,,United States
@@ -157427,6 +157458,7 @@
 3126898,KD8LLX,Janice,W. Bloomfield,MI,,United States
 3126899,W8FU,Sean,Warren,MI,,United States
 3126900,K8CRJ,Chris,Rochester Hills,MI,,United States
+3126901,KE8EVN,Richard,Madison Heights,MI,,United States
 3126902,KD8HCY,Francis,Lawton,MI,,United States
 3126903,W8MWC,Matthew,Rochester Hills,MI,,United States
 3126904,K8RQX,Bruce,Milford,MI,,United States
@@ -158018,7 +158050,7 @@
 3127521,KE0NSC,Corey,Blaine,MN,,United States
 3127522,K4CDW,Charles,Burnsville,MN,,United States
 3127523,AG7XO,Shawn,Spirit Lake,ID,,United States
-3127525,KE0LRR,Tyler,Center Hill,AR,,United States
+3127525,KE0LRR,Tyler,Center Hill,AR,,US
 3127526,KC0VCU,Jay,Robbinsdale,MN,,United States
 3127527,WC0AAA,Bloomington,Bloomington,MN,,United States
 3127528,N0RUG,Peter,Golden Valley,MN,,United States
@@ -177451,7 +177483,7 @@
 3147640,KF4KKC,Robin,Oak Ridge,TN,,United States
 3147641,KU4DZU,David,Bristol,TN,,United States
 3147642,KI4LAX,Kevin,Harrison,TN,,United States
-3147643,KM4ZIZ,Jackie,Sevierville,TN,,United States
+3147643,KM4ZIZ,Jackie,Sevierville,TN,,US
 3147644,KM6ZJE,Michael,Culver City,CA,,United States
 3147645,WR4MS,William,Knoxville,TN,,United States
 3147646,KJ4SHW,James,Knoxville,TN,,United States
@@ -179366,7 +179398,7 @@
 3149634,KI1R,Clarence,York,SC,,United States
 3149635,N9MII,Sam,Tacoma,WA,,United States
 3149636,KM4AEC,Steven,Chunchula,AL,,United States
-3149637,W2REC,Robert,Linden,NJ,,United States
+3149637,W2REC,Robert,Linden,NJ,,US
 3149638,KD9NRG,Adam,Port Washington,WI,,United States
 3149639,K6JCI,John,Monterey,CA,,United States
 3149640,N8MI,Ryan,Sebring,FL,,United States
@@ -180777,7 +180809,7 @@
 3151098,KD4VZN,Jeffrey,Fairfax,VA,,United States
 3151100,N4VKF,Kenneth,Spotsylvania,VA,,United States
 3151101,KJ4VJK,Jim,Bracey,VA,,United States
-3151102,N9MDH,John,Manassas,WI,,United States
+3151102,N9MDH,John,Kronenwetter,WI,,United States
 3151103,N4AIX,Melville,Richmond,VA,,United States
 3151104,KF4UCI,Elmer,Charlottesville,VA,,United States
 3151105,KI4BWJ,Bradley,Colonial Heights,VA,,United States
@@ -181157,7 +181189,7 @@
 3151497,N3ZE,Robert,Riner,VA,,United States
 3151498,KB4AUL,Frank,Christiansburg,VA,,United States
 3151499,W4PAJ,Brian,Eggleston,VA,,United States
-3151500,KM4ZJH,Jacob,Midlothian,VA,,United States
+3151500,KM4ZJH,Jacob,Midlothian,VA,,US
 3151501,KK4JNN,Duane,Richmond,VA,,United States
 3151502,KI4EKI,Richard,Amissville,VA,,United States
 3151503,KG4USK,Luther,Chester,VA,,United States
@@ -186243,7 +186275,7 @@
 3156723,KD0AMA,Laverne,Kiowa,CO,,United States
 3156724,WA2RT,Robert,Lambertville,NJ,,United States
 3156725,K6ZZD,David,Lodi,CA,,United States
-3156726,KG5QNJ,William,Amarillo,TX,,United States
+3156726,KG5QNJ,William,Amarillo,TX,,US
 3156727,KN4PGR,Jordan,Dublin,GA,,United States
 3156728,K2UZ,Michael,Moab,UT,,United States
 3156729,K7DC,Robert,Sahuarita,AZ,,United States
@@ -186429,7 +186461,7 @@
 3156913,W8BEI,Michael,Milford,OH,,United States
 3156914,KW4EO,Carl,Hendersonville,NC,,United States
 3156915,W5TEY,Thomas,Choctaw,OK,,United States
-3156916,KD2MIP,Dennis,Chester,NY,,United States
+3156916,KD2MIP,Dennis,Chester,NY,,US
 3156917,KD2RWJ,Craig,Rye,NY,,United States
 3156918,NN6MT,Miranda,Huntington Beach,CA,,United States
 3156919,KJ6HOS,Lester,Julian,CA,,United States
@@ -188714,7 +188746,7 @@
 3159252,AB4GW,Gerard,Cape Coral,FL,,United States
 3159253,KM4YPP,William,Jackson,TN,,US
 3159254,KE0NJE,Michael,Shorewood,MN,,United States
-3159255,KD9OHS,Michael,Lockport,IL,,United States
+3159255,KD9OHS,Michael,Plainfield,IL,,United States
 3159256,W8CDF,Chris,Greenville,OH,,United States
 3159257,KD2KGJ,Michael,Auburn,NY,,United States
 3159258,KE7FQJ,Mary,Camano Island,WA,,United States
@@ -189190,6 +189222,7 @@
 3159735,KJ7GBV,Erik,Casper,Wyoming,,United States
 3159736,KD0TMB,Jeffrey,Evergreen,CO,,United States
 3159737,KD4NEW,James,Bristol,TN,,United States
+3159738,WA3SWJ,Bruce,Brewster,MA,,United States
 3159739,KD4NEW,James,Bristol,TN,,United States
 3159740,KK5ZD,Keith,Pine Bluff,AR,,United States
 3159741,W2DAJ,Douglas,Orchard Park,NY,,United States
@@ -196325,7 +196358,7 @@
 3167018,K4EDD,Eddie,Maryville,TN,,United States
 3167019,KI5JKP,Richard,ROUND Rock,TX,,United States
 3167020,W7ECG,Whatcom,Ferndale,WA,,United States
-3167021,N5CG,Cen,Little Rock,AR,,United States
+3167021,N5CG,Cen,Little Rock,AR,,US
 3167022,WB7ML,Richard,Roberts,ID,,United States
 3167023,W3QZM,Richard,Hunker,PA,,United States
 3167024,N5WYO,Andrew,San Antonio,TX,,United States
@@ -204469,7 +204502,7 @@
 3175283,KJ6LKC,Brian,Clovis,CA,,United States
 3175284,KD0UPA,Ham,Minneapolis,MN,,United States
 3175285,KO4KIS,Sukapha,Vienna,VA,,United States
-3175286,KN6LAW,Timothy,Seaside,CA,,United States
+3175286,KN6LAW,Timothy,Seaside,TX,,United States
 3175287,KD2VJA,Chad,Baldwinsville,NY,,United States
 3175288,KO4FYT,Scott,Abingdon,VA,,United States
 3175289,KC3MIS,Brian,Monroeville,PA,,United States
@@ -208187,7 +208220,7 @@
 3179044,KC1OUR,Dennis,Hollis,NH,,United States
 3179045,KO4NHF,Steven,Bartlett,TN,,United States
 3179046,WA6AIL,Larry,San Diego,CA,,United States
-3179047,KC0BXK,William,Miami,FL,,United States
+3179047,K4BIL,William,Miami,FL,,United States
 3179048,KO4NOU,Carter,Leland,NC,,United States
 3179049,WA7NBS,Paul,Eugene,OR,,United States
 3179050,KO4ODK,Marvin,Venice,FL,,United States
@@ -222903,7 +222936,7 @@
 3193997,KO4ASG,Thomas,Mayfield,KY,,United States
 3193998,N8EMA,Jeff,Beverly Hills,FL,,United States
 3193999,KQ4CYP,Christian,Huntsville,AL,,United States
-3194000,KG5QNO,Charles,Houston,TX,,United States
+3194000,KG5QNO,Charles,Houston,TX,,US
 3194001,KF6PKA,John,San Francisco,CA,,United States
 3194002,KJ4MTU,James,Oak Ridge,TN,,United States
 3194003,KE4SHE,Bobby,Albany,GA,,United States
@@ -223413,7 +223446,7 @@
 3194511,WX4WRN,William,Daphne,AL,,United States
 3194512,KG0CNC,Brad,Ashland,MO,,United States
 3194513,KE8QZY,Tom,Traverse city,MI,,United States
-3194514,N0BKJ,Bonnie,Owatonna,MN,,US
+3194514,N0BKJ,Bonnie,Owatonna,MN,,United States
 3194515,KK7HVU,Will,Portland,OR,,United States
 3194516,KE8RTT,Richard,Cincinnati,OH,,United States
 3194517,N2JRE,Jeffrey,St Cloud,FL,,United States
@@ -236921,7 +236954,7 @@
 3208187,KI4DPR,Alvin,Waynesboro,GA,,United States
 3208188,KE2DDY,Sean,Washington,NJ,,United States
 3208189,KB5PAD,Peter,Houston,TX,,United States
-3208190,KC9KLX,Geoffrey,St Louis,MO,,United States
+3208190,KC9KLX,Geoffrey,St Louis,MO,,US
 3208191,N7MHC,Marc,Chandler,AZ,,United States
 3208192,WA2EBP,David,Frederick,MD,,United States
 3208193,KO6CIR,Brandon,Morada,CA,,United States
@@ -239259,7 +239292,7 @@
 3210546,KC7LVF,Leroy,Pahrump,NV,,United States
 3210547,KF0RTM,Corey,Kearney,NE,,United States
 3210548,AD8ML,Kurt,Cincinnati,OH,,United States
-3210549,KM4ZJD,Luiz,New Smyrna Beach,FL,,United States
+3210549,KM4ZJD,Luiz,New Smyrna Beach,FL,,US
 3210550,KJ5HUG,Frank,Metairie,LA,,United States
 3210551,KI5OJI,Thomas,Frisco,TX,,United States
 3210552,KI7RAV,Gary,Enumclaw,WA,,United States
@@ -245616,7 +245649,7 @@
 3216961,KI4EKR,Kevin,Tallahassee,FL,,United States
 3216962,KI4EKR,Kevin,Tallahassee,FL,,United States
 3216963,N8YQD,John,Grand Haven,MI,,United States
-3216964,W4YSP,Gene,Richmond,VA,,United States
+3216964,W4YSP,Gene,Richmond,VA,,US
 3216965,KI6AWR,David,Gig Harbor,WA,,United States
 3216966,KI7AAY,Samuel,Copalis Beach,WA,,United States
 3216967,N3OQM,James,None,PA,,United States
@@ -250760,7 +250793,7 @@
 3222162,KC3UVV,Harry,Camden Wyoming,DE,,United States
 3222164,KF0WHY,Keith,Saint Louis,MO,,United States
 3222165,KA8WWK,Paul,Akron,OH,,United States
-3222166,KM6HUT,Mark,Carmichael,CA,,United States
+3222166,KM6HUT,Mark,Placerville,CA,,United States
 3222167,W4TZY,Joel,Cape Canaveral,FL,,United States
 3222168,KF0VQF,Peter,University City,MO,,United States
 3222169,KJ5ODE,Virginia,Walker,LA,,United States
@@ -251737,7 +251770,7 @@
 3223153,K0BMM,Brent,Arlington,VA,,United States
 3223154,KJ5OQR,Waylan,Spring Branch,TX,,United States
 3223155,KC1ZCP,Nathan,Saint Johnsbury,VT,,United States
-3223156,KJ5OTN,Dominik,Aztec,NM,,United States
+3223156,N5MDL,Dominik,Aztec,NM,,United States
 3223157,KF0MYU,Daniel,Sebeka,MN,,United States
 3223158,KE9FCQ,Princeton,Saint Charles,IL,,United States
 3223159,W4JMN,Philip,Lilburn,GA,,United States
@@ -255500,7 +255533,7 @@
 3226989,KO6NVD,David,Turlock,CA,,United States
 3226990,KE2IZY,Jeff,N. Caldwell,NJ,,United States
 3226991,KB3LGS,Justin,Portage,PA,,United States
-3226992,KC3ZXR,Julius,Altoona,PA,,United States
+3226992,NV3Q,Julius,Altoona,PA,,United States
 3226993,KD2OR,David,Woodside,NY,,United States
 3226994,KD5LIK,Chris,Chattanooga,TN,,United States
 3226995,AD2MX,Ronald,Locust Grove,GA,,United States
@@ -258459,7 +258492,7 @@
 3229958,N0MBB,Matthew,Saint Louis,MO,,United States
 3229959,WD9RRO,Ricardo,Trimble,TN,,United States
 3229960,KE9EPN,Jeff,Pingree Grove,IL,,United States
-3229961,KR4QVK,David,Lexington,KY,,United States
+3229961,W7KYK,David,Lexington,KY,,United States
 3229962,KR4QWD,Bruce,Atlantic Beach,NC,,United States
 3229963,KF8HTI,Thomas,Olivet,MI,,United States
 3229964,KR4QXP,Juan,Saint Cloud,FL,,United States
@@ -259397,7 +259430,7 @@
 3230898,N1HPM,John,Clearwater,FL,,United States
 3230899,KJ5TAJ,Ryan,Bossier City,LA,,United States
 3230900,KE9GVR,Hilton,Indianapolis,IN,,United States
-3230901,KF8HYA,Fred,Yellow Springs,OH,,United States
+3230901,KF8HYA,Skip,Yellow Springs,OH,,United States
 3230902,KJ5TBD,Brad,,TX,,United States
 3230903,KF8IBC,Aaron,Oberlin,OH,,United States
 3230904,KJ5SYF,Peter,China Spring,TX,,United States
@@ -259752,7 +259785,7 @@
 3231256,KM7JGC,Christopher,Spokane,WA,,United States
 3231257,KM7JEH,Josh,,,,United States
 3231258,KC4YVV,David,Dalton,GA,,United States
-3231259,KD4RRL,James,Glade Hill,VA,,United States
+3231259,KD4RRL,Tillman,Glade Hill,VA,,United States
 3231260,KE9GXP,Eduardo,,,,United States
 3231261,KD1ALZ,Daniel,Groton,CT,,United States
 3231262,KN4CWL,Ryan,Williamsport,TN,,United States
@@ -259973,7 +260006,7 @@
 3231477,KF0WNW,Christopher,Saint Paul,MN,,United States
 3231478,KR4QVV,Jonah,Northport,AL,,United States
 3231479,KF0PVW,Nathanael,De Soto,MO,,United States
-3231480,KG0AOZ,Jayden,Severance,,,United States
+3231480,KG0AOZ,Jayden,Severance,CO,,United States
 3231481,KC8PVZ,Richard,Jackson,MI,,United States
 3231482,KM7JHA,Jason,,,,United States
 3231483,KI4URR,David,W. Blocton,AL,,United States
@@ -260157,6 +260190,49 @@
 3231661,W9JUN,Donald,Madison,IN,,United States
 3231662,W7RYU,Tyler,Vancouver,WA,,United States
 3231663,KC9LZW,Sandra,Bloomer,WI,,United States
+3231664,KR4RWB,Stephen,Mebane,NC,,United States
+3231665,KD3BAR,Jacob,Johnstown,PA,,United States
+3231666,W2REC,Robert,Brick,NJ,,United States
+3231667,KF8ICL,Siddhesh,Delaware,OH,,United States
+3231668,W0TFS,Thomas,Grand Meadow,MN,,United States
+3231669,KF8EOL,Lisa,,OH,,United States
+3231670,KD9BUY,Carolyn,Alto Pass,IL,,United States
+3231671,KR4RZU,Adam,Waynesboro,TN,,United States
+3231672,KJ5TGW,Forrest,Round Rock,TX,,United States
+3231673,KD8ZT,Larry,Horton,MI,,United States
+3231674,W9TLP,Timothy,College Station,TX,,United States
+3231675,KD3BTH,Jacob,,PA,,United States
+3231676,KA1BWV,Rodney,Morgantown,WV,,United States
+3231677,AA3JH,Joseph,Huntingdon Valley,PA,,United States
+3231678,KJ5TGT,Arturo,,TX,,United States
+3231679,KD1AOK,Garrett,Avon,CT,,United States
+3231680,KJ5TGY,Charles,Farmersville,TX,,United States
+3231681,KE9CAX,Michael,University Park,IL,,United States
+3231682,K5ALL,Luke,Lockport,LA,,United States
+3231683,AI5YC,Stefan,Houston,TX,,United States
+3231684,KC1HHK,Paul,Quincy,MA,,United States
+3231685,KF8IDG,Leonard,Fairmont,WV,,United States
+3231686,WA9ZPL,Stuart,Long Grove,IL,,United States
+3231687,KR4JLR,Jeremy,Memphis,TN,,United States
+3231688,AK1U,Charlghen,,CA,,United States
+3231689,K2DLB,Daniel,Deptford,NJ,,United States
+3231690,KJ5RVJ,Prentiss,Booneville,MS,,United States
+3231691,K5ALX,Alex,Georgetown,TX,,United States
+3231692,WP4TWH,Juan,Coamo,,,United States
+3231693,KR4RUT,Bruce,Rock Hill,SC,,United States
+3231694,W4VPM,Thomas,Jacksonville,FL,,United States
+3231695,KC6TIV,Cary,Rancho Cucamonga,CA,,United States
+3231696,K7MDX,Nathan,Kenmore,WA,,United States
+3231697,KJ7IIR,Draven,Douglas,AZ,,United States
+3231698,KE8YQQ,John,Charleston,WV,,United States
+3231699,N9SKG,Eugene,Tilton,IL,,United States
+3231700,KD3CFC,William,Stockton,MD,,United States
+3231701,KM4GHM,Wilson,Lebanon,TN,,United States
+3231702,KC1ZXY,Radio,Augusta,ME,,United States
+3231703,K1AKP,Kartik,Methuen,MA,,United States
+3231704,KK7OBL,Andrew,Las Vegas,NV,,United States
+3231705,KJ5EVR,Justin,Spicewood,TX,,United States
+3231706,KE8OMX,Craig,Gowen,MI,,United States
 3232323,W0KOS,Kostiantyn,Castle Rock,CO,,United States
 3232719,K2MXA,Matt,Palo Alto,CA,,United States
 3233323,KR4PCR,Michael,Selma,NC,,United States
@@ -264922,6 +264998,7 @@
 4220043,A41JT,Abdi,,,,Oman
 4220044,A41SS,Talal,Muscat,All Regions,,Oman
 4220045,A41RE,Khalifa,Muscat,,,Oman
+4220046,A41LU,Khalfan,Sohar,All Regions,,Oman
 4220047,A41OI,Adnan,Muscat,,,Oman
 4220048,A41JZ,Mohibulla,,,,Oman
 4220049,A41PG,Ameen,,,,Oman
@@ -267818,7 +267895,7 @@
 4402091,JA5CUU,Kazuyuki,Owariasahi Aichi,Tokai,,Japan
 4402092,JA5CUU,Kazuyuki,Owariasahi Aichi,Tokai,,Japan
 4402093,JF2LHC,Toshimoto,Anpachi-Gun,Tokai,,Japan
-4402094,JP2RXU,Junji,Numazu,Tokai,,Japan
+4402094,JP2RXU,Junji,Numazu,Tokai,,JP
 4402095,JG2UKF,Nagai,Nagoya,Tokai,,Japan
 4402096,JR2YTU,Owariasahi,Owariasahi,Tokai,,Japan
 4402097,JA2RZF,Hiro,Hamamatsu,Tokai,,Japan
@@ -268614,6 +268691,8 @@
 4402898,JG3GGU,Takashi,Kobe,Kinki,,Japan
 4402899,JJ2ZAS,seki,Seki City,Tokai,,Japan
 4402900,JL1BDL,Kunio,Funabashi,Kanto,,Japan
+4402901,JE0SWO,Masao,,,,Japan
+4402902,JQ3LPJ,Hideto,,,,Japan
 4403001,JP3KAF,Ryusho,Nishinomiya,Kinki,,Japan
 4403002,JO3XPH,Pascal,Kyoto,Kinki,,Japan
 4403003,JA3GQJ,Shuji,Takatuki Osaka,,,Japan
@@ -279741,7 +279820,7 @@
 4607906,BH1TCK,Cheng,Yanqing District Beijing City,Beijing,,China
 4607907,BG2LTP,Gao,Jilin,Beijing,,China
 4607908,BH6BCD,Gaoyi,WuHu,Henan Hubei Anhui,,China
-4607909,BH3NJP,Hailong,Xingtai,Shanxi Hebei Tianjin,,CN
+4607909,BH3NJP,Hailong,Xingtai,Shanxi Hebei Tianjin,,China
 4607910,BI6OWT,Yanwei,Xinxiang,Henan Hubei Anhui,,China
 4607911,BH8WYQ,Bin,Kunming,,,China
 4607912,BI4PQG,Li,Rose Town Pingyin County Jinan City Shandong Province,Shanghai Shandong Jiangsu,,China
@@ -284041,7 +284120,7 @@
 4612246,BI8SFK,Dao,Chengdu,,,China
 4612247,BI4KRS,Dawen,Linyishi,Shanghai Shandong Jiangsu,,China
 4612248,BI9BXJ,Wu-Yangyang,YULIN,Shaanxi Ningxia Gansu Qinghai,,China
-4612249,BI4MXD,Lei,Laizhou,Shanghai Shandong Jiangsu,,China
+4612249,BI4MXD,Lei,Laizhou,Shanghai Shandong Jiangsu,,CN
 4612250,BI1USO,Tony,Beijing,Beijing,,China
 4612251,BG9EUL,Baogang,Baoji,Shaanxi Ningxia Gansu Qinghai,,China
 4612252,BH2XKD,Xu,Tieling,Heilongjiang Jilin Liaoning,,China
@@ -284134,7 +284213,7 @@
 4612340,BI7NTN,Yuliang,Nanshan Commercial Cultural Center Area Shenzhen,Hunan Guangdong Guangxi Hainan,,China
 4612341,BI1WKW,Ming,Beijing,Beijing,,China
 4612342,BD3PZL,zhongli,shijiazhuang,Shanxi Hebei Tianjin,,China
-4612343,BI6NCQ,Yanbin,luoyang,Henan Hubei Anhui,,China
+4612343,BI6NCQ,Yanbin,Luoyang,Henan Hubei Anhui,,China
 4612344,BI4SVD,Zaidong,yangzhou,Shanghai Shandong Jiangsu,,China
 4612345,BD8ACG,Panyanghang,Chengdu,,,China
 4612346,BA7IEI,Wang,Shenzhen,Hunan Guangdong Guangxi Hainan,,China
@@ -288252,7 +288331,7 @@
 4616565,BG6WUR,Ouyangjun,Tianmenh,Henan Hubei Anhui,,China
 4616566,BI1PEB,Zhaonan,Beijing,Beijing,,China
 4616567,BG2FZW,Fanzhaohui,Zhaodong,Heilongjiang Jilin Liaoning,,China
-4616568,BG0BCE,Yenan,Urumqi,Xinjiang,,China
+4616568,BG0BCE,Yenan,Urumqi,Xinjiang,,CN
 4616569,BH6CAZ,Wushengrui,Hefei,Henan Hubei Anhui,,China
 4616570,BG8GGG,Ouqi,Chong Qing,Sichuan Guizhou Chongqing Yunnan,,China
 4616571,BD4WPG,Zhoufeng,Nantong,Shanghai Shandong Jiangsu,,China
@@ -288626,7 +288705,7 @@
 4616941,BA4VZV,Shane,Nanjing,Shanghai Shandong Jiangsu,,China
 4616942,BA6QBI,Hongliang,Xianning,Henan Hubei Anhui,,China
 4616943,BA4WRQ,Chenlin,Nanjing,Shanghai Shandong Jiangsu,,China
-4616944,BH2WNJ,Zhaoshun,Liao Ning,Heilongjiang Jilin Liaoning,,China
+4616944,BH2WNJ,Zhao,Liao Ning,Heilongjiang Jilin Liaoning,,China
 4616945,BE3SAE,Jun,Taiyuan,Shanxi Hebei Tianjin,,China
 4616946,BD6KJX,Weichao,Anyang,Henan Hubei Anhui,,China
 4616947,BA4WPZ,Junhao,Nanjing,Shanghai Shandong Jiangsu,,China
@@ -288937,6 +289016,12 @@
 4617254,BG2NLO,Lirui,,Heilongjiang Jilin Liaoning,,China
 4617255,BA4LTF,Feng,Lin Yi,Shanghai Shandong Jiangsu,,China
 4617257,BI4MZY,Lianchong,Zb,Shanghai Shandong Jiangsu,,China
+4617258,BI4CBY,Jack,Shanghai,Shanghai Shandong Jiangsu,,China
+4617259,BH1IRF,Liqing,,Beijing,,China
+4617260,BG5VGM,Chenrentao,,Zhejiang Fujian Jiangxi,,China
+4617261,BI1XFI,Whenbo,Beijing,,,China
+4617262,BI3MLK,Yang,,Shanxi Hebei Tianjin,,China
+4617263,BG7POL,Bohong,,Hunan Guangdong Guangxi Hainan,,China
 4617333,BA4KUH,Shitao,Qingdao,Shanghai Shandong Jiangsu,,China
 4617373,BA4KAD,Liudachuan,Binzhou,Shanghai Shandong Jiangsu,,China
 4617666,BI3TDU,Guangwei,Taiyuan,Shanxi Hebei Tianjin,,China
@@ -289333,7 +289418,7 @@
 4660360,BM4AJY,Teddy,Taipei,Northern Taiwan,,Taiwan
 4660361,BV2ML,Dio,Zhonghe Dist New Taipei City,Taipei,,Taiwan
 4660362,BM2OKP,Sung,Taoyuan,Northern Taiwan,,Taiwan
-4660363,BX4AFI,Tzu,Taoyuan City,Northern Taiwan,,Taiwan
+4660363,BU4BD,Tzu,Taoyuan City,Northern Taiwan,,Taiwan
 4660364,BM7ILM,Hsu,Kaohsiung,Southern Taiwan,,Taiwan
 4660365,BM4LUR,Bo,Taichung,Central Taiwan,,Taiwan
 4660366,BX4AFL,Chang,None,Central Taiwan,,Taiwan
@@ -289870,7 +289955,7 @@
 4700175,S21SMP,Shamial,Dhaka,All Regions,,Bangladesh
 4700176,S21AFC,radio,Khulna,All Regions,,Bangladesh
 4700177,S21MIB,Md,Dhaka,All Regions,,Bangladesh
-4700178,S21GKS,Sumon,Narayanganj City Corporation,All Regions,,Bangladesh
+4700178,S21GKS,Sumon,Dhaka,All Regions,,Bangladesh
 4700179,S21ET,Shakib,Dhaka District,,,Bangladesh
 4720001,8Q7HI,Sascha,S. Ari Atoll - Holiday Island,,,Maldives
 4720002,ZS6AVC,Allan,Johannesburg,,,Maldives
@@ -290545,7 +290630,7 @@
 5020677,9M2MFA,Akmal,Kuantan,W. Malaysia,,Malaysia
 5020678,9W2FQT,Faiq,Rawang,W. Malaysia,,Malaysia
 5020679,9W2HDS,Hadi,Puchong Cyberjaya,W. Malaysia,,Malaysia
-5020680,9M2ENA,Mr,Kuantan,E. Malaysia,,Malaysia
+5020680,9M2ENA,Alongboy,Kuantan,E. Malaysia,,Malaysia
 5020681,9W3KMT,Azme,Kluang,W. Malaysia,,Malaysia
 5020682,9M2VHF,Muhammad,Batu Caves Selangor,W. Malaysia,,Malaysia
 5020683,9M2MHA,Mohd,Bandar Sunway Semenyih,W. Malaysia,,Malaysia
@@ -290762,7 +290847,7 @@
 5020898,9W3BLK,Ridzuan,Port Dickson,E. Malaysia,,Malaysia
 5020899,9W3LNS,Shafiq,Kulim,W. Malaysia,,Malaysia
 5020900,9M2CLN,Neoh,,,,Malaysia
-5020901,9W6ZAT,Izzat,Batu Pahat,E. Malaysia,,Malaysia
+5020901,9W6ZAT,Izzat,Batu Pahat,W. Malaysia,,Malaysia
 5020902,9W2YBB,Sajoli,Ampang,W. Malaysia,,Malaysia
 5020903,9M2SAJ,Amsyar,Kamunting,,,Malaysia
 5020904,9W2BAL,Pubalan,Kula Lumpur,E. Malaysia,,Malaysia
@@ -295552,7 +295637,7 @@
 5054456,VK4KNB,Kylie,Springfield Lakes,QLD,,Australia
 5054457,VK2GWX,Rolando,Engadine Nsw Sydney,NSW,,Australia
 5054458,VK3SEE,Christophe,Carlton,VIC,,Australia
-5054459,VK4VFR,Michael,Helensvale,QLD,,Australia
+5054459,VK4VFR,Mick,Helensvale,QLD,,Australia
 5054460,VK4OS,Eduardo,Brisbane City,QLD,,Australia
 5054461,VK6AXE,Alfredo,Victoria Park,WAU,,Australia
 5054462,VK2FRT,David,Mount Annan,NSW,,Australia
@@ -295831,6 +295916,8 @@
 5054735,VK3DEV,David,Wodonga,VIC,,Australia
 5054736,VK3SSD,Gary,,,,Australia
 5054737,VK2PF,Peter,,NSW,,Australia
+5054738,VK7XR,Andrew,,TAS,,Australia
+5054739,VK5RS,Ivan,,SA,,Australia
 5055001,VK5FBFB,Brendan,Adelaide,SA,,Australia
 5055002,VK5FBFB,Brendan,Adelaide,SA,,Australia
 5055003,VK5RZ,Stephan,Seaford Rise,SA,,Australia
@@ -296263,7 +296350,7 @@
 5100061,YD3CQQ,Yuli,Tuban,Jawa Timur,,Indonesia
 5100062,YC1BAR,Adang,Bandung,Jawa Barat,,Indonesia
 5100063,YE3ETF,Hendra,Tuban,Jawa Timur,,Indonesia
-5100064,YB9GWR,Christianto,Bima,Nusa Tenggara Barat,,Indonesia
+5100064,YB9GWR,Christ,Bima,Nusa Tenggara Barat,,Indonesia
 5100065,YC3DOC,Nina,Malang,Jawa Timur,,Indonesia
 5100066,YB1DJO,R,Bandung,Jawa Barat,,Indonesia
 5100067,YD0ABD,Irfansah,Jakarta,DKI Jakarta,,Indonesia
@@ -298333,6 +298420,9 @@
 5102170,YD3BCL,Ahmad-Moklis,Tulungagung,Jawa Timur,,Indonesia
 5102171,YD8BGE,Suherman,Soppeng,Sulawesi Selatan,,Indonesia
 5102172,YD2BET,Ali,Tangerang Selatan,Banten,,Indonesia
+5102173,YE1SAM,Sammy,Kota Tangerang,Banten,,Indonesia
+5102174,YC1ACD,Wawan,Tamansari Kab Bogor,Jawa Barat,,Indonesia
+5102175,YC1ACD,Wawan,Tamansari Kab Bogor,Jawa Barat,,Indonesia
 5105555,YD2CFW,Ghaffarel,Surakarta,Jawa Tengah,,Indonesia
 5108888,YD5NPC,Sutan,Pekanbaru,Riau,,Indonesia
 5150001,DU1UGZ,Ramon,Paranaque,National Capital Region,,Philippines
@@ -303510,7 +303600,7 @@
 5300548,ZL3GIG,Ian,Lyttelton Christchurch,S. Island,,New Zealand
 5300549,ZL2JVM,Findlay,Wellington,N. Island 2,,New Zealand
 5300550,ZL4QDY,Colin,Wellington,N. Island 2,,New Zealand
-5300551,ZL2CMS,Chris,Lower Hutt Wellington,N. Island 2,,New Zealand
+5300551,ZL2CMS,Chris,Carterton,N. Island 2,,New Zealand
 5300552,ZL4JOCO,James,Wellington,N. Island 2,,New Zealand
 5300553,ZL2AAX,Sam,Waikanae,N. Island 2,,New Zealand
 5300554,ZL3IA,Peter,,S. Island,,New Zealand
@@ -305362,6 +305452,7 @@
 6550519,ZS1KUB,Jakub,Plettenberg Bay,,,South Africa
 6550520,ZS1AKW,Werner,,Cape,,South Africa
 6550521,ZS4JAL,Johann,Bethlehem,Freestate,,South Africa
+6550522,ZS4JAL,Johann,Bethlehem,Freestate,,South Africa
 6551001,ZS1JPL,Johan,Capetown,Cape,,South Africa
 6551002,ZS6AGB,AG,Johannesburg,,,South Africa
 6551003,ZS1V,Paul,Cape Town,,,South Africa
@@ -309306,6 +309397,8 @@
 7222594,LU6DNA,Nahuel,Mar Del Plata,Buenos Aires,,Argentina Republic
 7222595,LW1DAN,Daniel,,Buenos Aires,,Argentina Republic
 7222596,LU4AAG,Marcelo,Ciudad Autonoma De Buenos Aires,Ciudad de Buenos Aires,,Argentina Republic
+7222597,LU4EOC,Oscar,Bernal,Ciudad de Buenos Aires,,Argentina Republic
+7222598,LU3EFO,Lucas,Mar Del Plata,Buenos Aires,,Argentina Republic
 7223001,LU1JMA,Jose,Concepcion Del Urugu,Entre Rios,,Argentina Republic
 7224001,LU1UFC,Adrián,General Pico,La Pampa,,Argentina Republic
 7224002,LU4MDC,Dario,San Carlos,Mendoza,,Argentina Republic
@@ -313869,7 +313962,7 @@
 7244575,PW8NM,Nilsandro,Ji Paraná,Rondonia,,Brazil
 7244576,PR7ZZ,José,João Pessoa PB,Paraiba,,Brazil
 7244577,PU1YIA,Ivan,Volta Redonda,Rio de Janeiro,,Brazil
-7244578,PY2SXX,Carlos,Sao Paulo,Sao Paulo,,Brazil
+7244578,PR2OC,Carlos,Sao Paulo,Sao Paulo,,Brazil
 7244579,PY3RX,Guilherme,Passo Fundo,Rio Grande do Sul,,Brazil
 7244580,PU2NUH,Flávio,Brodowski,Sao Paulo,,Brazil
 7244581,PU7LKK,Alexandre,Guaratinguetá,Sao Paulo,,Brazil
@@ -313997,7 +314090,7 @@
 7244704,PQ2OM,Onildo,Araguaina,Tocantins,,Brazil
 7244705,PY3CWO,Milton,Caxias Do Sul,Rio Grande do Sul,,Brazil
 7244706,PU7ENO,Izacio,CAMPINA Grande,Paraiba,,Brazil
-7244707,PY2GPV,Ge,Sao Jose dos Campos,Sao Paulo,,Brazil
+7244707,PY2GPV,Grupoescoteiro,Sao Jose dos Campos,Sao Paulo,,Brazil
 7244708,PR7SL,Saulo,Manaíra,Paraiba,,Brazil
 7244709,PY4CD,Cesar,Minas Gerais,Minas Gerais,,Brazil
 7244710,PU4DLN,Diego,Ipatinga,Minas Gerais,,Brazil
@@ -316697,6 +316790,8 @@
 7247438,PT7SN,Sergio,Fortaleza,Ceara,,Brazil
 7247439,PR8FJD,Castelo,Sao Luis,Maranhao,,Brazil
 7247440,PP5AMT,Gabriel,Tubarao,Santa Catarina,,Brazil
+7247441,PY2ODS,Douglas,,Sao Paulo,,Brazil
+7247442,PY7ST,Djalma,Recife,,,Brazil
 7247474,PU2MLO,Simonka,Sao Paulo,Sao Paulo,,Brazil
 7248000,PY1UZ,Ivan,Itaperuna,Rio de Janeiro,,Brazil
 7248001,PU8ASR,Airam,Manaus,Amazonas,,Brazil
@@ -319001,7 +319096,7 @@
 7302280,CD6SSB,Sebastián,Valdivia,Los Lagos,,Chile
 7302281,CD6WPM,Richard,Temuco,La Araucania,,Chile
 7302282,CA3CGA,Andres,Santiago,Reg.Metr. de Santiago,,Chile
-7302283,CA4NAM,Moises,Requinoa,O'Higgins,,Chile
+7302283,CE4NAM,Moises,Requinoa,O'Higgins,,Chile
 7302284,CA2WKT,Pedro,VILLA ALEMANA,Valparaiso,,Chile
 7302285,CD2AXF,Marcelo,Los VILOS,Coquimbo,,Chile
 7302286,CD3MLX,Juan,Santiago,Reg.Metr. de Santiago,,Chile
@@ -319359,7 +319454,7 @@
 7302643,CA3GKZ,Alfredo,Santiago,Reg.Metr. de Santiago,,Chile
 7302644,CD4NKZ,Raul,La Estrella,O'Higgins,,Chile
 7302645,CA2JWH,Jorge,La Serena,Coquimbo,,Chile
-7302646,CD3TPY,Jorge,QUILICURA,Reg.Metr. de Santiago,,Chile
+7302646,CD3TPY,Jorge,QUILICURA,Reg.Metr. de Santiago,,CL
 7302647,XQ2OP,Julio,La Serena Region De Coquimbo,Coquimbo,,Chile
 7302648,CD5PUY,Israel,Coronel,Bio Bio,,Chile
 7302649,CD6PQA,Rodolfo,Pitrufquen,La Araucania,,Chile
@@ -320051,6 +320146,7 @@
 7303341,CA3WGK,Whashigton,Santiago Chile,Reg.Metr. de Santiago,,Chile
 7303342,CD3EKX,Jose-Canas,Santiago,Reg.Metr. de Santiago,,Chile
 7303343,XQ1AVF,Andres,Calama,Antofagasta,,Chile
+7303344,CA1DAL,David,Santiago,Reg.Metr. de Santiago,,Chile
 7303345,CD3EXM,Manuel,Santiago,Reg.Metr. de Santiago,,Chile
 7303346,CD5HJN,Benjamin,Yumbel,Bio Bio,,Chile
 7303347,CD2GYO,Cristhian,Quilpue,Valparaiso,,Chile
@@ -320913,7 +321009,7 @@
 7320386,HK5LF,Horacio,Santiago de Cali,Valle del Cauca,,Colombia
 7320387,HK1RAD,Joaquin,Monteria,Cordoba,,Colombia
 7320389,HK2N,Valerio,Riohacha,La Guajira,,Colombia
-7320390,HJ5ZQM,David,Cali Fracol De Colombia,Valle del Cauca,,Colombia
+7320390,HJ5ZQM,David,Cali Fracol De Colombia,Valle del Cauca,,CO
 7320391,HK6CHB,Carlos,Pereira,Rosaralda,,Colombia
 7320392,HJ7DDG,Daniel,Sogamoso,Boyaca,,Colombia
 7320393,HK6ERU,Leonardo,Villamaria Caldas,Caldas,,Colombia
